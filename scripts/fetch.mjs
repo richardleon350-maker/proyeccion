@@ -4,6 +4,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { predict } from './engine.mjs';
+import { updateHistory } from './historial.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
@@ -56,7 +57,8 @@ async function summary(lg, id) {
 
 function teamProfile(teamId, games) {
   // Promedios por partido: a favor y en contra. Peso mayor a los partidos recientes.
-  const acc = { n: 0, gf: 0, ga: 0, cf: 0, ca: 0, sf: 0, sa: 0, tf: 0, ta: 0, fc: 0, k: 0 }; const pl = {};
+  const mk = () => ({ n: 0, c: 0, gf: 0, ga: 0, cf: 0, ca: 0, sf: 0, sa: 0, tf: 0, ta: 0, fc: 0, k: 0 });
+  const all = mk(), casa = mk(), fuera = mk(); const pl = {};
   games.forEach((g, idx) => {
     const me = g.equipos.find(e => e.id == teamId), op = g.equipos.find(e => e.id != teamId);
     const sm = g.stats.find(t => t.id == teamId)?.s, so = g.stats.find(t => t.id != teamId)?.s;
@@ -64,12 +66,14 @@ function teamProfile(teamId, games) {
     const w = 1 + 0.08 * (games.length - idx); // más reciente = más peso (games ordenados del más reciente)
     const shots = m => pick(m, 'shotsOnTarget', 'shotsongoal', 'ontargetscoringatt');
     const corners = m => pick(m, 'wonCorners', 'cornerKicks', 'corners');
-    acc.n += w; acc.gf += w * me.goles; acc.ga += w * op.goles;
-    acc.cf += w * (corners(sm) ?? 0); acc.ca += w * (corners(so) ?? 0);
-    acc.sf += w * (shots(sm) ?? 0); acc.sa += w * (shots(so) ?? 0);
-    acc.tf += w * (pick(sm, 'totalShots') ?? 0); acc.ta += w * (pick(so, 'totalShots') ?? 0);
-    acc.fc += w * (pick(sm, 'foulsCommitted', 'fouls') ?? 0);
-    acc.k += w * ((pick(sm, 'yellowCards') ?? 0) + (pick(sm, 'redCards') ?? 0));
+    for (const acc of [all, me.local ? casa : fuera]) {
+      acc.n += w; acc.c++; acc.gf += w * me.goles; acc.ga += w * op.goles;
+      acc.cf += w * (corners(sm) ?? 0); acc.ca += w * (corners(so) ?? 0);
+      acc.sf += w * (shots(sm) ?? 0); acc.sa += w * (shots(so) ?? 0);
+      acc.tf += w * (pick(sm, 'totalShots') ?? 0); acc.ta += w * (pick(so, 'totalShots') ?? 0);
+      acc.fc += w * (pick(sm, 'foulsCommitted', 'fouls') ?? 0);
+      acc.k += w * ((pick(sm, 'yellowCards') ?? 0) + (pick(sm, 'redCards') ?? 0));
+    }
     const ros = g.jugadores.find(r => r.id == teamId)?.lista || [];
     ros.forEach(p => {
       if (!p.titular && !p.entro) return;
@@ -79,8 +83,11 @@ function teamProfile(teamId, games) {
       q.tiros += pick(p.s, 'totalShots', 'shots') ?? 0; q.arco += pick(p.s, 'shotsOnTarget') ?? 0; q.goles += pick(p.s, 'totalGoals', 'goals') ?? 0;
     });
   });
-  if (!acc.n) return null;
-  const t = {}; for (const k of ['gf', 'ga', 'cf', 'ca', 'sf', 'sa', 'tf', 'ta', 'fc', 'k']) t[k] = acc[k] / acc.n;
+  if (!all.n) return null;
+  const t = {}; for (const k of ['gf', 'ga', 'cf', 'ca', 'sf', 'sa', 'tf', 'ta', 'fc', 'k']) t[k] = all[k] / all.n;
+  // Local y visita: promedio de esa condición, mezclado con el total según cuántos partidos haya (pocos partidos = más peso al total).
+  const blend = v => { const o = {}, w = v.c / (v.c + 4); for (const k of ['gf', 'ga', 'cf', 'ca', 'sf', 'sa', 'tf', 'ta', 'fc', 'k']) o[k] = v.n ? w * v[k] / v.n + (1 - w) * t[k] : t[k]; o.n = v.c; return o; };
+  t.casa = blend(casa); t.fuera = blend(fuera);
   t.partidos = games.length;
   t.jugadores = Object.entries(pl).filter(([, q]) => q.min >= 120).map(([id, q]) => ({
     id, nombre: q.nombre, partidos: q.partidos,
@@ -187,7 +194,8 @@ async function main() {
     for (const e of evs) {
       const c = e.competitions[0], H = c.competitors.find(x => x.homeAway === 'home'), A = c.competitors.find(x => x.homeAway === 'away');
       const ph = prof[H.id] && structuredClone(prof[H.id]), pa = prof[A.id] && structuredClone(prof[A.id]);
-      const base = { liga: L.nombre, id: e.id, fecha: e.date, estadio: c.venue?.fullName,
+      if (ph) Object.assign(ph, ph.casa); if (pa) Object.assign(pa, pa.fuera);
+      const base = { liga: L.nombre, lg: L.espn, id: e.id, fecha: e.date, estadio: c.venue?.fullName,
         local: { nombre: H.team.displayName, logo: H.team.logo }, visita: { nombre: A.team.displayName, logo: A.team.logo } };
       if (!ph || !pa || ph.partidos < 3 || pa.partidos < 3) { partidos.push({ ...base, sinDatos: true }); continue; }
       const bh = bajas.filter(b => b.equipo && (b.equipo === norm(H.team.displayName) || b.equipo === norm(H.team.shortDisplayName)));
@@ -202,6 +210,8 @@ async function main() {
     }
   }
   partidos.sort((a, b) => new Date(a.fecha) - new Date(b.fecha));
+  const ac = await updateHistory(path.join(ROOT, 'data', 'historial.json'), partidos, summary, log);
+  await fs.writeFile(path.join(path.dirname(OUT), 'aciertos.json'), JSON.stringify({ actualizado: now.toISOString(), ...ac }));
   await fs.writeFile(OUT, JSON.stringify({ actualizado: now.toISOString(), fuentes: { espn: true, apifootball: !!AF_KEY, footballdata: !!FD_KEY }, consultasApiFootball: afCalls, partidos }, null, 1));
   log('listo:', partidos.length, 'partidos,', partidos.filter(p => p.prediccion).length, 'con predicción');
 }

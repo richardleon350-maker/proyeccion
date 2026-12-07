@@ -41,7 +41,7 @@ ul{padding-left:18px;margin:6px 0}li{margin:4px 0}a{color:inherit}
 <header class="band hero"><div class="wrap">
   <h1>Predicciones de los próximos partidos</h1>
   <p class="note" id="upd">Cargando datos…</p>
-  <div class="row" style="margin-top:12px"><select id="lg" aria-label="Liga"></select><button id="back" hidden>Volver a la lista</button></div>
+  <div class="row" style="margin-top:12px"><select id="lg" aria-label="Liga"></select><button id="back" hidden>Volver a la lista</button><button id="hist">Historial de aciertos</button></div>
 </div></header>
 <main class="band"><div class="wrap" id="app"></div></main>
 <script>
@@ -119,12 +119,21 @@ function detail(i){
   <p class="note" style="margin-top:20px">Son probabilidades, no certezas. Ningún modelo acierta siempre.</p>`;
   window.scrollTo(0,0);
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)detail(+b.dataset.i);if(e.target.id==='back'){history.replaceState(null,'',location.pathname);list()}});
+async function hist(){
+  $('back').hidden=false;location.hash='aciertos';
+  let A;try{A=await (await fetch('data/aciertos.json?'+Date.now())).json()}catch(e){}
+  if(!A||!A.partidos){$('app').innerHTML='<h2>Historial de aciertos</h2><p>Todavía no hay partidos terminados para comparar. Cada predicción se guarda antes del partido y se revisa unas horas después de que termina, así que los primeros resultados aparecerán mañana.</p>';return}
+  const rows=A.tipos.sort((a,b)=>b.n-a.n).map(t=>{const r=t.aciertos/t.n,d=r-t.probMedia;return `<tr><td>${esc(t.tipo)}</td><td>${t.aciertos} de ${t.n}</td><td>${pr(r)}</td><td>${pct(t.probMedia)}</td><td class="${d<-0.1?'alert':''}">${d>=0?'+':''}${(d*100).toFixed(0)} pts</td></tr>`}).join('');
+  const last=A.ultimos.map(m=>`<div class="card"><h3>${esc(m.local)} ${m.real.gl} - ${m.real.gv} ${esc(m.visita)}</h3><p class="note">${esc(m.liga)} · ${esc(day(m.fecha))}</p><table><tbody>${m.apuestas.map(a=>`<tr><td>${esc(a.tipo)}: ${esc(a.texto)}</td><td>${pct(a.p)}</td><td>${a.ok?'Acertó':'<span class="alert">Falló</span>'}</td></tr>`).join('')}</tbody></table></div>`).join('');
+  $('app').innerHTML=`<h2>Historial de aciertos</h2><p>${A.partidos} partidos revisados. Si el modelo está bien calibrado, el porcentaje real de aciertos debe parecerse a la probabilidad que daba. Una diferencia muy negativa indica dónde el modelo exagera.</p><div class="card scroll"><table><thead><tr><th>Tipo</th><th>Aciertos</th><th>% real</th><th>Prob. que daba</th><th>Diferencia</th></tr></thead><tbody>${rows}</tbody></table>${A.brier!=null?`<p class="note">Brier del 1X2: ${A.brier.toFixed(3)} (menos es mejor; adivinar al azar da 0.667, las casas de apuestas suelen andar cerca de 0.58).</p>`:''}</div><h2 style="margin-top:24px">Últimos partidos</h2><div class="grid">${last}</div>`;
+  window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{if(e.target.id==='hist')hist();const b=e.target.closest('[data-i]');if(b)detail(+b.dataset.i);if(e.target.id==='back'){history.replaceState(null,'',location.pathname);list()}});
 $('lg').addEventListener('change',list);
 fetch('data/predicciones.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;
   $('upd').textContent='Actualizado: '+new Date(d.actualizado).toLocaleString('es-EC',{timeZone:TZ,dateStyle:'medium',timeStyle:'short'})+' (hora de Ecuador). Fuentes: ESPN'+(d.fuentes.apifootball?', API-Football':'')+(d.fuentes.footballdata?', football-data.org':'')+'.';
   const ls=[...new Set(d.partidos.map(p=>p.liga))];$('lg').innerHTML='<option value="">Todas las ligas</option>'+ls.map(l=>`<option>${esc(l)}</option>`).join('');
-  const h=location.hash.slice(2);const k=d.partidos.findIndex(p=>p.id===h);k>=0?detail(k):list();
+  if(location.hash==='#aciertos'){hist();return}const h=location.hash.slice(2);const k=d.partidos.findIndex(p=>p.id===h);k>=0?detail(k):list();
 }).catch(()=>{$('upd').textContent='Todavía no hay datos. La primera actualización tarda unos minutos.'});
 }
 </script>
