@@ -20,7 +20,7 @@ async function getJSON(url, headers = {}, tries = 3) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 proyeccion-personal', ...headers } });
       if (r.status === 429) { await sleep(5000 * (i + 1)); continue; }
-      if (!r.ok) throw new Error('HTTP ' + r.status);
+      if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160));
       return await r.json();
     } catch (e) { if (i === tries - 1) { log('fallo', url.replace(/\?.*/, ''), e.message); return null; } await sleep(1500); }
   }
@@ -107,7 +107,7 @@ async function teamNews(lg, teamId) {
 }
 
 // ---------- API-Football (plan gratis: 100 consultas al día) ----------
-const AF_KEY = process.env.APIFOOTBALL_KEY;
+const AF_KEY = (process.env.APIFOOTBALL_KEY || '').trim().replace(/^["']|["']$/g, '');
 let afCalls = 0; const AF_MAX = 80;
 async function af(pathq) {
   if (!AF_KEY || afCalls >= AF_MAX) return null; afCalls++;
@@ -118,12 +118,13 @@ async function af(pathq) {
 async function injuriesByDate(dates) {
   // Una consulta por día devuelve todas las bajas de los partidos de ese día.
   const out = [];
-  for (const d of dates) { const r = await af(`injuries?date=${d}`); if (r) out.push(...r); }
+  for (const d of dates) { const r = await af(`injuries?date=${d}`); if (!r) break; out.push(...r); }
   return out.map(i => ({ equipo: norm(i.team?.name), jugador: i.player?.name, tipo: i.player?.type, motivo: i.player?.reason }));
 }
 
 // ---------- football-data.org (plan gratis) ----------
-const FD_KEY = process.env.FOOTBALLDATA_KEY;
+const FD_KEY = (process.env.FOOTBALLDATA_KEY || '').trim().replace(/^["']|["']$/g, '');
+log('claves: API-Football', AF_KEY ? AF_KEY.length + ' caracteres' : 'no', '| football-data', FD_KEY ? FD_KEY.length + ' caracteres' : 'no');
 async function standings(code) {
   if (!FD_KEY || !code) return {};
   const j = await getJSON(`https://api.football-data.org/v4/competitions/${code}/standings`, { 'X-Auth-Token': FD_KEY });
