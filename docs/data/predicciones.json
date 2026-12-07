@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:13:09.625Z",
+ "actualizado": "2026-12-07T21:23:19.167Z",
  "fuentes": {
   "espn": true,
   "apifootball": false,
@@ -33,6 +33,10 @@
      "goles": [
       2.22,
       0.929
+     ],
+     "tiros": [
+      12.176,
+      17.245
      ],
      "corners": [
       4.189,
@@ -117,6 +121,12 @@
       "max": 13,
       "prob": 0.7475660402437809,
       "media": 9.760961826317804
+     },
+     "tiros": {
+      "min": 19,
+      "max": 37,
+      "prob": 0.7139231277267916,
+      "media": 29.22544192846078
      },
      "faltas": {
       "min": 14,
@@ -288,6 +298,32 @@
       {
        "linea": 5.5,
        "mas": 0.361
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.939
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.896
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.838
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.766
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.684
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.596
       }
      ],
      "faltas": [
@@ -476,6 +512,94 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.667
+     },
+     "doble": {
+      "texto": "local o empate",
+      "p": 0.855
+     },
+     "marcador": {
+      "l": 2,
+      "v": 0,
+      "p": 0.106
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.822
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.223
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.891
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.539
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.784
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.186
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 8.5,
+       "p": 0.729
+      },
+      "exacto": {
+       "valor": 10,
+       "p": 0.079
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.78
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.101
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 23.5,
+       "p": 0.726
+      },
+      "exacto": {
+       "valor": 27,
+       "p": 0.045
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.737
+      },
+      "exacto": {
+       "valor": 20,
+       "p": 0.063
+      }
+     }
     }
    }
   },
@@ -555,6 +679,10 @@
      "goles": [
       2.662,
       1.518
+     ],
+     "tiros": [
+      19.088,
+      14.484
      ],
      "corners": [
       5.215,
@@ -639,6 +767,12 @@
       "max": 16,
       "prob": 0.7248895799279764,
       "media": 12.012135177327702
+     },
+     "tiros": {
+      "min": 22,
+      "max": 42,
+      "prob": 0.7091785881042573,
+      "media": 32.71691102490475
      },
      "faltas": {
       "min": 16,
@@ -810,6 +944,32 @@
       {
        "linea": 5.5,
        "mas": 0.205
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.972
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.949
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.914
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.868
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.811
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.743
       }
      ],
      "faltas": [
@@ -998,6 +1158,97 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.62
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.824
+     },
+     "marcador": {
+      "l": 2,
+      "v": 1,
+      "p": 0.082
+     },
+     "goles": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.787
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.195
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.744
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.781
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.726
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.822
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.134
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 8.5,
+       "p": 0.76
+      },
+      "exacto": {
+       "valor": 11,
+       "p": 0.076
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 8.5,
+       "p": 0.76
+      },
+      "exacto": {
+       "valor": 11,
+       "p": 0.087
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 27.5,
+       "p": 0.706
+      },
+      "exacto": {
+       "valor": 31,
+       "p": 0.04
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 18.5,
+       "p": 0.752
+      },
+      "exacto": {
+       "valor": 22,
+       "p": 0.061
+      }
+     }
     }
    }
   },
@@ -1084,6 +1335,10 @@
       0.887,
       2.365
      ],
+     "tiros": [
+      9.493,
+      11.122
+     ],
      "corners": [
       1.528,
       4.132
@@ -1167,6 +1422,12 @@
       "max": 9,
       "prob": 0.7558001755142338,
       "media": 6.630605669038374
+     },
+     "tiros": {
+      "min": 13,
+      "max": 26,
+      "prob": 0.7048899409341066,
+      "media": 20.61471749520599
      },
      "faltas": {
       "min": 16,
@@ -1338,6 +1599,32 @@
       {
        "linea": 5.5,
        "mas": 0.126
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.707
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.59
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.472
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.361
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.266
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.188
       }
      ],
      "faltas": [
@@ -1526,6 +1813,94 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.703
+     },
+     "doble": {
+      "texto": "visita o empate",
+      "p": 0.876
+     },
+     "marcador": {
+      "l": 0,
+      "v": 2,
+      "p": 0.108
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.836
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.222
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.906
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.533
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.71
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.162
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 3.5,
+       "p": 0.744
+      },
+      "exacto": {
+       "valor": 5,
+       "p": 0.137
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 4.5,
+       "p": 0.735
+      },
+      "exacto": {
+       "valor": 6,
+       "p": 0.131
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 16.5,
+       "p": 0.707
+      },
+      "exacto": {
+       "valor": 19,
+       "p": 0.06
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 19.5,
+       "p": 0.732
+      },
+      "exacto": {
+       "valor": 23,
+       "p": 0.059
+      }
+     }
     }
    }
   },
@@ -1630,6 +2005,10 @@
       1.591,
       2.124
      ],
+     "tiros": [
+      11.732,
+      9.283
+     ],
      "corners": [
       4.044,
       2.321
@@ -1713,6 +2092,12 @@
       "max": 11,
       "prob": 0.7489229634211239,
       "media": 8.224955798420714
+     },
+     "tiros": {
+      "min": 13,
+      "max": 27,
+      "prob": 0.7307145082712359,
+      "media": 21.01401200482668
      },
      "faltas": {
       "min": 21,
@@ -1884,6 +2269,32 @@
       {
        "linea": 5.5,
        "mas": 0.176
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.726
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.612
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.495
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.384
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.286
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.205
       }
      ],
      "faltas": [
@@ -2072,6 +2483,97 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.501
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.791
+     },
+     "marcador": {
+      "l": 1,
+      "v": 2,
+      "p": 0.087
+     },
+     "goles": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.717
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.208
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.796
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.88
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.701
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.787
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.185
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 3.5,
+       "p": 0.804
+      },
+      "exacto": {
+       "valor": 5,
+       "p": 0.127
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.763
+      },
+      "exacto": {
+       "valor": 7,
+       "p": 0.114
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 16.5,
+       "p": 0.726
+      },
+      "exacto": {
+       "valor": 19,
+       "p": 0.059
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 24.5,
+       "p": 0.722
+      },
+      "exacto": {
+       "valor": 28,
+       "p": 0.051
+      }
+     }
     }
    }
   },
@@ -2176,6 +2678,10 @@
       1.691,
       3.285
      ],
+     "tiros": [
+      16.098,
+      18.758
+     ],
      "corners": [
       6.153,
       4.82
@@ -2259,6 +2765,12 @@
       "max": 19,
       "prob": 0.7384347345317225,
       "media": 14.749935308946844
+     },
+     "tiros": {
+      "min": 23,
+      "max": 44,
+      "prob": 0.7161368595307761,
+      "media": 33.61762276486482
      },
      "faltas": {
       "min": 12,
@@ -2430,6 +2942,32 @@
       {
        "linea": 5.5,
        "mas": 0.847
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.978
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.959
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.93
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.891
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.84
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.779
       }
      ],
      "faltas": [
@@ -2618,6 +3156,97 @@
        "gol": 0.222
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.686
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.854
+     },
+     "marcador": {
+      "l": 1,
+      "v": 3,
+      "p": 0.069
+     },
+     "goles": {
+      "seguro": {
+       "linea": 3.5,
+       "p": 0.732
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.176
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.816
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.84
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.785
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.873
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.226
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.742
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.085
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 11.5,
+       "p": 0.702
+      },
+      "exacto": {
+       "valor": 13,
+       "p": 0.075
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 28.5,
+       "p": 0.709
+      },
+      "exacto": {
+       "valor": 32,
+       "p": 0.039
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 14.5,
+       "p": 0.74
+      },
+      "exacto": {
+       "valor": 17,
+       "p": 0.072
+      }
+     }
     }
    }
   },
@@ -2678,8 +3307,14 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "FA Cup third round: Pochettino back at Chelsea, the Wear-Tees derby returns, more",
+      "fecha": "2026-12-07T21:04:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50716030/fa-cup-draw-biggest-ties-man-united-chelsea-sunderland",
+      "alerta": false
+     },
+     {
       "titulo": "FA Cup draw: Man United to face Chelsea, Liverpool travel to Nottingham Forest",
-      "fecha": "2026-12-07T19:36:04Z",
+      "fecha": "2026-12-07T20:32:20Z",
       "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
       "alerta": false
      },
@@ -2706,12 +3341,6 @@
       "fecha": "2026-12-07T13:22:18Z",
       "url": "https://www.espn.com/soccer/story/_/id/50712567/manchester-united-city-protest-glazer-premier-league",
       "alerta": false
-     },
-     {
-      "titulo": "Roberto Mancini: 'Not my problem, it's Man City's problem' after 958-page report",
-      "fecha": "2026-12-07T10:09:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -2721,6 +3350,10 @@
      "goles": [
       3.497,
       2.099
+     ],
+     "tiros": [
+      15.785,
+      12.523
      ],
      "corners": [
       3.011,
@@ -2805,6 +3438,12 @@
       "max": 19,
       "prob": 0.7010941077841234,
       "media": 14.552394050609559
+     },
+     "tiros": {
+      "min": 18,
+      "max": 35,
+      "prob": 0.7027623424072963,
+      "media": 28.186970121922677
      },
      "faltas": {
       "min": 13,
@@ -2976,6 +3615,32 @@
       {
        "linea": 5.5,
        "mas": 0.596
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.925
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.874
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.808
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.729
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.641
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.548
       }
      ],
      "faltas": [
@@ -3164,6 +3829,97 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.646
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.853
+     },
+     "marcador": {
+      "l": 3,
+      "v": 2,
+      "p": 0.058
+     },
+     "goles": {
+      "seguro": {
+       "linea": 3.5,
+       "p": 0.809
+      },
+      "exacto": {
+       "valor": 5,
+       "p": 0.17
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.864
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.877
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.851
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.841
+      },
+      "exacto": {
+       "valor": 1,
+       "p": 0.252
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.73
+      },
+      "exacto": {
+       "valor": 7,
+       "p": 0.106
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 10.5,
+       "p": 0.76
+      },
+      "exacto": {
+       "valor": 13,
+       "p": 0.076
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 22.5,
+       "p": 0.729
+      },
+      "exacto": {
+       "valor": 26,
+       "p": 0.046
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 16.5,
+       "p": 0.702
+      },
+      "exacto": {
+       "valor": 19,
+       "p": 0.068
+      }
+     }
     }
    }
   },
@@ -3250,6 +4006,10 @@
       2.603,
       0.731
      ],
+     "tiros": [
+      17.934,
+      11.396
+     ],
      "corners": [
       4.406,
       6.443
@@ -3333,6 +4093,12 @@
       "max": 14,
       "prob": 0.7219574899815919,
       "media": 10.487264987704238
+     },
+     "tiros": {
+      "min": 19,
+      "max": 37,
+      "prob": 0.7151224960305227,
+      "media": 29.14120388253023
      },
      "faltas": {
       "min": 15,
@@ -3504,6 +4270,32 @@
       {
        "linea": 5.5,
        "mas": 0.092
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.938
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.894
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.835
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.763
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.681
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.592
       }
      ],
      "faltas": [
@@ -3692,6 +4484,94 @@
        "gol": 0.218
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.775
+     },
+     "doble": {
+      "texto": "local o empate",
+      "p": 0.918
+     },
+     "marcador": {
+      "l": 2,
+      "v": 0,
+      "p": 0.121
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.845
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.22
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.733
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.52
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.887
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.22
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.735
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.086
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.742
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.096
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 23.5,
+       "p": 0.723
+      },
+      "exacto": {
+       "valor": 27,
+       "p": 0.045
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.718
+      },
+      "exacto": {
+       "valor": 20,
+       "p": 0.064
+      }
+     }
     }
    }
   },
@@ -3796,6 +4676,10 @@
       2.524,
       1.837
      ],
+     "tiros": [
+      11.557,
+      10.383
+     ],
      "corners": [
       4.768,
       2.124
@@ -3879,6 +4763,12 @@
       "max": 14,
       "prob": 0.7182764392312994,
       "media": 10.622687389404167
+     },
+     "tiros": {
+      "min": 14,
+      "max": 28,
+      "prob": 0.7142086322771679,
+      "media": 21.93717383004597
      },
      "faltas": {
       "min": 18,
@@ -4050,6 +4940,32 @@
       {
        "linea": 5.5,
        "mas": 0.376
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.765
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.659
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.546
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.435
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.333
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.246
       }
      ],
      "faltas": [
@@ -4238,6 +5154,97 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.531
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.812
+     },
+     "marcador": {
+      "l": 2,
+      "v": 1,
+      "p": 0.075
+     },
+     "goles": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.81
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.192
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.718
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.841
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.773
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.758
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.149
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 4.5,
+       "p": 0.734
+      },
+      "exacto": {
+       "valor": 6,
+       "p": 0.12
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.752
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.095
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.713
+      },
+      "exacto": {
+       "valor": 20,
+       "p": 0.057
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.748
+      },
+      "exacto": {
+       "valor": 24,
+       "p": 0.057
+      }
+     }
     }
    }
   },
@@ -4330,6 +5337,10 @@
       1.754,
       3.013
      ],
+     "tiros": [
+      16.111,
+      18.196
+     ],
      "corners": [
       3.208,
       5.855
@@ -4413,6 +5424,12 @@
       "max": 18,
       "prob": 0.7161855062653188,
       "media": 14.023721050789764
+     },
+     "tiros": {
+      "min": 23,
+      "max": 43,
+      "prob": 0.700056660973475,
+      "media": 33.24549189997794
      },
      "faltas": {
       "min": 15,
@@ -4584,6 +5601,32 @@
       {
        "linea": 5.5,
        "mas": 0.64
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.976
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.955
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.924
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.882
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.828
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.764
       }
      ],
      "faltas": [
@@ -4772,6 +5815,97 @@
        "gol": 0.231
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.633
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.838
+     },
+     "marcador": {
+      "l": 1,
+      "v": 3,
+      "p": 0.068
+     },
+     "goles": {
+      "seguro": {
+       "linea": 3.5,
+       "p": 0.701
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.183
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.827
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.803
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.786
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.778
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.143
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.701
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.098
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 10.5,
+       "p": 0.731
+      },
+      "exacto": {
+       "valor": 13,
+       "p": 0.077
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 27.5,
+       "p": 0.729
+      },
+      "exacto": {
+       "valor": 32,
+       "p": 0.039
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.719
+      },
+      "exacto": {
+       "valor": 20,
+       "p": 0.064
+      }
+     }
     }
    }
   },
@@ -4876,6 +6010,10 @@
       1.204,
       2.479
      ],
+     "tiros": [
+      13.93,
+      11.696
+     ],
      "corners": [
       3.786,
       1.107
@@ -4959,6 +6097,12 @@
       "max": 12,
       "prob": 0.7136406938634926,
       "media": 9.139695496555778
+     },
+     "tiros": {
+      "min": 16,
+      "max": 32,
+      "prob": 0.7143616576740339,
+      "media": 25.59472500879929
      },
      "faltas": {
       "min": 16,
@@ -5130,6 +6274,32 @@
       {
        "linea": 5.5,
        "mas": 0.319
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.877
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.805
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.718
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.621
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.521
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.424
       }
      ],
      "faltas": [
@@ -5318,6 +6488,94 @@
        "gol": 0.162
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.653
+     },
+     "doble": {
+      "texto": "visita o empate",
+      "p": 0.831
+     },
+     "marcador": {
+      "l": 1,
+      "v": 2,
+      "p": 0.093
+     },
+     "goles": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.712
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.209
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.708
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.641
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.85
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.164
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.804
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.153
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.735
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.106
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.718
+      },
+      "exacto": {
+       "valor": 24,
+       "p": 0.05
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 18.5,
+       "p": 0.751
+      },
+      "exacto": {
+       "valor": 22,
+       "p": 0.061
+      }
+     }
     }
    }
   },
@@ -5354,6 +6612,10 @@
      "goles": [
       0.094,
       1.468
+     ],
+     "tiros": [
+      7.316,
+      18.373
      ],
      "corners": [
       1.017,
@@ -5438,6 +6700,12 @@
       "max": 10,
       "prob": 0.7180598223331313,
       "media": 7.425468701977182
+     },
+     "tiros": {
+      "min": 16,
+      "max": 32,
+      "prob": 0.7132366959564811,
+      "media": 25.657140139039196
      },
      "faltas": {
       "min": 15,
@@ -5609,6 +6877,32 @@
       {
        "linea": 5.5,
        "mas": 0.491
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.878
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.807
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.721
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.624
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.524
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.427
       }
      ],
      "faltas": [
@@ -5797,6 +7091,94 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.738
+     },
+     "doble": {
+      "texto": "visita o empate",
+      "p": 0.978
+     },
+     "marcador": {
+      "l": 0,
+      "v": 1,
+      "p": 0.308
+     },
+     "goles": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.79
+      },
+      "exacto": {
+       "valor": 1,
+       "p": 0.328
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.77
+      }
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.931
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.834
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.169
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 4.5,
+       "p": 0.784
+      },
+      "exacto": {
+       "valor": 6,
+       "p": 0.113
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 4.5,
+       "p": 0.803
+      },
+      "exacto": {
+       "valor": 6,
+       "p": 0.122
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.721
+      },
+      "exacto": {
+       "valor": 24,
+       "p": 0.05
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.755
+      },
+      "exacto": {
+       "valor": 21,
+       "p": 0.063
+      }
+     }
     }
    }
   },
@@ -5901,6 +7283,10 @@
       0.986,
       1.375
      ],
+     "tiros": [
+      11.215,
+      13.831
+     ],
      "corners": [
       4.049,
       6.368
@@ -5984,6 +7370,12 @@
       "max": 10,
       "prob": 0.7027249297633631,
       "media": 7.796759124087505
+     },
+     "tiros": {
+      "min": 16,
+      "max": 32,
+      "prob": 0.7234889012579198,
+      "media": 25.024206588301873
      },
      "faltas": {
       "min": 17,
@@ -6155,6 +7547,32 @@
       {
        "linea": 5.5,
        "mas": 0.273
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.863
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.786
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.695
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.595
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.493
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.396
       }
      ],
      "faltas": [
@@ -6343,6 +7761,94 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.458
+     },
+     "doble": {
+      "texto": "visita o empate",
+      "p": 0.731
+     },
+     "marcador": {
+      "l": 0,
+      "v": 1,
+      "p": 0.13
+     },
+     "goles": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.906
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.263
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.747
+      }
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.531
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.791
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.141
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.707
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.088
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.727
+      },
+      "exacto": {
+       "valor": 7,
+       "p": 0.118
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 19.5,
+       "p": 0.742
+      },
+      "exacto": {
+       "valor": 23,
+       "p": 0.051
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.734
+      },
+      "exacto": {
+       "valor": 24,
+       "p": 0.057
+      }
+     }
     }
    }
   },
@@ -6359,7 +7865,7 @@
     "noticias": [
      {
       "titulo": "FA Cup draw: Man United to face Chelsea, Liverpool travel to Nottingham Forest",
-      "fecha": "2026-12-07T19:45:53Z",
+      "fecha": "2026-12-07T20:32:20Z",
       "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
       "alerta": false
      },
@@ -6447,6 +7953,10 @@
       1.526,
       1.653
      ],
+     "tiros": [
+      17.202,
+      15.135
+     ],
      "corners": [
       3.89,
       3.385
@@ -6530,6 +8040,12 @@
       "max": 16,
       "prob": 0.7286811208479885,
       "media": 11.831067007810303
+     },
+     "tiros": {
+      "min": 21,
+      "max": 40,
+      "prob": 0.700677250897772,
+      "media": 31.75949835403332
      },
      "faltas": {
       "min": 13,
@@ -6701,6 +8217,32 @@
       {
        "linea": 5.5,
        "mas": 0.556
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.965
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.936
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.896
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.843
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.778
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.704
       }
      ],
      "faltas": [
@@ -6889,6 +8431,97 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.41
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.765
+     },
+     "marcador": {
+      "l": 1,
+      "v": 1,
+      "p": 0.105
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.826
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.223
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.783
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.809
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.633
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.712
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.213
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 4.5,
+       "p": 0.765
+      },
+      "exacto": {
+       "valor": 6,
+       "p": 0.116
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 8.5,
+       "p": 0.748
+      },
+      "exacto": {
+       "valor": 10,
+       "p": 0.088
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 26.5,
+       "p": 0.704
+      },
+      "exacto": {
+       "valor": 30,
+       "p": 0.041
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 16.5,
+       "p": 0.715
+      },
+      "exacto": {
+       "valor": 19,
+       "p": 0.067
+      }
+     }
     }
    }
   },
@@ -6993,6 +8626,10 @@
       0.929,
       1.279
      ],
+     "tiros": [
+      14.689,
+      20.784
+     ],
      "corners": [
       6.731,
       8.384
@@ -7076,6 +8713,12 @@
       "max": 14,
       "prob": 0.7222905453350041,
       "media": 10.47421767302448
+     },
+     "tiros": {
+      "min": 23,
+      "max": 44,
+      "prob": 0.7090403815826632,
+      "media": 34.01080435774405
      },
      "faltas": {
       "min": 15,
@@ -7247,6 +8890,32 @@
       {
        "linea": 5.5,
        "mas": 0.449
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.98
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.963
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.937
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.9
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.852
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.794
       }
      ],
      "faltas": [
@@ -7435,6 +9104,94 @@
        "gol": 0.34
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.445
+     },
+     "doble": {
+      "texto": "visita o empate",
+      "p": 0.73
+     },
+     "marcador": {
+      "l": 0,
+      "v": 1,
+      "p": 0.141
+     },
+     "goles": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.89
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.268
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.722
+      }
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.563
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.823
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.173
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 10.5,
+       "p": 0.751
+      },
+      "exacto": {
+       "valor": 13,
+       "p": 0.066
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.742
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.096
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 28.5,
+       "p": 0.728
+      },
+      "exacto": {
+       "valor": 33,
+       "p": 0.038
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.752
+      },
+      "exacto": {
+       "valor": 21,
+       "p": 0.063
+      }
+     }
     }
    }
   },
@@ -7501,6 +9258,10 @@
      "goles": [
       2.298,
       1.488
+     ],
+     "tiros": [
+      13.828,
+      14.544
      ],
      "corners": [
       4.906,
@@ -7585,6 +9346,12 @@
       "max": 12,
       "prob": 0.7184265843031977,
       "media": 8.99266931269924
+     },
+     "tiros": {
+      "min": 18,
+      "max": 35,
+      "prob": 0.7017201454072658,
+      "media": 28.247157183125758
      },
      "faltas": {
       "min": 16,
@@ -7756,6 +9523,32 @@
       {
        "linea": 5.5,
        "mas": 0.28
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.926
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.876
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.81
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.731
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.643
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.551
       }
      ],
      "faltas": [
@@ -7944,6 +9737,97 @@
        "gol": 0.189
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.558
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.802
+     },
+     "marcador": {
+      "l": 2,
+      "v": 1,
+      "p": 0.089
+     },
+     "goles": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.729
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.205
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.9
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.774
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.696
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.831
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.17
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.77
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.09
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.723
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.107
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 22.5,
+       "p": 0.731
+      },
+      "exacto": {
+       "valor": 26,
+       "p": 0.046
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 19.5,
+       "p": 0.736
+      },
+      "exacto": {
+       "valor": 23,
+       "p": 0.059
+      }
+     }
     }
    }
   },
@@ -7993,6 +9877,10 @@
      "goles": [
       0.864,
       2.134
+     ],
+     "tiros": [
+      14.756,
+      8.69
      ],
      "corners": [
       5.009,
@@ -8077,6 +9965,12 @@
       "max": 12,
       "prob": 0.7210304780514526,
       "media": 8.903852394814278
+     },
+     "tiros": {
+      "min": 15,
+      "max": 30,
+      "prob": 0.7197468432418639,
+      "media": 23.43859478799353
      },
      "faltas": {
       "min": 12,
@@ -8248,6 +10142,32 @@
       {
        "linea": 5.5,
        "mas": 0.24
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.818
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.727
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.623
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.516
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.412
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.318
       }
      ],
      "faltas": [
@@ -8436,6 +10356,94 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.665
+     },
+     "doble": {
+      "texto": "visita o empate",
+      "p": 0.859
+     },
+     "marcador": {
+      "l": 0,
+      "v": 2,
+      "p": 0.114
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.8
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.224
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.882
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.51
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.716
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.211
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.709
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.097
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.716
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.108
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 18.5,
+       "p": 0.727
+      },
+      "exacto": {
+       "valor": 21,
+       "p": 0.054
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 14.5,
+       "p": 0.707
+      },
+      "exacto": {
+       "valor": 17,
+       "p": 0.073
+      }
+     }
     }
    }
   },
@@ -8502,6 +10510,10 @@
      "goles": [
       2.4,
       1.541
+     ],
+     "tiros": [
+      23.193,
+      11.494
      ],
      "corners": [
       9.344,
@@ -8586,6 +10598,12 @@
       "max": 15,
       "prob": 0.7435302677274784,
       "media": 11.416083091848881
+     },
+     "tiros": {
+      "min": 23,
+      "max": 44,
+      "prob": 0.717821631447063,
+      "media": 33.506016511779606
      },
      "faltas": {
       "min": 14,
@@ -8757,6 +10775,32 @@
       {
        "linea": 5.5,
        "mas": 0.205
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.977
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.958
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.928
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.888
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.836
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.774
       }
      ],
      "faltas": [
@@ -8945,6 +10989,97 @@
        "gol": 0.292
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.567
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.808
+     },
+     "marcador": {
+      "l": 2,
+      "v": 1,
+      "p": 0.086
+     },
+     "goles": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.753
+      },
+      "exacto": {
+       "valor": 3,
+       "p": 0.198
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.909
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.786
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.715
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.851
+      },
+      "exacto": {
+       "valor": 1,
+       "p": 0.243
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 8.5,
+       "p": 0.744
+      },
+      "exacto": {
+       "valor": 10,
+       "p": 0.077
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 8.5,
+       "p": 0.721
+      },
+      "exacto": {
+       "valor": 10,
+       "p": 0.091
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 28.5,
+       "p": 0.704
+      },
+      "exacto": {
+       "valor": 32,
+       "p": 0.039
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.704
+      },
+      "exacto": {
+       "valor": 20,
+       "p": 0.065
+      }
+     }
     }
    }
   },
@@ -9043,6 +11178,10 @@
       0.426,
       1.237
      ],
+     "tiros": [
+      14.71,
+      12.762
+     ],
      "corners": [
       5.862,
       3.624
@@ -9126,6 +11265,12 @@
       "max": 10,
       "prob": 0.702974672371204,
       "media": 7.791459759212838
+     },
+     "tiros": {
+      "min": 18,
+      "max": 35,
+      "prob": 0.7144679678327966,
+      "media": 27.390594796265674
      },
      "faltas": {
       "min": 13,
@@ -9297,6 +11442,32 @@
       {
        "linea": 5.5,
        "mas": 0.351
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.912
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.856
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.783
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.698
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.606
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.511
       }
      ],
      "faltas": [
@@ -9485,6 +11656,94 @@
        "gol": 0
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.569
+     },
+     "doble": {
+      "texto": "visita o empate",
+      "p": 0.872
+     },
+     "marcador": {
+      "l": 0,
+      "v": 1,
+      "p": 0.235
+     },
+     "goles": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.81
+      },
+      "exacto": {
+       "valor": 1,
+       "p": 0.315
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.71
+      }
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.754
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.857
+      },
+      "exacto": {
+       "valor": 1,
+       "p": 0.238
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.732
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.095
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.727
+      },
+      "exacto": {
+       "valor": 7,
+       "p": 0.118
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 21.5,
+       "p": 0.742
+      },
+      "exacto": {
+       "valor": 25,
+       "p": 0.047
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 16.5,
+       "p": 0.716
+      },
+      "exacto": {
+       "valor": 19,
+       "p": 0.067
+      }
+     }
     }
    }
   },
@@ -9534,6 +11793,10 @@
      "goles": [
       1.457,
       0.808
+     ],
+     "tiros": [
+      12.709,
+      9.541
      ],
      "corners": [
       5.693,
@@ -9618,6 +11881,12 @@
       "max": 9,
       "prob": 0.7678022722128889,
       "media": 6.376956353625809
+     },
+     "tiros": {
+      "min": 14,
+      "max": 28,
+      "prob": 0.7090703183867713,
+      "media": 22.247257039694052
      },
      "faltas": {
       "min": 14,
@@ -9789,6 +12058,32 @@
       {
        "linea": 5.5,
        "mas": 0.008
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.777
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.674
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.563
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.452
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.35
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.261
       }
      ],
      "faltas": [
@@ -9977,6 +12272,94 @@
        "gol": 0.125
       }
      ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.525
+     },
+     "doble": {
+      "texto": "local o empate",
+      "p": 0.792
+     },
+     "marcador": {
+      "l": 1,
+      "v": 0,
+      "p": 0.151
+     },
+     "goles": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.896
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.266
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.767
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.575
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.786
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.186
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.717
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.097
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 4.5,
+       "p": 0.709
+      },
+      "exacto": {
+       "valor": 5,
+       "p": 0.134
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.727
+      },
+      "exacto": {
+       "valor": 20,
+       "p": 0.056
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.712
+      },
+      "exacto": {
+       "valor": 20,
+       "p": 0.065
+      }
+     }
     }
    }
   }
