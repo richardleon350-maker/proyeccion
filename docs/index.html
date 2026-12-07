@@ -64,6 +64,26 @@ function list(){
     h+=`<button class="m" data-i="${D.partidos.indexOf(p)}"><span class="num">${esc(hour(p.fecha))}</span><span><span class="t">${esc(p.local.nombre)} vs ${esc(p.visita.nombre)}</span><br><span class="note">${esc(p.liga)}</span></span><span class="p">${r?`L ${pct(r.local)} · E ${pct(r.empate)} · V ${pct(r.visita)}`:'Sin datos suficientes'}</span></button>`});
   $('app').innerHTML=`<div class="list">${h}</div>`;
 }
+function resumen(x,L,V,all){
+  const R=x.resumen;if(!R)return '';
+  const nm=t=>t==='local'?L:t==='visita'?V:t;
+  const dc=R.doble.texto==='local o empate'?`Gana o empata ${L}`:R.doble.texto==='visita o empate'?`Gana o empata ${V}`:`Gana ${L} o gana ${V}`;
+  const li=[];
+  const add=(txt,p)=>li.push(`<tr><td>${esc(txt)}</td><td>${pr(p)}</td></tr>`);
+  add(dc,R.doble.p);
+  add(R.ganador.texto==='empate'?'Empate':'Gana '+nm(R.ganador.texto),R.ganador.p);
+  const s=(k,u,lbl)=>{const o=R[k];if(!o)return;if(o.seguro)add(`+${o.seguro.linea} ${u}${lbl||''}`,o.seguro.p)};
+  s('goles','goles');
+  if(R.golesLocal.seguro)add(`${L} +${R.golesLocal.seguro.linea} goles`,R.golesLocal.seguro.p);
+  if(R.golesVisita.seguro)add(`${V} +${R.golesVisita.seguro.linea} goles`,R.golesVisita.seguro.p);
+  add('Ambos marcan: '+R.ambos.texto,R.ambos.p);
+  s('tarjetas','tarjetas');s('corners','córners');s('tiros','tiros totales');s('arco','tiros al arco');s('faltas','faltas');
+  all.slice(0,3).forEach(([j,t])=>add(`${j.nombre} (${t}) dispara al arco`,j.arco));
+  const ex=[];const e=(k,u)=>{const o=R[k];if(o?.exacto)ex.push(`<tr><td>${esc(o.exacto.valor+' '+u)}</td><td>${pr(o.exacto.p)}</td></tr>`)};
+  ex.push(`<tr><td>Marcador ${R.marcador.l} - ${R.marcador.v}</td><td>${pr(R.marcador.p)}</td></tr>`);
+  e('goles','goles');e('tiros','tiros totales');e('arco','tiros al arco');e('corners','córners');e('tarjetas','tarjetas');e('faltas','faltas');
+  return `<section class="card" style="margin-top:28px;border:2px solid var(--pitch2)"><h2>Dato general del partido</h2><p class="note">Lo que el modelo ve más probable. Las líneas "+" son las más altas con al menos 70% de probabilidad.</p><div class="grid"><div><h3>Lo más probable</h3><table><tbody>${li.join('')}</tbody></table></div><div><h3>Número exacto más probable</h3><table><tbody>${ex.join('')}</tbody></table><p class="note">Un número exacto casi nunca pasa del 25%: hay muchos valores posibles cerca.</p></div></div></section>`;
+}
 function rng(r,u){return [r.min===r.max?`${r.min} ${u}`:`Entre ${r.min} y ${r.max} ${u}`,`Probabilidad de ese rango: ${pct(r.prob)}. Promedio esperado ${r.media.toFixed(1)}`]}
 function detail(i){
   const p=D.partidos[i],x=p.prediccion;$('back').hidden=false;location.hash='p'+p.id;
@@ -88,13 +108,14 @@ function detail(i){
    <div class="teams note" style="color:#b9d3c6;font-size:13px"><span>Gana local</span><span>Empate</span><span>Gana visita</span></div>
   </section>
   <h2 style="margin-top:24px">Predicción</h2>
-  <div class="grid">${C('Ganador',win[0],'Probabilidad '+pct(win[1]))}${C('Marcador más probable',sc.l+' - '+sc.v,'Probabilidad '+pct(sc.p)+'. Le siguen '+x.marcadores.slice(1,3).map(s=>s.l+'-'+s.v).join(' y '))}${C('Goles',...rng(x.rangos.goles,'goles'))}${C('Ambos marcan',x.ambos>=0.5?'Sí':'No','Probabilidad '+pct(Math.max(x.ambos,1-x.ambos)))}${C('Tiros al arco',...rng(x.rangos.arco,'tiros'))}${C('Córners',...rng(x.rangos.corners,'córners'))}${C('Tarjetas',...rng(x.rangos.tarjetas,'tarjetas'))}${C('Faltas',...rng(x.rangos.faltas,'faltas'))}${all[0]?C('Quién patea al arco',all[0][0].nombre+' ('+all[0][1]+')',pct(all[0][0].arco)+' de al menos un tiro al arco'+(all[1]?'. Le sigue '+all[1][0].nombre+' con '+pct(all[1][0].arco):'')):''}</div>
+  <div class="grid">${C('Ganador',win[0],'Probabilidad '+pct(win[1]))}${C('Marcador más probable',sc.l+' - '+sc.v,'Probabilidad '+pct(sc.p)+'. Le siguen '+x.marcadores.slice(1,3).map(s=>s.l+'-'+s.v).join(' y '))}${C('Goles',...rng(x.rangos.goles,'goles'))}${C('Ambos marcan',x.ambos>=0.5?'Sí':'No','Probabilidad '+pct(Math.max(x.ambos,1-x.ambos)))}${C('Tiros al arco',...rng(x.rangos.arco,'tiros'))}${x.rangos.tiros?C('Tiros totales',...rng(x.rangos.tiros,'tiros')):''}${C('Córners',...rng(x.rangos.corners,'córners'))}${C('Tarjetas',...rng(x.rangos.tarjetas,'tarjetas'))}${C('Faltas',...rng(x.rangos.faltas,'faltas'))}${all[0]?C('Quién patea al arco',all[0][0].nombre+' ('+all[0][1]+')',pct(all[0][0].arco)+' de al menos un tiro al arco'+(all[1]?'. Le sigue '+all[1][0].nombre+' con '+pct(all[1][0].arco):'')):''}</div>
   <h2 style="margin-top:28px">Contexto de los equipos</h2>
   <div class="grid">${ctx(L,p.local)}${ctx(V,p.visita)}</div>
   <h2 style="margin-top:28px">Jugadores</h2>
   <div class="grid">${pl(L,x.jugadores.local)}${pl(V,x.jugadores.visita)}</div>
   <h2 style="margin-top:28px">Todas las probabilidades</h2>
-  <div class="grid">${tb('Resultado',[['Gana '+L,r.local],['Empate',r.empate],['Gana '+V,r.visita],['Ambos marcan: sí',x.ambos]])}${tb('Goles',[...ou(M.goles),...tm(M.golesLocal,L),...tm(M.golesVisita,V)])}${tb('Tiros al arco',[...ou(M.arco),...tm(M.arcoLocal,L),...tm(M.arcoVisita,V)])}${tb('Córners',[...ou(M.corners),...tm(M.cornersLocal,L),...tm(M.cornersVisita,V)])}${tb('Tarjetas',[...ou(M.tarjetas),...tm(M.tarjetasLocal,L),...tm(M.tarjetasVisita,V)])}${tb('Faltas',ou(M.faltas))}</div>
+  <div class="grid">${tb('Resultado',[['Gana '+L,r.local],['Empate',r.empate],['Gana '+V,r.visita],['Ambos marcan: sí',x.ambos]])}${tb('Goles',[...ou(M.goles),...tm(M.golesLocal,L),...tm(M.golesVisita,V)])}${tb('Tiros al arco',[...ou(M.arco),...tm(M.arcoLocal,L),...tm(M.arcoVisita,V)])}${M.tiros?tb('Tiros totales',ou(M.tiros)):''}${tb('Córners',[...ou(M.corners),...tm(M.cornersLocal,L),...tm(M.cornersVisita,V)])}${tb('Tarjetas',[...ou(M.tarjetas),...tm(M.tarjetasLocal,L),...tm(M.tarjetasVisita,V)])}${tb('Faltas',ou(M.faltas))}</div>
+  ${resumen(x,L,V,all)}
   <p class="note" style="margin-top:20px">Son probabilidades, no certezas. Ningún modelo acierta siempre.</p>`;
   window.scrollTo(0,0);
 }

@@ -56,7 +56,7 @@ async function summary(lg, id) {
 
 function teamProfile(teamId, games) {
   // Promedios por partido: a favor y en contra. Peso mayor a los partidos recientes.
-  const acc = { n: 0, gf: 0, ga: 0, cf: 0, ca: 0, sf: 0, sa: 0, fc: 0, k: 0 }; const pl = {};
+  const acc = { n: 0, gf: 0, ga: 0, cf: 0, ca: 0, sf: 0, sa: 0, tf: 0, ta: 0, fc: 0, k: 0 }; const pl = {};
   games.forEach((g, idx) => {
     const me = g.equipos.find(e => e.id == teamId), op = g.equipos.find(e => e.id != teamId);
     const sm = g.stats.find(t => t.id == teamId)?.s, so = g.stats.find(t => t.id != teamId)?.s;
@@ -67,6 +67,7 @@ function teamProfile(teamId, games) {
     acc.n += w; acc.gf += w * me.goles; acc.ga += w * op.goles;
     acc.cf += w * (corners(sm) ?? 0); acc.ca += w * (corners(so) ?? 0);
     acc.sf += w * (shots(sm) ?? 0); acc.sa += w * (shots(so) ?? 0);
+    acc.tf += w * (pick(sm, 'totalShots') ?? 0); acc.ta += w * (pick(so, 'totalShots') ?? 0);
     acc.fc += w * (pick(sm, 'foulsCommitted', 'fouls') ?? 0);
     acc.k += w * ((pick(sm, 'yellowCards') ?? 0) + (pick(sm, 'redCards') ?? 0));
     const ros = g.jugadores.find(r => r.id == teamId)?.lista || [];
@@ -79,7 +80,7 @@ function teamProfile(teamId, games) {
     });
   });
   if (!acc.n) return null;
-  const t = {}; for (const k of ['gf', 'ga', 'cf', 'ca', 'sf', 'sa', 'fc', 'k']) t[k] = acc[k] / acc.n;
+  const t = {}; for (const k of ['gf', 'ga', 'cf', 'ca', 'sf', 'sa', 'tf', 'ta', 'fc', 'k']) t[k] = acc[k] / acc.n;
   t.partidos = games.length;
   t.jugadores = Object.entries(pl).filter(([, q]) => q.min >= 120).map(([id, q]) => ({
     id, nombre: q.nombre, partidos: q.partidos,
@@ -181,7 +182,7 @@ async function main() {
     });
     const profs = Object.values(prof).filter(Boolean);
     const avg = k => profs.reduce((s, p) => s + p[k], 0) / Math.max(1, profs.length);
-    const liga = { g: avg('gf') || 1.3, c: avg('cf') || 4.8, s: avg('sf') || 4, f: avg('fc') || 12, k: avg('k') || 2.2 };
+    const liga = { g: avg('gf') || 1.3, c: avg('cf') || 4.8, s: avg('sf') || 4, t: avg('tf') || 11, f: avg('fc') || 12, k: avg('k') || 2.2 };
     for (const e of evs) {
       const c = e.competitions[0], H = c.competitors.find(x => x.homeAway === 'home'), A = c.competitors.find(x => x.homeAway === 'away');
       const ph = prof[H.id] && structuredClone(prof[H.id]), pa = prof[A.id] && structuredClone(prof[A.id]);
