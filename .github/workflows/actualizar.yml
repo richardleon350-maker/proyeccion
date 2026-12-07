@@ -1,0 +1,28 @@
+name: Actualizar predicciones
+on:
+  schedule:
+    - cron: "0 11,17,22 * * *"   # 6:00, 12:00 y 17:00 hora de Ecuador
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: actualizar
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/fetch.mjs
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+          FOOTBALLDATA_KEY: ${{ secrets.FOOTBALLDATA_KEY }}
+      - name: Guardar datos
+        run: |
+          git config user.name "proyeccion-bot"
+          git config user.email "proyeccion-bot@users.noreply.github.com"
+          git add docs/data data/cache
+          git diff --cached --quiet || git commit -m "Actualizar predicciones"
+          git push

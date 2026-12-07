@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyección de partido</title>
+<meta name="claude:search" content="Motor de proyección de partidos de fútbol que calcula probabilidades de posibles resultados: resultado 1X2, marcador exacto, goles más/menos, ambos marcan, córners, tiros al arco, faltas, tarjetas y tiros por jugador. Se editan promedios de cada equipo, bajas, árbitro y jugadores, y se comparan las resumen de predicción por categoría. Tablero verde de cancha con mapa de calor de marcadores.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: herramienta de trabajo seria, como la planilla de un analista de apuestas.
+   IDEA: la hoja de partido de un analista: marcador, mapa de calor y planilla de mercados.
+   PICTURE: mapa de calor de marcadores exactos, grande, junto a la barra 1X2.
+   COLOUR and TYPE: verde cancha dominante, blanco tiza, amarillo de foco como acento; Barlow Condensed para cifras, Inter para texto.
+   LAYOUT: banda verde con partido y mapa; debajo, mercados en columnas; al final, datos editables. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f3,#0b1a14);--ink:light-dark(#10201a,#e8efe9);--mut:light-dark(#5a6b62,#9db1a6);--card:light-dark(#fff,#11261d);--line:light-dark(#dfe6e1,#1f3a2d);--pitch:#0f3d2e;--pitch2:#155240;--chalk:#f3f7f2;--acc:#f2d21b;--pos:light-dark(#0d7a45,#4ad18a);--neg:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:linear-gradient(180deg,var(--pitch),var(--pitch2));color:var(--chalk)}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:30px;margin-bottom:14px}h3{font-size:21px;margin-bottom:8px}
+.note{font-size:13px;color:var(--mut)}.hero .note{color:#b9d3c6}
+.match{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:22px;align-items:start}
+.num{font-family:"Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.teams{display:flex;justify-content:space-between;gap:12px;font-size:20px;font-weight:600;margin-bottom:10px}
+.xg{font-size:clamp(40px,6vw,60px);font-weight:700;color:var(--acc);line-height:1}
+.bar{display:flex;height:44px;border-radius:6px;overflow:hidden;margin:14px 0 6px}
+.bar div{display:flex;align-items:center;justify-content:center;font:700 18px "Barlow Condensed";color:#10201a;white-space:nowrap}
+.legend{display:flex;justify-content:space-between;font-size:13px;color:#b9d3c6}
+.heat{display:grid;gap:3px}
+.heat div{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font:600 13px "Barlow Condensed";border-radius:3px}
+.heat .ax{background:none;color:#b9d3c6}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}
+.kpi{background:rgba(255,255,255,.07);border-radius:8px;padding:10px 12px}
+.kpi b{display:block;font:700 28px "Barlow Condensed";color:var(--chalk)}.kpi span{font-size:13px;color:#b9d3c6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td input{width:64px;padding:6px;font-size:16px;text-align:right}
+.pb{display:inline-block;width:70px;height:8px;background:var(--line);border-radius:4px;margin-right:8px;vertical-align:middle;overflow:hidden}.pb i{display:block;height:100%;background:var(--pitch2)}
+.vd b{display:block;font:700 26px/1.1 "Barlow Condensed";margin:2px 0 4px}.vd span{font-size:14px;color:var(--mut)}
+input,select{font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+input:focus,select:focus,button:focus{outline:3px solid var(--acc);outline-offset:1px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.fields{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:6px 10px;align-items:center;font-size:14px}
+.fields input{width:100%;text-align:right}
+button{font:600 15px Inter;min-height:44px;padding:0 16px;border-radius:6px;border:0;background:var(--pitch);color:var(--chalk);cursor:pointer}
+button.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pl{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr)) 44px;gap:6px;margin-bottom:6px}
+.pl input{min-width:0;width:100%;padding:8px 6px}
+.pl .h{font-size:12px;color:var(--mut)}
+pre,.scroll{overflow-x:auto}
+@media(max-width:760px){.match{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.pl{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}.pl .h{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar div{transition:flex-basis .4s}}
+</style></head><body>
+<section class="band hero"><div class="wrap">
+  <h1 id="title">Proyección del partido</h1>
+  <p class="note">Datos de ejemplo, no reales: edítalos abajo o espera a que se conecten las fuentes automáticas.</p>
+  <div class="match">
+    <div>
+      <div class="teams"><span id="nh">Local</span><span id="na">Visitante</span></div>
+      <div class="teams"><span class="xg num" id="xh">0.0</span><span class="note" style="align-self:end">goles esperados</span><span class="xg num" id="xa">0.0</span></div>
+      <div class="bar" id="bar"></div>
+      <div class="legend"><span>Gana local</span><span>Empate</span><span>Gana visita</span></div>
+      <div class="kpis" id="kpis"></div>
+    </div>
+    <div>
+      <h3>Marcadores exactos más probables</h3>
+      <div class="heat" id="heat"></div>
+      <p class="note">Filas: goles del local. Columnas: goles de la visita.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Predicción del partido</h2>
+  <div class="grid" id="verdict" style="margin-bottom:28px"></div>
+  <h2>Todas las probabilidades</h2>
+  <div class="grid" id="markets"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Jugadores: tiros y gol</h2>
+  <div class="grid" id="players"></div>
+</div></section>
+
+<section class="band" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Datos del partido</h2>
+  <p class="note">Promedios por partido de esta temporada, en la condición de local o visita. Las bajas y la forma ajustan el ataque y la defensa.</p>
+  <div class="form" id="form"></div>
+  <h3 style="margin-top:24px">Jugadores</h3>
+  <p class="note">Por 90 minutos. "% goles" es la parte de los goles del equipo que anota ese jugador.</p>
+  <div class="form" id="pform"></div>
+  <div class="row" style="margin-top:18px"><button id="reset" class="alt">Volver al ejemplo</button><span class="note" id="saved"></span></div>
+  <details style="margin-top:22px"><summary>Cómo calcula</summary>
+  <p>Goles: Poisson con la fuerza de ataque de cada equipo por la debilidad defensiva del rival, dividida por el promedio de la liga. Córners, tiros al arco, faltas y tarjetas: binomial negativa (tienen más variación que un Poisson), con el mismo cruce ataque contra defensa y el factor del árbitro en tarjetas y faltas. Jugadores: su ritmo por 90 minutos por los minutos esperados, escalado por cuánto atacará su equipo en este partido. Las bajas restan ataque o suman goles en contra en el porcentaje indicado.</p>
+  <p>Ningún modelo da 99% de certeza. Los rangos de la predicción cubren cerca del 70% de los casos. Lo que sí se puede medir es la calibración: que los eventos marcados al 60% ocurran cerca del 60% de las veces.</p>
+  </details>
+</div></section>
+
+<script>
+{
+const KEY='proyeccion-v1';
+const SAMPLE={liga:{g:1.25,c:4.8,s:4.1,f:13.0,k:2.3},ref:{k:5.6,f:27},rival:0,
+ h:{n:'Equipo Local',gf:1.7,ga:0.9,cf:6.1,ca:4.0,sf:5.4,sa:3.3,fc:12.4,k:2.1,ofe:0,def:0,forma:0},
+ a:{n:'Equipo Visitante',gf:1.1,ga:1.4,cf:4.3,ca:5.6,sf:3.6,sa:4.8,fc:14.1,k:2.7,ofe:10,def:0,forma:0},
+ ph:[{n:'Delantero A',m:85,s:3.2,t:1.4,p:32},{n:'Extremo B',m:75,s:2.1,t:0.8,p:15},{n:'Volante C',m:88,s:1.3,t:0.4,p:8}],
+ pa:[{n:'Delantero D',m:80,s:2.6,t:1.1,p:30},{n:'Mediapunta E',m:70,s:1.8,t:0.6,p:14}]};
+let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S||!S.h)S=structuredClone(SAMPLE);
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lg=x=>{const g=[676.5203681218851,-1259.1392167224028,771.32342877765313,-176.61502916214059,12.507343278686905,-0.13857109526572012,9.9843695780195716e-6,1.5056327351493116e-7];if(x<0.5)return Math.log(Math.PI/Math.sin(Math.PI*x))-lg(1-x);x-=1;let a=0.99999999999980993;const t=x+7.5;g.forEach((c,i)=>a+=c/(x+i+1));return 0.5*Math.log(2*Math.PI)+(x+0.5)*Math.log(t)-t+Math.log(a)};
+const pois=(k,l)=>Math.exp(-l+k*Math.log(l)-lg(k+1));
+const nb=(k,mu,r)=>Math.exp(lg(k+r)-lg(r)-lg(k+1)+r*Math.log(r/(r+mu))+k*Math.log(mu/(r+mu)));
+const dist=(mu,r,n=40)=>Array.from({length:n},(_,k)=>r?nb(k,mu,r):pois(k,mu));
+const over=(d,line)=>1-d.slice(0,Math.floor(line)+1).reduce((a,b)=>a+b,0);
+const conv=(a,b)=>{const o=new Array(a.length+b.length).fill(0);a.forEach((x,i)=>b.forEach((y,j)=>o[i+j]+=x*y));return o};
+const pct=p=>(p*100).toFixed(p<0.1?1:0)+'%';
+
+function model(){
+ const L=S.liga,h=S.h,a=S.a;
+ const att=t=>(1-t.ofe/100)*(1+t.forma/100), leak=t=>(1+t.def/100);
+ const xg=(t,o)=>t.gf*o.ga/L.g*att(t)*leak(o);
+ const x=(t,o,f,c,base)=>t[f]*o[c]/base*(0.5+0.5*att(t))*(0.7+0.3*leak(o));
+ const refK=S.ref.k/(2*L.k), refF=S.ref.f/(2*L.f), riv=1+S.rival/100;
+ const m={gh:xg(h,a),ga:xg(a,h),ch:x(h,a,'cf','ca',L.c),ca:x(a,h,'cf','ca',L.c),sh:x(h,a,'sf','sa',L.s),sa:x(a,h,'sf','sa',L.s),
+  fh:h.fc*refF*riv,fa:a.fc*refF*riv,kh:h.k*refK*riv,ka:a.k*refK*riv};
+ m.base={sh:h.sf,sa:a.sf};return m;
+}
+function render(){
+ const m=model(),h=S.h,a=S.a;
+ $('nh').textContent=h.n;{const x=$('pt-ph'),y=$('pt-pa');if(x)x.textContent=h.n;if(y)y.textContent=a.n}$('na').textContent=a.n;$('title').textContent=h.n+' contra '+a.n;
+ $('xh').textContent=m.gh.toFixed(2);$('xa').textContent=m.ga.toFixed(2);
+ const dh=dist(m.gh,0,11),da=dist(m.ga,0,11);let H=0,D=0,A=0;const mx=[];
+ dh.forEach((p,i)=>da.forEach((q,j)=>{const v=p*q;if(i>j)H+=v;else if(i==j)D+=v;else A+=v;if(i<6&&j<6)mx.push([i,j,v])}));
+ const T=H+D+A;H/=T;D/=T;A/=T;
+ $('bar').innerHTML=[[H,'#f2d21b'],[D,'#cfdcd4'],[A,'#7fd3a8']].map(([p,c])=>`<div style="flex-basis:${p*100}%;background:${c}">${pct(p)}</div>`).join('');
+ const top=Math.max(...mx.map(r=>r[2]));
+ let ht='<div class="ax"></div>'+[0,1,2,3,4,5].map(j=>`<div class="ax">${j}</div>`).join('');
+ for(let i=0;i<6;i++){ht+=`<div class="ax">${i}</div>`;for(let j=0;j<6;j++){const v=mx[i*6+j][2],t=v/top;ht+=`<div title="${i}-${j}" style="background:rgba(242,210,27,${(0.08+0.92*t).toFixed(2)});color:${t>0.45?'#10201a':'#e8efe9'}">${(v*100).toFixed(1)}</div>`}}
+ const hm=$('heat');hm.style.gridTemplateColumns='repeat(7,minmax(0,1fr))';hm.innerHTML=ht;
+ const tg=conv(dh,da),btts=(1-dh[0])*(1-da[0]);
+ const R=(mu,disp)=>dist(mu,disp);
+ const tc=R(m.ch+m.ca,9),ts=R(m.sh+m.sa,14),tf=R(m.fh+m.fa,25),tk=R(m.kh+m.ka,6);
+ $('kpis').innerHTML=[['Goles totales esperados',(m.gh+m.ga).toFixed(1)],['Córners esperados',(m.ch+m.ca).toFixed(1)],['Tiros al arco esperados',(m.sh+m.sa).toFixed(1)],['Faltas esperadas',(m.fh+m.fa).toFixed(0)],['Tarjetas esperadas',(m.kh+m.ka).toFixed(1)]].map(([l,v])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+ const ou=(id,d,lines)=>lines.flatMap(l=>[[id+'o'+l,'Más de '+l,over(d,l)],[id+'u'+l,'Menos de '+l,1-over(d,l)]]);
+ const team=(id,mu,disp,lines,nm)=>lines.map(l=>[id+l,nm+' más de '+l,over(R(mu,disp),l)]);
+ const M=[
+  ['Resultado',[['1','Gana '+h.n,H],['X','Empate',D],['2','Gana '+a.n,A],['1X','Local o empate',H+D],['X2','Empate o visita',D+A],['bt','Ambos marcan: sí',btts],['bn','Ambos marcan: no',1-btts]]],
+  ['Goles',[...ou('g',tg,[0.5,1.5,2.5,3.5]),...team('gh',m.gh,0,[0.5,1.5],h.n),...team('ga',m.ga,0,[0.5,1.5],a.n)]],
+  ['Córners',[...ou('c',tc,[7.5,8.5,9.5,10.5,11.5]),...team('ch',m.ch,9,[3.5,4.5,5.5],h.n),...team('ca',m.ca,9,[3.5,4.5,5.5],a.n)]],
+  ['Tiros al arco',[...ou('s',ts,[6.5,7.5,8.5,9.5]),...team('sh',m.sh,14,[3.5,4.5],h.n),...team('sa',m.sa,14,[3.5,4.5],a.n)]],
+  ['Faltas',[...ou('f',tf,[22.5,24.5,26.5,28.5])]],
+  ['Tarjetas',[...ou('k',tk,[3.5,4.5,5.5]),...team('kh',m.kh,6,[1.5,2.5],h.n),...team('ka',m.ka,6,[1.5,2.5],a.n)]]];
+ $('markets').innerHTML=M.map(([t,rows])=>`<div class="card"><h3>${esc(t)}</h3><div class="scroll"><table><thead><tr><th>Posible resultado</th><th>Probabilidad</th></tr></thead><tbody>${rows.map(r=>row(...r)).join('')}</tbody></table></div></div>`).join('');
+ const P=(list,tm,mu,base,gl)=>`<div class="card"><h3>${esc(tm)}</h3><div class="scroll"><table><thead><tr><th>Jugador</th><th>1+ tiro</th><th>1+ al arco</th><th>2+ al arco</th><th>Anota</th></tr></thead><tbody>${list.map(p=>{const f=(p.m/90)*(mu/base),ls=p.s*f,lt=p.t*f,lgx=gl*p.p/100*(p.m/90>0.9?1:p.m/90/0.9);return `<tr><td>${esc(p.n)}</td><td>${pct(1-Math.exp(-ls))}</td><td>${pct(1-Math.exp(-lt))}</td><td>${pct(1-Math.exp(-lt)*(1+lt))}</td><td>${pct(1-Math.exp(-lgx))}</td></tr>`}).join('')}</tbody></table></div></div>`;
+ const sc=mx.reduce((b,r)=>r[2]>b[2]?r:b),win=H>=D&&H>=A?['Gana '+h.n,H]:A>=D?['Gana '+a.n,A]:['Empate',D];
+ const all=[...S.ph.map(p=>[p,h.n,m.sh,m.base.sh]),...S.pa.map(p=>[p,a.n,m.sa,m.base.sa])].map(([p,t,mu,b])=>[p.n,t,1-Math.exp(-p.t*(p.m/90)*(mu/b))]).sort((x,y)=>y[2]-x[2]);
+ const V=(t,v,sub)=>`<div class="card vd"><span>${esc(t)}</span><b>${esc(v)}</b><span>${esc(sub)}</span></div>`;
+ const rr=(d,u)=>{const[lo,hi,c]=rng(d);return [lo==hi?lo+' '+u:`Entre ${lo} y ${hi} ${u}`,'Probabilidad de caer en ese rango: '+pct(c)]};
+ $('verdict').innerHTML=V('Ganador',win[0],'Probabilidad '+pct(win[1]))+V('Marcador más probable',sc[0]+' - '+sc[1],'Probabilidad '+pct(sc[2])+'. Es el más probable, no uno seguro.')+V('Goles en el partido',...rr(tg,'goles'))+V('Ambos marcan',btts>=0.5?'Sí':'No','Probabilidad '+pct(Math.max(btts,1-btts)))+V('Tiros al arco',...rr(ts,'tiros'))+V('Córners',...rr(tc,'córners'))+V('Tarjetas',...rr(tk,'tarjetas'))+V('Faltas',...rr(tf,'faltas'))+(all[0]?V('Quién patea al arco',all[0][0]+' ('+all[0][1]+')',pct(all[0][2])+' de hacer al menos un tiro al arco'+(all[1]?'. Le sigue '+all[1][0]+' con '+pct(all[1][2]):'')):'');
+ $('players').innerHTML=P(S.ph,h.n,m.sh,m.base.sh,m.gh)+P(S.pa,a.n,m.sa,m.base.sa,m.ga);
+ try{localStorage.setItem(KEY,JSON.stringify(S));$('saved').textContent='Guardado en este navegador.'}catch(e){}
+}
+function row(id,label,p){return `<tr><td>${esc(label)}</td><td class="num"><span class="pb"><i style="width:${(p*100).toFixed(1)}%"></i></span>${pct(p)}</td></tr>`}
+const rng=(d,c=0.7)=>{const m=d.indexOf(Math.max(...d));let lo=m,hi=m,acc=d[m];while(acc<c){const l=lo>0?d[lo-1]:-1,r=hi<d.length-1?d[hi+1]:-1;if(l>=r){lo--;acc+=l}else{hi++;acc+=r}}return [lo,hi,acc]};
+
+const F=[['gf','Goles a favor'],['ga','Goles en contra'],['cf','Córners a favor'],['ca','Córners en contra'],['sf','Tiros al arco a favor'],['sa','Tiros al arco en contra'],['fc','Faltas cometidas'],['k','Tarjetas recibidas'],['ofe','Bajas en ataque (% menos)'],['def','Bajas en defensa (% más goles en contra)'],['forma','Forma y motivación (% de −15 a +15)']];
+const inp=(path,v,type='number')=>`<input type="${type}" step="any" data-k="${path}" value="${esc(v)}">`;
+function buildForm(){
+ const tm=(k,lbl)=>`<div class="card"><h3>${lbl}</h3><div class="fields"><label>Nombre</label>${inp(k+'.n',S[k].n,'text')}${F.map(([f,l])=>`<label>${l}</label>${inp(k+'.'+f,S[k][f])}`).join('')}</div></div>`;
+ $('form').innerHTML=tm('h','Local')+tm('a','Visitante')+`<div class="card"><h3>Liga, árbitro y contexto</h3><div class="fields">
+ <label>Goles por equipo (liga)</label>${inp('liga.g',S.liga.g)}<label>Córners por equipo (liga)</label>${inp('liga.c',S.liga.c)}<label>Tiros al arco por equipo (liga)</label>${inp('liga.s',S.liga.s)}<label>Faltas por equipo (liga)</label>${inp('liga.f',S.liga.f)}<label>Tarjetas por equipo (liga)</label>${inp('liga.k',S.liga.k)}
+ <label>Árbitro: tarjetas por partido</label>${inp('ref.k',S.ref.k)}<label>Árbitro: faltas por partido</label>${inp('ref.f',S.ref.f)}<label>Clásico o partido caliente (% más faltas y tarjetas)</label>${inp('rival',S.rival)}</div></div>`;
+ const pl=k=>`<div class="card"><h3 id="pt-${k}">${esc(S[k=='ph'?'h':'a'].n)}</h3><div class="pl"><span class="h">Nombre</span><span class="h">Min.</span><span class="h">Tiros/90</span><span class="h">Al arco/90</span><span class="h">% goles</span><span></span></div>${S[k].map((p,i)=>`<div class="pl">${inp(k+'.'+i+'.n',p.n,'text')}${inp(k+'.'+i+'.m',p.m)}${inp(k+'.'+i+'.s',p.s)}${inp(k+'.'+i+'.t',p.t)}${inp(k+'.'+i+'.p',p.p)}<button class="alt" data-del="${k}.${i}" aria-label="Quitar jugador">×</button></div>`).join('')}<button class="alt" data-add="${k}">Añadir jugador</button></div>`;
+ $('pform').innerHTML=pl('ph')+pl('pa');
+}
+const set=(path,v)=>{const ks=path.split('.');let o=S;ks.slice(0,-1).forEach(k=>o=o[k]);const last=ks.at(-1);o[last]=(last==='n')?v:(parseFloat(v)||0)};
+document.addEventListener('input',e=>{const k=e.target.dataset.k;if(!k)return;set(k,e.target.value);render()});
+document.addEventListener('click',e=>{const t=e.target;
+ if(t.dataset.add){S[t.dataset.add].push({n:'Jugador nuevo',m:60,s:1,t:0.4,p:5});buildForm();render()}
+ if(t.dataset.del){const[k,i]=t.dataset.del.split('.');S[k].splice(+i,1);buildForm();render()}
+ if(t.id==='reset'){S=structuredClone(SAMPLE);buildForm();render()}});
+buildForm();render();
+}
+</script>
+</body></html>

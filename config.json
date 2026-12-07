@@ -1,0 +1,11 @@
+{
+  "dias_adelante": 3,
+  "partidos_historial": 10,
+  "ligas": [
+    {"espn": "ecu.1", "nombre": "LigaPro Ecuador", "apifootball": 242, "footballdata": null},
+    {"espn": "esp.1", "nombre": "LaLiga", "apifootball": 140, "footballdata": "PD"},
+    {"espn": "eng.1", "nombre": "Premier League", "apifootball": 39, "footballdata": "PL"},
+    {"espn": "ita.1", "nombre": "Serie A", "apifootball": 135, "footballdata": "SA"},
+    {"espn": "uefa.champions", "nombre": "Champions League", "apifootball": 2, "footballdata": "CL"}
+  ]
+}

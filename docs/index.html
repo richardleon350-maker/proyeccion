@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyección</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f3,#0b1a14);--ink:light-dark(#10201a,#e8efe9);--mut:light-dark(#5a6b62,#9db1a6);--card:light-dark(#fff,#11261d);--line:light-dark(#dfe6e1,#1f3a2d);--pitch:#0f3d2e;--pitch2:#155240;--chalk:#f3f7f2;--acc:#f2d21b;--warn:light-dark(#b3261e,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.hero{background:linear-gradient(180deg,var(--pitch),var(--pitch2));color:var(--chalk)}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:28px;margin:0 0 12px}h3{font-size:20px;margin:0 0 8px}
+.note{font-size:13px;color:var(--mut)}.hero .note{color:#b9d3c6}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select,button{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button{cursor:pointer}button:focus,select:focus,a:focus{outline:3px solid var(--acc);outline-offset:1px}
+.list{display:grid;gap:8px}
+.m{display:grid;grid-template-columns:70px minmax(0,1fr) 150px;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-align:left;width:100%}
+.m .t{font:700 20px "Barlow Condensed"}.m .p{font:600 15px "Barlow Condensed";text-align:right;white-space:nowrap}
+.day{font:700 22px "Barlow Condensed";margin:18px 0 6px}
+.bar{display:flex;height:40px;border-radius:6px;overflow:hidden;margin:12px 0 4px}
+.bar div{display:flex;align-items:center;justify-content:center;font:700 17px "Barlow Condensed";color:#10201a;white-space:nowrap}
+.xg{font:700 clamp(38px,6vw,56px)/1 "Barlow Condensed";color:var(--acc)}
+.teams{display:flex;justify-content:space-between;gap:10px;font-size:19px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.vd b{display:block;font:700 25px/1.1 "Barlow Condensed";margin:2px 0 4px}.vd span{font-size:14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}th{font-size:13px;color:var(--mut);font-weight:600}
+.pb{display:inline-block;width:60px;height:8px;background:var(--line);border-radius:4px;margin-right:8px;vertical-align:middle;overflow:hidden}.pb i{display:block;height:100%;background:var(--pitch2)}
+.alert{color:var(--warn);font-weight:600}
+ul{padding-left:18px;margin:6px 0}li{margin:4px 0}a{color:inherit}
+.scroll{overflow-x:auto}
+@media(max-width:600px){.m{grid-template-columns:52px minmax(0,1fr)}.m .p{grid-column:2;text-align:left}table{font-size:13px}}
+</style></head><body>
+<header class="band hero"><div class="wrap">
+  <h1>Predicciones de los próximos partidos</h1>
+  <p class="note" id="upd">Cargando datos…</p>
+  <div class="row" style="margin-top:12px"><select id="lg" aria-label="Liga"></select><button id="back" hidden>Volver a la lista</button></div>
+</div></header>
+<main class="band"><div class="wrap" id="app"></div></main>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=p=>(p*100).toFixed(p<0.1?1:0)+'%';
+const TZ='America/Guayaquil';
+const day=d=>new Date(d).toLocaleDateString('es-EC',{timeZone:TZ,weekday:'long',day:'numeric',month:'long'});
+const hour=d=>new Date(d).toLocaleTimeString('es-EC',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
+let D=null;
+const pr=p=>`<span class="pb"><i style="width:${(p*100).toFixed(1)}%"></i></span>${pct(p)}`;
+function list(){
+  $('back').hidden=true;const f=$('lg').value;
+  const ps=D.partidos.filter(p=>!f||p.liga===f);
+  if(!ps.length){$('app').innerHTML='<p>No hay partidos próximos para esta selección.</p>';return}
+  let last='',h='';
+  ps.forEach((p,i)=>{const d=day(p.fecha);if(d!==last){h+=`<div class="day">${esc(d)}</div>`;last=d}
+    const r=p.prediccion?.resultado;
+    h+=`<button class="m" data-i="${D.partidos.indexOf(p)}"><span class="num">${esc(hour(p.fecha))}</span><span><span class="t">${esc(p.local.nombre)} vs ${esc(p.visita.nombre)}</span><br><span class="note">${esc(p.liga)}</span></span><span class="p">${r?`L ${pct(r.local)} · E ${pct(r.empate)} · V ${pct(r.visita)}`:'Sin datos suficientes'}</span></button>`});
+  $('app').innerHTML=`<div class="list">${h}</div>`;
+}
+function rng(r,u){return [r.min===r.max?`${r.min} ${u}`:`Entre ${r.min} y ${r.max} ${u}`,`Probabilidad de ese rango: ${pct(r.prob)}. Promedio esperado ${r.media.toFixed(1)}`]}
+function detail(i){
+  const p=D.partidos[i],x=p.prediccion;$('back').hidden=false;location.hash='p'+p.id;
+  if(!x){$('app').innerHTML=`<h2>${esc(p.local.nombre)} vs ${esc(p.visita.nombre)}</h2><p>Todavía no hay suficientes partidos jugados de alguno de los dos equipos para predecir este encuentro.</p>`;return}
+  const r=x.resultado,L=p.local.nombre,V=p.visita.nombre;
+  const win=r.local>=r.empate&&r.local>=r.visita?['Gana '+L,r.local]:r.visita>=r.empate?['Gana '+V,r.visita]:['Empate',r.empate];
+  const sc=x.marcadores[0];
+  const all=[...x.jugadores.local.map(j=>[j,L]),...x.jugadores.visita.map(j=>[j,V])].sort((a,b)=>b[0].arco-a[0].arco);
+  const C=(t,v,s)=>`<div class="card vd"><span>${esc(t)}</span><b>${esc(v)}</b><span>${esc(s)}</span></div>`;
+  const tb=(t,rows)=>`<div class="card"><h3>${esc(t)}</h3><div class="scroll"><table><thead><tr><th>Posible resultado</th><th>Probabilidad</th></tr></thead><tbody>${rows.map(([l,v])=>`<tr><td>${esc(l)}</td><td>${pr(v)}</td></tr>`).join('')}</tbody></table></div></div>`;
+  const ou=(a,pre='')=>a.flatMap(o=>[[pre+'Más de '+o.linea,o.mas],[pre+'Menos de '+o.linea,1-o.mas]]);
+  const tm=(a,n)=>a.map(o=>[n+': más de '+o.linea,o.mas]);
+  const M=x.mercados;
+  const pl=(t,js)=>`<div class="card"><h3>${esc(t)}</h3><div class="scroll"><table><thead><tr><th>Jugador</th><th>1+ tiro</th><th>1+ al arco</th><th>2+ al arco</th><th>Anota</th></tr></thead><tbody>${js.map(j=>`<tr><td>${esc(j.nombre)}<br><span class="note">${j.min} min esperados</span></td><td>${pct(j.tiro)}</td><td>${pct(j.arco)}</td><td>${pct(j.arco2)}</td><td>${pct(j.gol)}</td></tr>`).join('')||'<tr><td colspan="5">Sin datos de jugadores</td></tr>'}</tbody></table></div></div>`;
+  const ctx=(t,e)=>`<div class="card"><h3>${esc(t)}</h3>${e.tabla?`<p>Posición ${esc(e.tabla.pos)}, ${esc(e.tabla.pts)} puntos${e.tabla.forma?', forma '+esc(e.tabla.forma):''}</p>`:''}<p class="note">Basado en ${esc(e.partidos)} partidos recientes.</p><b>Bajas</b>${e.bajas?.length?`<ul>${e.bajas.map(b=>`<li>${esc(b.jugador)}: ${esc(b.motivo||b.tipo)}${b.impacto?` <span class="alert">(${esc(b.impacto)})</span>`:''}</li>`).join('')}</ul>`:'<p class="note">Sin bajas reportadas.</p>'}<b>Noticias</b>${e.noticias?.length?`<ul>${e.noticias.map(n=>`<li>${n.alerta?'<span class="alert">Atención: </span>':''}${n.url?`<a href="${esc(n.url)}">${esc(n.titulo)}</a>`:esc(n.titulo)}</li>`).join('')}</ul>`:'<p class="note">Sin noticias recientes.</p>'}</div>`;
+  $('app').innerHTML=`
+  <section class="card" style="background:linear-gradient(180deg,var(--pitch),var(--pitch2));color:var(--chalk);border:0">
+   <p class="note" style="color:#b9d3c6">${esc(p.liga)} · ${esc(day(p.fecha))}, ${esc(hour(p.fecha))}${p.estadio?' · '+esc(p.estadio):''}</p>
+   <div class="teams"><span>${esc(L)}</span><span>${esc(V)}</span></div>
+   <div class="teams"><span class="xg">${x.esperado.goles[0].toFixed(2)}</span><span class="note" style="align-self:end;color:#b9d3c6">goles esperados</span><span class="xg">${x.esperado.goles[1].toFixed(2)}</span></div>
+   <div class="bar">${[[r.local,'#f2d21b'],[r.empate,'#cfdcd4'],[r.visita,'#7fd3a8']].map(([v,c])=>`<div style="flex-basis:${v*100}%;background:${c}">${pct(v)}</div>`).join('')}</div>
+   <div class="teams note" style="color:#b9d3c6;font-size:13px"><span>Gana local</span><span>Empate</span><span>Gana visita</span></div>
+  </section>
+  <h2 style="margin-top:24px">Predicción</h2>
+  <div class="grid">${C('Ganador',win[0],'Probabilidad '+pct(win[1]))}${C('Marcador más probable',sc.l+' - '+sc.v,'Probabilidad '+pct(sc.p)+'. Le siguen '+x.marcadores.slice(1,3).map(s=>s.l+'-'+s.v).join(' y '))}${C('Goles',...rng(x.rangos.goles,'goles'))}${C('Ambos marcan',x.ambos>=0.5?'Sí':'No','Probabilidad '+pct(Math.max(x.ambos,1-x.ambos)))}${C('Tiros al arco',...rng(x.rangos.arco,'tiros'))}${C('Córners',...rng(x.rangos.corners,'córners'))}${C('Tarjetas',...rng(x.rangos.tarjetas,'tarjetas'))}${C('Faltas',...rng(x.rangos.faltas,'faltas'))}${all[0]?C('Quién patea al arco',all[0][0].nombre+' ('+all[0][1]+')',pct(all[0][0].arco)+' de al menos un tiro al arco'+(all[1]?'. Le sigue '+all[1][0].nombre+' con '+pct(all[1][0].arco):'')):''}</div>
+  <h2 style="margin-top:28px">Contexto de los equipos</h2>
+  <div class="grid">${ctx(L,p.local)}${ctx(V,p.visita)}</div>
+  <h2 style="margin-top:28px">Jugadores</h2>
+  <div class="grid">${pl(L,x.jugadores.local)}${pl(V,x.jugadores.visita)}</div>
+  <h2 style="margin-top:28px">Todas las probabilidades</h2>
+  <div class="grid">${tb('Resultado',[['Gana '+L,r.local],['Empate',r.empate],['Gana '+V,r.visita],['Ambos marcan: sí',x.ambos]])}${tb('Goles',[...ou(M.goles),...tm(M.golesLocal,L),...tm(M.golesVisita,V)])}${tb('Tiros al arco',[...ou(M.arco),...tm(M.arcoLocal,L),...tm(M.arcoVisita,V)])}${tb('Córners',[...ou(M.corners),...tm(M.cornersLocal,L),...tm(M.cornersVisita,V)])}${tb('Tarjetas',[...ou(M.tarjetas),...tm(M.tarjetasLocal,L),...tm(M.tarjetasVisita,V)])}${tb('Faltas',ou(M.faltas))}</div>
+  <p class="note" style="margin-top:20px">Son probabilidades, no certezas. Ningún modelo acierta siempre.</p>`;
+  window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)detail(+b.dataset.i);if(e.target.id==='back'){history.replaceState(null,'',location.pathname);list()}});
+$('lg').addEventListener('change',list);
+fetch('data/predicciones.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;
+  $('upd').textContent='Actualizado: '+new Date(d.actualizado).toLocaleString('es-EC',{timeZone:TZ,dateStyle:'medium',timeStyle:'short'})+' (hora de Ecuador). Fuentes: ESPN'+(d.fuentes.apifootball?', API-Football':'')+(d.fuentes.footballdata?', football-data.org':'')+'.';
+  const ls=[...new Set(d.partidos.map(p=>p.liga))];$('lg').innerHTML='<option value="">Todas las ligas</option>'+ls.map(l=>`<option>${esc(l)}</option>`).join('');
+  const h=location.hash.slice(2);const k=d.partidos.findIndex(p=>p.id===h);k>=0?detail(k):list();
+}).catch(()=>{$('upd').textContent='Todavía no hay datos. La primera actualización tarda unos minutos.'});
+}
+</script>
+</body></html>
