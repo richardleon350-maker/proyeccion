@@ -1,0 +1,10 @@
+{
+ "actualizado": "2026-12-07T21:10:12.302Z",
+ "fuentes": {
+  "espn": true,
+  "apifootball": false,
+  "footballdata": false
+ },
+ "consultasApiFootball": 0,
+ "partidos": []
+}
