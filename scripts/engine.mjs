@@ -57,9 +57,9 @@ export function predict(h, a, liga, extra = {}) {
   const team = (mu, disp, lines) => lines.map(l => ({ linea: l, mas: r3(over(dist(mu, disp), l)) }));
 
   const players = (t, muS, baseS, muG) => (t.jugadores || []).map(p => {
-    const f = (p.min / 90) * (baseS > 0 ? muS / baseS : 1);
+    const f = (p.min / 90) * (baseS > 0 ? 1 + 0.6 * (muS / baseS - 1) : 1); // el contexto del partido mueve al jugador menos que al equipo
     const ls = p.tiros90 * f, lt = p.arco90 * f;
-    const lgx = p.goles90 * (p.min / 90) * (t.gf > 0 ? muG / t.gf : 1);
+    const lgx = p.goles90 * (p.min / 90) * (t.gf > 0 ? 1 + 0.6 * (muG / t.gf - 1) : 1);
     return { nombre: p.nombre, partidos: p.partidos, min: Math.round(p.min),
       tiro: r3(1 - Math.exp(-ls)), arco: r3(1 - Math.exp(-lt)), arco2: r3(1 - Math.exp(-lt) * (1 + lt)), gol: r3(1 - Math.exp(-lgx)) };
   }).sort((u, w) => w.arco - u.arco);

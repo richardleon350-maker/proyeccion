@@ -100,8 +100,9 @@ async function teamGames(lg, teamId, n) {
 
 async function teamNews(lg, teamId) {
   const n = await getJSON(`${ESPN}/${lg}/news?team=${teamId}&limit=6`);
-  const FLAG = /(lesi|baja|injur|sancion|suspend|crisis|conflict|pelea|disput|despid|sacked|duda|doubt|out for|ausen)/i;
-  return (n?.articles || []).slice(0, 6).map(a => ({ titulo: a.headline, fecha: a.published, url: a.links?.web?.href, alerta: FLAG.test((a.headline || '') + ' ' + (a.description || '')) }));
+  const FLAG = /(lesi|baja|injur|sancion|suspend|crisis|conflict|pelea|disput|despid|sack|fired|duda|doubt|out for|ausen)/i;
+  const lim = Date.now() - 45 * 864e5;
+  return (n?.articles || []).filter(a => !a.published || new Date(a.published) > lim).slice(0, 6).map(a => ({ titulo: a.headline, fecha: a.published, url: a.links?.web?.href, alerta: FLAG.test((a.headline || '') + ' ' + (a.description || '')) }));
 }
 
 // ---------- API-Football (plan gratis: 100 consultas al día) ----------
@@ -167,7 +168,7 @@ async function main() {
     const seen = new Set(), evs = [];
     for (const d of dates) {
       const sb = await getJSON(`${ESPN}/${L.espn}/scoreboard?dates=${d.replace(/-/g, '')}`);
-      for (const e of sb?.events || []) if (!seen.has(e.id) && !e.competitions?.[0]?.status?.type?.completed) { seen.add(e.id); evs.push(e); }
+      for (const e of sb?.events || []) if (!seen.has(e.id) && (e.competitions?.[0]?.status?.type?.state || 'pre') === 'pre') { seen.add(e.id); evs.push(e); }
     }
     log(L.nombre, 'partidos próximos:', evs.length);
     if (!evs.length) continue;
