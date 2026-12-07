@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-07T21:23:19.167Z",
+ "actualizado": "2026-12-07T21:35:07.092Z",
  "fuentes": {
   "espn": true,
-  "apifootball": false,
-  "footballdata": false
+  "apifootball": true,
+  "footballdata": true
  },
- "consultasApiFootball": 0,
+ "consultasApiFootball": 4,
  "partidos": [
   {
    "liga": "Champions League",
