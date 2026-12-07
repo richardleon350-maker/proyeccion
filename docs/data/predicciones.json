@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:11:59.141Z",
+ "actualizado": "2026-12-07T21:13:09.625Z",
  "fuentes": {
   "espn": true,
   "apifootball": false,
@@ -7,1098 +7,6 @@
  },
  "consultasApiFootball": 0,
  "partidos": [
-  {
-   "liga": "Serie A",
-   "id": "401875107",
-   "fecha": "2026-12-07T19:45Z",
-   "estadio": "Stadio Artemio Franchi",
-   "local": {
-    "nombre": "Fiorentina",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-    "partidos": 10,
-    "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Mastantuono beats Messi record with Fiorentina hat trick",
-      "fecha": "2026-09-11T23:07:43Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49907395/franco-mastantuono-lionel-messi-hat-trick-fiorentina-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "Fiorentina sack manager Fabio Grosso after 0-3 start",
-      "fecha": "2026-09-07T10:39:52Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49858015/fiorentina-sack-manager-fabio-grosso-winless-start",
-      "alerta": false
-     },
-     {
-      "titulo": "Bold predictions, 2026-27: Ballon d'Or for Olise, Brentford in Champions League",
-      "fecha": "2026-09-03T16:55:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49813236/bill-connelly-bold-soccer-predictions-michael-olise-ballon-dor-brentford-champions-league-tottenham",
-      "alerta": false
-     },
-     {
-      "titulo": "Fiorentina in talks with Man United over Zirkzee - sources",
-      "fecha": "2026-08-27T15:39:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49741898/fiorentina-talks-man-united-zirkzee-sources",
-      "alerta": false
-     },
-     {
-      "titulo": "What Mastantuono, Estêvão transfers can teach South America's future stars",
-      "fecha": "2026-08-26T14:03:15Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49712829/what-franco-mastantuono-estevao-transfers-teach-south-americas-future-stars",
-      "alerta": false
-     },
-     {
-      "titulo": "Fiorentina sign Real Madrid teenager Franco Mastantuono on season-long loan",
-      "fecha": "2026-08-07T16:11:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49553649/fiorentina-sign-real-madrid-teenager-franco-mastantuono-season-long-loan",
-      "alerta": false
-     }
-    ],
-    "tabla": null
-   },
-   "visita": {
-    "nombre": "Cagliari",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-    "partidos": 10,
-    "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Pulisic kept in check over 90 minutes as GK gaffe gifts Milan win",
-      "fecha": "2026-11-30T22:13:19Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401875019",
-      "alerta": false
-     },
-     {
-      "titulo": "Cagliari forward Yael Trepy, 20, in intensive care after swimming incident",
-      "fecha": "2026-08-17T14:40:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49638680/cagliari-forward-yael-trepy-20-intensive-care-swimming-incident",
-      "alerta": false
-     },
-     {
-      "titulo": "Could Serie A's 'best player' be on the way to Chelsea?",
-      "fecha": "2026-06-25T20:50:46Z",
-      "url": "https://www.espn.com/video/clip/_/id/49179304/could-serie-best-player-way-chelsea",
-      "alerta": false
-     },
-     {
-      "titulo": "McTominay goal takes in-form Napoli up to 2nd in Serie A",
-      "fecha": "2026-03-20T20:06:54Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/737081",
-      "alerta": false
-     },
-     {
-      "titulo": "Lautaro goal helps Inter to win over Calgiari",
-      "fecha": "2025-09-27T21:32:44Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/736827",
-      "alerta": false
-     },
-     {
-      "titulo": "Napoli crowned Serie A champions after win over Cagliari",
-      "fecha": "2025-05-23T21:41:30Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/712488",
-      "alerta": false
-     }
-    ],
-    "tabla": null
-   },
-   "prediccion": {
-    "esperado": {
-     "goles": [
-      2.302,
-      1.317
-     ],
-     "corners": [
-      8.413,
-      3.503
-     ],
-     "arco": [
-      7.43,
-      4.131
-     ],
-     "faltas": [
-      12.061,
-      12.572
-     ],
-     "tarjetas": [
-      2.167,
-      1.667
-     ]
-    },
-    "resultado": {
-     "local": 0.595,
-     "empate": 0.195,
-     "visita": 0.21
-    },
-    "marcadores": [
-     {
-      "l": 2,
-      "v": 1,
-      "p": 0.094
-     },
-     {
-      "l": 1,
-      "v": 1,
-      "p": 0.081
-     },
-     {
-      "l": 3,
-      "v": 1,
-      "p": 0.072
-     },
-     {
-      "l": 2,
-      "v": 0,
-      "p": 0.071
-     },
-     {
-      "l": 1,
-      "v": 0,
-      "p": 0.062
-     },
-     {
-      "l": 2,
-      "v": 2,
-      "p": 0.062
-     },
-     {
-      "l": 3,
-      "v": 0,
-      "p": 0.054
-     },
-     {
-      "l": 1,
-      "v": 2,
-      "p": 0.054
-     }
-    ],
-    "ambos": 0.659,
-    "rangos": {
-     "goles": {
-      "min": 2,
-      "max": 5,
-      "prob": 0.7176449081620778,
-      "media": 3.6189878634018835
-     },
-     "corners": {
-      "min": 6,
-      "max": 16,
-      "prob": 0.7271107652619025,
-      "media": 11.916319568521399
-     },
-     "arco": {
-      "min": 6,
-      "max": 15,
-      "prob": 0.7384187262982222,
-      "media": 11.560641116852846
-     },
-     "faltas": {
-      "min": 17,
-      "max": 31,
-      "prob": 0.7246500876886012,
-      "media": 24.630809941631714
-     },
-     "tarjetas": {
-      "min": 1,
-      "max": 5,
-      "prob": 0.7238523805636492,
-      "media": 3.8333333333333277
-     }
-    },
-    "mercados": {
-     "goles": [
-      {
-       "linea": 0.5,
-       "mas": 0.973
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.876
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.701
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.489
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.297
-      }
-     ],
-     "golesLocal": [
-      {
-       "linea": 0.5,
-       "mas": 0.9
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.67
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.404
-      }
-     ],
-     "golesVisita": [
-      {
-       "linea": 0.5,
-       "mas": 0.732
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.379
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.147
-      }
-     ],
-     "corners": [
-      {
-       "linea": 7.5,
-       "mas": 0.793
-      },
-      {
-       "linea": 8.5,
-       "mas": 0.721
-      },
-      {
-       "linea": 9.5,
-       "mas": 0.643
-      },
-      {
-       "linea": 10.5,
-       "mas": 0.564
-      },
-      {
-       "linea": 11.5,
-       "mas": 0.485
-      }
-     ],
-     "cornersLocal": [
-      {
-       "linea": 3.5,
-       "mas": 0.909
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.838
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.749
-      }
-     ],
-     "cornersVisita": [
-      {
-       "linea": 3.5,
-       "mas": 0.446
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.287
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.172
-      }
-     ],
-     "arco": [
-      {
-       "linea": 6.5,
-       "mas": 0.874
-      },
-      {
-       "linea": 7.5,
-       "mas": 0.809
-      },
-      {
-       "linea": 8.5,
-       "mas": 0.731
-      },
-      {
-       "linea": 9.5,
-       "mas": 0.645
-      },
-      {
-       "linea": 10.5,
-       "mas": 0.555
-      }
-     ],
-     "arcoLocal": [
-      {
-       "linea": 2.5,
-       "mas": 0.952
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.892
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.803
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.693
-      }
-     ],
-     "arcoVisita": [
-      {
-       "linea": 2.5,
-       "mas": 0.742
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.564
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.393
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.252
-      }
-     ],
-     "faltas": [
-      {
-       "linea": 20.5,
-       "mas": 0.707
-      },
-      {
-       "linea": 22.5,
-       "mas": 0.595
-      },
-      {
-       "linea": 24.5,
-       "mas": 0.479
-      },
-      {
-       "linea": 26.5,
-       "mas": 0.37
-      },
-      {
-       "linea": 28.5,
-       "mas": 0.273
-      }
-     ],
-     "tarjetas": [
-      {
-       "linea": 2.5,
-       "mas": 0.663
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.492
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.342
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.225
-      },
-      {
-       "linea": 6.5,
-       "mas": 0.141
-      }
-     ],
-     "tarjetasLocal": [
-      {
-       "linea": 0.5,
-       "mas": 0.843
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.592
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.36
-      }
-     ],
-     "tarjetasVisita": [
-      {
-       "linea": 0.5,
-       "mas": 0.77
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.471
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.243
-      }
-     ]
-    },
-    "jugadores": {
-     "local": [
-      {
-       "nombre": "Franco Mastantuono",
-       "partidos": 10,
-       "min": 75,
-       "tiro": 0.995,
-       "arco": 0.821,
-       "arco2": 0.512,
-       "gol": 0.457
-      },
-      {
-       "nombre": "Mateo Pellegrino",
-       "partidos": 10,
-       "min": 75,
-       "tiro": 0.943,
-       "arco": 0.741,
-       "arco2": 0.391,
-       "gol": 0.418
-      },
-      {
-       "nombre": "Alieu Njie",
-       "partidos": 10,
-       "min": 60,
-       "tiro": 0.922,
-       "arco": 0.659,
-       "arco2": 0.292,
-       "gol": 0.35
-      },
-      {
-       "nombre": "João Mário",
-       "partidos": 6,
-       "min": 83,
-       "tiro": 0.875,
-       "arco": 0.542,
-       "arco2": 0.184,
-       "gol": 0.243
-      },
-      {
-       "nombre": "Álex Jiménez",
-       "partidos": 10,
-       "min": 90,
-       "tiro": 0.783,
-       "arco": 0.458,
-       "arco2": 0.126,
-       "gol": 0.278
-      },
-      {
-       "nombre": "Pedro Gonçalves",
-       "partidos": 9,
-       "min": 53,
-       "tiro": 0.892,
-       "arco": 0.359,
-       "arco2": 0.074,
-       "gol": 0
-      }
-     ],
-     "visita": [
-      {
-       "nombre": "Yael Trepy",
-       "partidos": 5,
-       "min": 37,
-       "tiro": 0.829,
-       "arco": 0.586,
-       "arco2": 0.221,
-       "gol": 0
-      },
-      {
-       "nombre": "Paul Mendy",
-       "partidos": 10,
-       "min": 75,
-       "tiro": 0.922,
-       "arco": 0.572,
-       "arco2": 0.209,
-       "gol": 0.184
-      },
-      {
-       "nombre": "Daniel Maldini",
-       "partidos": 10,
-       "min": 68,
-       "tiro": 0.794,
-       "arco": 0.547,
-       "arco2": 0.188,
-       "gol": 0.532
-      },
-      {
-       "nombre": "Michel Adopo",
-       "partidos": 10,
-       "min": 83,
-       "tiro": 0.509,
-       "arco": 0.378,
-       "arco2": 0.083,
-       "gol": 0.157
-      },
-      {
-       "nombre": "Alessandro Romano",
-       "partidos": 10,
-       "min": 75,
-       "tiro": 0.652,
-       "arco": 0.374,
-       "arco2": 0.081,
-       "gol": 0
-      },
-      {
-       "nombre": "Yerry Mina",
-       "partidos": 4,
-       "min": 90,
-       "tiro": 0.602,
-       "arco": 0.265,
-       "arco2": 0.039,
-       "gol": 0
-      }
-     ]
-    }
-   }
-  },
-  {
-   "liga": "LaLiga",
-   "id": "401882778",
-   "fecha": "2026-12-07T20:00Z",
-   "estadio": "Ramón Sánchez Pizjuán Stadium",
-   "local": {
-    "nombre": "Sevilla",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "partidos": 10,
-    "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Atlético Paso vs. Sevilla - Game Highlights",
-      "fecha": "2026-12-03T20:07:28Z",
-      "url": "https://www.espn.com/video/clip/_/id/50677714/atletico-paso-vs-sevilla-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Real Sociedad vs. Sevilla - Game Highlights",
-      "fecha": "2026-11-29T22:08:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Sevilla vs. Real Betis - Game Highlights",
-      "fecha": "2026-11-21T19:39:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50552437/sevilla-vs-real-betis-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Sevilla vs. Alavés - Game Highlights",
-      "fecha": "2026-11-06T22:04:49Z",
-      "url": "https://www.espn.com/video/clip/_/id/50402150/sevilla-vs-alaves-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Getafe vs. Sevilla - Game Highlights",
-      "fecha": "2026-11-01T15:07:45Z",
-      "url": "https://www.espn.com/video/clip/_/id/50348131/getafe-vs-sevilla-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Sporting Hortaleza vs. Sevilla - Game Highlights",
-      "fecha": "2026-10-29T22:09:38Z",
-      "url": "https://www.espn.com/video/clip/_/id/50322465/sporting-hortaleza-vs-sevilla-game-highlights",
-      "alerta": false
-     }
-    ],
-    "tabla": null
-   },
-   "visita": {
-    "nombre": "Málaga",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-    "partidos": 10,
-    "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Coria vs. Málaga - Game Highlights",
-      "fecha": "2026-12-03T21:56:27Z",
-      "url": "https://www.espn.com/video/clip/_/id/50678474/coria-vs-malaga-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Málaga vs. Athletic Club - Game Highlights",
-      "fecha": "2026-11-28T17:18:05Z",
-      "url": "https://www.espn.com/video/clip/_/id/50622437/malaga-vs-athletic-club-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Osasuna vs. Málaga - Game Highlights",
-      "fecha": "2026-11-22T19:29:13Z",
-      "url": "https://www.espn.com/video/clip/_/id/50563895/osasuna-vs-malaga-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Málaga vs. Racing Santander - Game Highlights",
-      "fecha": "2026-11-07T15:05:20Z",
-      "url": "https://www.espn.com/video/clip/_/id/50408206/malaga-vs-racing-santander-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Real Betis vs. Málaga - Game Highlights",
-      "fecha": "2026-10-31T19:34:45Z",
-      "url": "https://www.espn.com/video/clip/_/id/50338660/real-betis-vs-malaga-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Sporting de Alcázar vs. Málaga - Game Highlights",
-      "fecha": "2026-10-27T22:04:33Z",
-      "url": "https://www.espn.com/video/clip/_/id/50301643/sporting-de-alcazar-vs-malaga-game-highlights",
-      "alerta": false
-     }
-    ],
-    "tabla": null
-   },
-   "prediccion": {
-    "esperado": {
-     "goles": [
-      2.53,
-      1.405
-     ],
-     "corners": [
-      3.91,
-      2.968
-     ],
-     "arco": [
-      6.393,
-      4.207
-     ],
-     "faltas": [
-      14.603,
-      11.853
-     ],
-     "tarjetas": [
-      2.992,
-      2.031
-     ]
-    },
-    "resultado": {
-     "local": 0.619,
-     "empate": 0.181,
-     "visita": 0.199
-    },
-    "marcadores": [
-     {
-      "l": 2,
-      "v": 1,
-      "p": 0.088
-     },
-     {
-      "l": 3,
-      "v": 1,
-      "p": 0.074
-     },
-     {
-      "l": 1,
-      "v": 1,
-      "p": 0.069
-     },
-     {
-      "l": 2,
-      "v": 0,
-      "p": 0.063
-     },
-     {
-      "l": 2,
-      "v": 2,
-      "p": 0.062
-     },
-     {
-      "l": 3,
-      "v": 0,
-      "p": 0.053
-     },
-     {
-      "l": 3,
-      "v": 2,
-      "p": 0.052
-     },
-     {
-      "l": 1,
-      "v": 0,
-      "p": 0.049
-     }
-    ],
-    "ambos": 0.695,
-    "rangos": {
-     "goles": {
-      "min": 2,
-      "max": 6,
-      "prob": 0.7995209043759608,
-      "media": 3.934514381532577
-     },
-     "corners": {
-      "min": 3,
-      "max": 9,
-      "prob": 0.7110901095218126,
-      "media": 6.878386440677092
-     },
-     "arco": {
-      "min": 6,
-      "max": 14,
-      "prob": 0.7189324188288876,
-      "media": 10.59960311506853
-     },
-     "faltas": {
-      "min": 18,
-      "max": 33,
-      "prob": 0.730082719665695,
-      "media": 26.446294728156243
-     },
-     "tarjetas": {
-      "min": 2,
-      "max": 7,
-      "prob": 0.7129532003772009,
-      "media": 5.022222222222117
-     }
-    },
-    "mercados": {
-     "goles": [
-      {
-       "linea": 0.5,
-       "mas": 0.98
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.904
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.752
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.554
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.359
-      }
-     ],
-     "golesLocal": [
-      {
-       "linea": 0.5,
-       "mas": 0.92
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.719
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.464
-      }
-     ],
-     "golesVisita": [
-      {
-       "linea": 0.5,
-       "mas": 0.755
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.41
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.168
-      }
-     ],
-     "corners": [
-      {
-       "linea": 7.5,
-       "mas": 0.384
-      },
-      {
-       "linea": 8.5,
-       "mas": 0.287
-      },
-      {
-       "linea": 9.5,
-       "mas": 0.208
-      },
-      {
-       "linea": 10.5,
-       "mas": 0.147
-      },
-      {
-       "linea": 11.5,
-       "mas": 0.101
-      }
-     ],
-     "cornersLocal": [
-      {
-       "linea": 3.5,
-       "mas": 0.516
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.354
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.227
-      }
-     ],
-     "cornersVisita": [
-      {
-       "linea": 3.5,
-       "mas": 0.345
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.201
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.108
-      }
-     ],
-     "arco": [
-      {
-       "linea": 6.5,
-       "mas": 0.83
-      },
-      {
-       "linea": 7.5,
-       "mas": 0.75
-      },
-      {
-       "linea": 8.5,
-       "mas": 0.66
-      },
-      {
-       "linea": 9.5,
-       "mas": 0.565
-      },
-      {
-       "linea": 10.5,
-       "mas": 0.47
-      }
-     ],
-     "arcoLocal": [
-      {
-       "linea": 2.5,
-       "mas": 0.919
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.83
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.711
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.577
-      }
-     ],
-     "arcoVisita": [
-      {
-       "linea": 2.5,
-       "mas": 0.751
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.577
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.406
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.263
-      }
-     ],
-     "faltas": [
-      {
-       "linea": 20.5,
-       "mas": 0.784
-      },
-      {
-       "linea": 22.5,
-       "mas": 0.687
-      },
-      {
-       "linea": 24.5,
-       "mas": 0.579
-      },
-      {
-       "linea": 26.5,
-       "mas": 0.469
-      },
-      {
-       "linea": 28.5,
-       "mas": 0.366
-      }
-     ],
-     "tarjetas": [
-      {
-       "linea": 2.5,
-       "mas": 0.789
-      },
-      {
-       "linea": 3.5,
-       "mas": 0.652
-      },
-      {
-       "linea": 4.5,
-       "mas": 0.51
-      },
-      {
-       "linea": 5.5,
-       "mas": 0.381
-      },
-      {
-       "linea": 6.5,
-       "mas": 0.274
-      }
-     ],
-     "tarjetasLocal": [
-      {
-       "linea": 0.5,
-       "mas": 0.912
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.735
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.53
-      }
-     ],
-     "tarjetasVisita": [
-      {
-       "linea": 0.5,
-       "mas": 0.826
-      },
-      {
-       "linea": 1.5,
-       "mas": 0.562
-      },
-      {
-       "linea": 2.5,
-       "mas": 0.329
-      }
-     ]
-    },
-    "jugadores": {
-     "local": [
-      {
-       "nombre": "Rubén Vargas",
-       "partidos": 6,
-       "min": 68,
-       "tiro": 0.85,
-       "arco": 0.662,
-       "arco2": 0.295,
-       "gol": 0.297
-      },
-      {
-       "nombre": "Youssouf Fofana",
-       "partidos": 10,
-       "min": 83,
-       "tiro": 0.913,
-       "arco": 0.593,
-       "arco2": 0.227,
-       "gol": 0.283
-      },
-      {
-       "nombre": "Enrique Salas",
-       "partidos": 9,
-       "min": 90,
-       "tiro": 0.786,
-       "arco": 0.568,
-       "arco2": 0.206,
-       "gol": 0.305
-      },
-      {
-       "nombre": "Felix Correia",
-       "partidos": 10,
-       "min": 68,
-       "tiro": 0.867,
-       "arco": 0.467,
-       "arco2": 0.132,
-       "gol": 0.388
-      },
-      {
-       "nombre": "Miguel Sierra",
-       "partidos": 4,
-       "min": 68,
-       "tiro": 0.849,
-       "arco": 0.467,
-       "arco2": 0.132,
-       "gol": 0.336
-      },
-      {
-       "nombre": "Lucas Stassin",
-       "partidos": 8,
-       "min": 75,
-       "tiro": 0.928,
-       "arco": 0.409,
-       "arco2": 0.098,
-       "gol": 0
-      }
-     ],
-     "visita": [
-      {
-       "nombre": "Adrián Niño",
-       "partidos": 10,
-       "min": 90,
-       "tiro": 0.988,
-       "arco": 0.916,
-       "arco2": 0.708,
-       "gol": 0.748
-      },
-      {
-       "nombre": "Carlos Dotor",
-       "partidos": 8,
-       "min": 53,
-       "tiro": 0.594,
-       "arco": 0.394,
-       "arco2": 0.091,
-       "gol": 0.213
-      },
-      {
-       "nombre": "Chupete",
-       "partidos": 10,
-       "min": 45,
-       "tiro": 0.709,
-       "arco": 0.337,
-       "arco2": 0.065,
-       "gol": 0
-      },
-      {
-       "nombre": "Pablo Martínez",
-       "partidos": 8,
-       "min": 37,
-       "tiro": 0.654,
-       "arco": 0.278,
-       "arco2": 0.043,
-       "gol": 0.093
-      },
-      {
-       "nombre": "Rafa Rodríguez",
-       "partidos": 7,
-       "min": 37,
-       "tiro": 0.547,
-       "arco": 0.232,
-       "arco2": 0.029,
-       "gol": 0
-      },
-      {
-       "nombre": "Daniel Lorenzo",
-       "partidos": 10,
-       "min": 53,
-       "tiro": 0.415,
-       "arco": 0.164,
-       "arco2": 0.014,
-       "gol": 0
-      }
-     ]
-    }
-   }
-  },
   {
    "liga": "Champions League",
    "id": "401915290",
@@ -1109,44 +17,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "partidos": 5,
     "bajas": [],
-    "noticias": [
-     {
-      "titulo": "'Delighted' Aston Villa relishing UCL challenge after 3rd straight win",
-      "fecha": "2026-10-21T23:48:19Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50242645/aston-villa-uefa-champions-league-2026-viking-unai-emery",
-      "alerta": false
-     },
-     {
-      "titulo": "Aston Villa beat Viking to continue winning start in Champions League",
-      "fecha": "2026-10-21T21:05:09Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915394",
-      "alerta": false
-     },
-     {
-      "titulo": "UCL Matchday 2: Viking FK and PSG impress; Man United a mess",
-      "fecha": "2026-10-15T14:57:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50188023/ucl-matchday-2-bayern-munich-man-united-psg-analysis-reaction-bill-connelly",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Atleti beat Man United, Viking snatch point vs. Bayern",
-      "fecha": "2026-10-13T21:38:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50168897/uefa-champions-league-live-updates-manchester-united-atletico-madrid-barcelona-galatasaray",
-      "alerta": false
-     },
-     {
-      "titulo": "Kane double not enough as 10-man Bayern denied victory by late Viking goal",
-      "fecha": "2026-10-13T21:18:02Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915411",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Ødegaard scores Arsenal winner, Liverpool defeat Atleti",
-      "fecha": "2026-09-09T21:36:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49829954/uefa-champions-league-live-updates-barcelona-feyenoord-liverpool-atletico-madrid-napoli-arsenal",
-      "alerta": false
-     }
-    ],
+    "noticias": [],
     "tabla": null
    },
    "visita": {
@@ -1154,44 +25,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "partidos": 5,
     "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Flick: Yamal deserves to win the Ballon d'Or",
-      "fecha": "2026-09-10T08:21:15Z",
-      "url": "https://www.espn.com/video/clip/_/id/49889739/yamal-deserves-win-ballon-dor",
-      "alerta": false
-     },
-     {
-      "titulo": "Moreno hails Barcelona's Raphinha for 'No. 9 clinic'",
-      "fecha": "2026-09-09T23:24:20Z",
-      "url": "https://www.espn.com/video/clip/_/id/49885818/moreno-hails-barcelona-raphinha-no-9-clinic",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Ødegaard scores Arsenal winner, Liverpool defeat Atleti",
-      "fecha": "2026-09-09T21:36:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49829954/uefa-champions-league-live-updates-barcelona-feyenoord-liverpool-atletico-madrid-napoli-arsenal",
-      "alerta": false
-     },
-     {
-      "titulo": "Barcelona, Raphinha continue historic start in rout of Feyenoord",
-      "fecha": "2026-09-15T08:30:26Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49882627/barcelona-feyenoord-raphinha-champions-league-yamal-gabriel-jesus",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League draw: Arsenal vs. Madrid, Barcelona vs. PSG highlight league phase",
-      "fecha": "2026-08-27T18:41:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49743130/uefa-champions-league-draw-2026-27-psg-arsenal-barcelona-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "When is the Champions League league phase draw? Date, how it works, more",
-      "fecha": "2026-08-27T08:18:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49722687/2026-27-champions-league-league-phase-draw-date-how-works-explainer",
-      "alerta": false
-     }
-    ],
+    "noticias": [],
     "tabla": null
    },
    "prediccion": {
@@ -1535,54 +369,54 @@
        "nombre": "Zlatko Tripic",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.954,
-       "arco": 0.695,
-       "arco2": 0.333,
-       "gol": 0.381
+       "tiro": 0.943,
+       "arco": 0.667,
+       "arco2": 0.301,
+       "gol": 0.358
       },
       {
        "nombre": "Peter Christiansen",
        "partidos": 5,
        "min": 45,
-       "tiro": 0.754,
-       "arco": 0.504,
-       "arco2": 0.156,
-       "gol": 0.298
+       "tiro": 0.726,
+       "arco": 0.477,
+       "arco2": 0.138,
+       "gol": 0.278
       },
       {
        "nombre": "Erik Botheim",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.878,
-       "arco": 0.452,
-       "arco2": 0.123,
-       "gol": 0.455
+       "tiro": 0.858,
+       "arco": 0.427,
+       "arco2": 0.108,
+       "gol": 0.429
       },
       {
        "nombre": "Herman Haugen",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.474,
-       "arco": 0.274,
-       "arco2": 0.042,
-       "gol": 0.277
+       "tiro": 0.448,
+       "arco": 0.257,
+       "arco2": 0.036,
+       "gol": 0.258
       },
       {
        "nombre": "Simen Kvia-Egeskog",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.474,
-       "arco": 0.274,
-       "arco2": 0.042,
+       "tiro": 0.448,
+       "arco": 0.257,
+       "arco2": 0.036,
        "gol": 0
       },
       {
        "nombre": "Tobias Moi",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.574,
-       "arco": 0.248,
-       "arco2": 0.034,
+       "tiro": 0.546,
+       "arco": 0.231,
+       "arco2": 0.029,
        "gol": 0
       }
      ],
@@ -1591,52 +425,52 @@
        "nombre": "Anis Hadj Moussa",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.993,
-       "arco": 0.903,
-       "arco2": 0.677,
-       "gol": 0.244
+       "tiro": 0.989,
+       "arco": 0.879,
+       "arco2": 0.623,
+       "gol": 0.226
       },
       {
        "nombre": "Gjivai Zechiël",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.928,
-       "arco": 0.546,
-       "arco2": 0.187,
-       "gol": 0.223
+       "tiro": 0.907,
+       "arco": 0.51,
+       "arco2": 0.161,
+       "gol": 0.207
       },
       {
        "nombre": "Oussama Targhaline",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.779,
-       "arco": 0.453,
-       "arco2": 0.123,
+       "tiro": 0.745,
+       "arco": 0.421,
+       "arco2": 0.105,
        "gol": 0
       },
       {
        "nombre": "Luciano Valente",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.746,
-       "arco": 0.422,
-       "arco2": 0.105,
+       "tiro": 0.71,
+       "arco": 0.39,
+       "arco2": 0.089,
        "gol": 0
       },
       {
        "nombre": "Nacho Ferri",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.393,
-       "arco": 0.221,
-       "arco2": 0.026,
+       "tiro": 0.363,
+       "arco": 0.202,
+       "arco2": 0.022,
        "gol": 0
       },
       {
        "nombre": "Charles Vanhoutte",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.219,
+       "tiro": 0.2,
        "arco": 0,
        "arco2": 0,
        "gol": 0
@@ -1711,30 +545,6 @@
       "titulo": "Gordon scores twice as Barcelona cruise in Azerbaijan",
       "fecha": "2026-11-25T20:19:56Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401915378",
-      "alerta": false
-     },
-     {
-      "titulo": "Dalot: I want to put Manchester United back on top",
-      "fecha": "2026-09-11T16:30:15Z",
-      "url": "https://www.espn.com/video/clip/_/id/49904946/want-put-manchester-united-back-top",
-      "alerta": false
-     },
-     {
-      "titulo": "Carrick: It was a good game for Man United from start to finish",
-      "fecha": "2026-09-10T23:06:52Z",
-      "url": "https://www.espn.com/video/clip/_/id/49897399/was-good-game-man-united-start-finish",
-      "alerta": false
-     },
-     {
-      "titulo": "Michael Carrick praises Man United for perfect night on Champions League return",
-      "fecha": "2026-09-10T22:56:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49897185/michael-carrick-praises-man-united-perfect-night-champions-league-return",
-      "alerta": false
-     },
-     {
-      "titulo": "Will Manchester United struggle later on in the Champions League?",
-      "fecha": "2026-09-10T23:06:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/49897092/will-manchester-united-struggle-later-champions-league",
       "alerta": false
      }
     ],
@@ -2081,54 +891,54 @@
        "nombre": "Tajon Buchanan",
        "partidos": 4,
        "min": 83,
-       "tiro": 0.981,
-       "arco": 0.915,
-       "arco2": 0.706,
-       "gol": 0.331
+       "tiro": 0.96,
+       "arco": 0.865,
+       "arco2": 0.595,
+       "gol": 0.292
       },
       {
        "nombre": "Santiago Mouriño",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.779,
-       "arco": 0.779,
-       "arco2": 0.445,
-       "gol": 0.459
+       "tiro": 0.706,
+       "arco": 0.706,
+       "arco2": 0.347,
+       "gol": 0.41
       },
       {
        "nombre": "Tani Oluwaseyi",
        "partidos": 5,
        "min": 45,
-       "tiro": 0.895,
-       "arco": 0.778,
-       "arco2": 0.444,
-       "gol": 0.458
+       "tiro": 0.84,
+       "arco": 0.705,
+       "arco2": 0.345,
+       "gol": 0.409
       },
       {
        "nombre": "Pape Gueye",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.908,
-       "arco": 0.548,
-       "arco2": 0.189,
+       "tiro": 0.855,
+       "arco": 0.475,
+       "arco2": 0.137,
        "gol": 0
       },
       {
        "nombre": "Georges Mikautadze",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.904,
-       "arco": 0.543,
-       "arco2": 0.185,
-       "gol": 0.346
+       "tiro": 0.851,
+       "arco": 0.47,
+       "arco2": 0.134,
+       "gol": 0.306
       },
       {
        "nombre": "Ayoze Pérez",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.89,
-       "arco": 0.424,
-       "arco2": 0.106,
+       "tiro": 0.834,
+       "arco": 0.361,
+       "arco2": 0.075,
        "gol": 0
       }
      ],
@@ -2137,54 +947,54 @@
        "nombre": "Umarali Rakhmonaliev",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.727,
-       "arco": 0.477,
-       "arco2": 0.138,
+       "tiro": 0.713,
+       "arco": 0.465,
+       "arco2": 0.13,
        "gol": 0
       },
       {
        "nombre": "Joy-Lance Mickels",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.719,
-       "arco": 0.431,
-       "arco2": 0.11,
-       "gol": 0.318
+       "tiro": 0.705,
+       "arco": 0.419,
+       "arco2": 0.103,
+       "gol": 0.283
       },
       {
        "nombre": "Kaheem Parris",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.443,
-       "arco": 0.355,
-       "arco2": 0.072,
-       "gol": 0.18
+       "tiro": 0.431,
+       "arco": 0.345,
+       "arco2": 0.068,
+       "gol": 0.158
       },
       {
        "nombre": "Steve Solvet",
        "partidos": 4,
        "min": 90,
-       "tiro": 0.586,
-       "arco": 0.254,
-       "arco2": 0.036,
+       "tiro": 0.572,
+       "arco": 0.246,
+       "arco2": 0.033,
        "gol": 0
       },
       {
        "nombre": "Orphé Mbina",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.822,
-       "arco": 0.219,
-       "arco2": 0.026,
-       "gol": 0.285
+       "tiro": 0.811,
+       "arco": 0.212,
+       "arco2": 0.024,
+       "gol": 0.252
       },
       {
        "nombre": "Christian Nwachukwu",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.521,
-       "arco": 0.217,
-       "arco2": 0.026,
+       "tiro": 0.507,
+       "arco": 0.21,
+       "arco2": 0.024,
        "gol": 0
       }
      ]
@@ -2218,24 +1028,6 @@
       "titulo": "Late Valverde stunner seals Real Madrid comeback in Athens",
       "fecha": "2026-11-04T20:22:44Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401915383",
-      "alerta": false
-     },
-     {
-      "titulo": "Phil Foden: Still 'long way' from my best despite hat trick in Man City rout",
-      "fecha": "2026-10-20T22:38:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50232453/phil-foden-manchester-city-hat-trick-champions-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City 5-1 AEK Athens: Phil Foden hat trick inspires dominant Champions League win - as it happened",
-      "fecha": "2026-10-20T21:49:16Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50229490/man-city-aek-athens-champions-league-score-commentary-result",
-      "alerta": false
-     },
-     {
-      "titulo": "Foden hat trick fuels emphatic Man City win as Haaland rested",
-      "fecha": "2026-10-20T20:55:44Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915401",
       "alerta": false
      }
     ],
@@ -2627,55 +1419,55 @@
        "nombre": "Mijat Gacinovic",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.629,
-       "arco": 0.525,
-       "arco2": 0.171,
+       "tiro": 0.637,
+       "arco": 0.532,
+       "arco2": 0.177,
        "gol": 0
       },
       {
        "nombre": "Stavros Pilios",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.435,
-       "arco": 0.435,
-       "arco2": 0.112,
-       "gol": 0.302
+       "tiro": 0.442,
+       "arco": 0.442,
+       "arco2": 0.116,
+       "gol": 0.313
       },
       {
        "nombre": "Luka Jovic",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.533,
-       "arco": 0.317,
-       "arco2": 0.056,
+       "tiro": 0.54,
+       "arco": 0.322,
+       "arco2": 0.058,
        "gol": 0
       },
       {
        "nombre": "Razvan Marin",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.741,
-       "arco": 0.287,
-       "arco2": 0.046,
-       "gol": 0.147
+       "tiro": 0.748,
+       "arco": 0.292,
+       "arco2": 0.047,
+       "gol": 0.154
       },
       {
        "nombre": "Zini",
        "partidos": 5,
        "min": 22,
-       "tiro": 0.415,
-       "arco": 0.235,
-       "arco2": 0.03,
+       "tiro": 0.422,
+       "arco": 0.24,
+       "arco2": 0.031,
        "gol": 0
       },
       {
        "nombre": "Lovro Majer",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.448,
-       "arco": 0.18,
-       "arco2": 0.017,
-       "gol": 0.171
+       "tiro": 0.455,
+       "arco": 0.183,
+       "arco2": 0.018,
+       "gol": 0.178
       }
      ],
      "visita": [
@@ -2683,35 +1475,35 @@
        "nombre": "Alexey Batrakov",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.701,
-       "arco": 0.634,
-       "arco2": 0.266,
-       "gol": 0.648
+       "tiro": 0.7,
+       "arco": 0.633,
+       "arco2": 0.265,
+       "gol": 0.612
       },
       {
        "nombre": "Yunus Akgün",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.661,
+       "tiro": 0.66,
        "arco": 0.351,
-       "arco2": 0.071,
-       "gol": 0.245
+       "arco2": 0.07,
+       "gol": 0.225
       },
       {
        "nombre": "Victor Osimhen",
        "partidos": 3,
        "min": 53,
-       "tiro": 0.923,
-       "arco": 0.348,
+       "tiro": 0.922,
+       "arco": 0.347,
        "arco2": 0.069,
-       "gol": 0.242
+       "gol": 0.222
       },
       {
        "nombre": "Abdülkerim Bardakçi",
        "partidos": 3,
        "min": 90,
-       "tiro": 0.285,
-       "arco": 0.285,
+       "tiro": 0.284,
+       "arco": 0.284,
        "arco2": 0.045,
        "gol": 0
       },
@@ -2721,7 +1513,7 @@
        "min": 53,
        "tiro": 0.209,
        "arco": 0.209,
-       "arco2": 0.024,
+       "arco2": 0.023,
        "gol": 0
       },
       {
@@ -3173,55 +1965,55 @@
        "nombre": "Donyell Malen",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.89,
-       "arco": 0.711,
-       "arco2": 0.353,
-       "gol": 0.423
+       "tiro": 0.909,
+       "arco": 0.74,
+       "arco2": 0.389,
+       "gol": 0.485
       },
       {
        "nombre": "Mario Hermoso",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.68,
-       "arco": 0.478,
-       "arco2": 0.139,
-       "gol": 0.228
+       "tiro": 0.708,
+       "arco": 0.505,
+       "arco2": 0.157,
+       "gol": 0.268
       },
       {
        "nombre": "Niccolò Pisilli",
        "partidos": 5,
        "min": 67,
-       "tiro": 0.678,
-       "arco": 0.365,
-       "arco2": 0.076,
-       "gol": 0.165
+       "tiro": 0.707,
+       "arco": 0.388,
+       "arco2": 0.088,
+       "gol": 0.196
       },
       {
        "nombre": "Leonardo Balerdi",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.358,
-       "arco": 0.358,
-       "arco2": 0.074,
+       "tiro": 0.382,
+       "arco": 0.382,
+       "arco2": 0.084,
        "gol": 0
       },
       {
        "nombre": "Rodrigo Mora",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.477,
-       "arco": 0.351,
-       "arco2": 0.07,
+       "tiro": 0.504,
+       "arco": 0.374,
+       "arco2": 0.081,
        "gol": 0
       },
       {
        "nombre": "Matìas Soulè",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.793,
-       "arco": 0.27,
-       "arco2": 0.04,
-       "gol": 0.118
+       "tiro": 0.818,
+       "arco": 0.289,
+       "arco2": 0.046,
+       "gol": 0.14
       }
      ],
      "visita": [
@@ -3229,54 +2021,54 @@
        "nombre": "Luis Suárez",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.965,
-       "arco": 0.845,
-       "arco2": 0.556,
-       "gol": 0.753
+       "tiro": 0.972,
+       "arco": 0.862,
+       "arco2": 0.589,
+       "gol": 0.742
       },
       {
        "nombre": "Sergi Altimira",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.405,
-       "arco": 0.293,
-       "arco2": 0.048,
+       "tiro": 0.424,
+       "arco": 0.308,
+       "arco2": 0.053,
        "gol": 0
       },
       {
        "nombre": "Issa Doumbia",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.647,
-       "arco": 0.293,
-       "arco2": 0.048,
-       "gol": 0.351
+       "tiro": 0.668,
+       "arco": 0.308,
+       "arco2": 0.053,
+       "gol": 0.343
       },
       {
        "nombre": "Maxi Araújo",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.634,
-       "arco": 0.285,
-       "arco2": 0.045,
+       "tiro": 0.656,
+       "arco": 0.299,
+       "arco2": 0.05,
        "gol": 0
       },
       {
        "nombre": "Eduardo Quaresma",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.297,
-       "arco": 0.162,
-       "arco2": 0.014,
+       "tiro": 0.312,
+       "arco": 0.171,
+       "arco2": 0.016,
        "gol": 0
       },
       {
        "nombre": "João Simões",
        "partidos": 3,
        "min": 30,
-       "tiro": 0.28,
-       "arco": 0.152,
-       "arco2": 0.012,
+       "tiro": 0.295,
+       "arco": 0.16,
+       "arco2": 0.014,
        "gol": 0
       }
      ]
@@ -3719,55 +2511,55 @@
        "nombre": "Nicolas Jackson",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.927,
-       "arco": 0.776,
-       "arco2": 0.44,
-       "gol": 0.375
+       "tiro": 0.935,
+       "arco": 0.79,
+       "arco2": 0.463,
+       "gol": 0.412
       },
       {
        "nombre": "Emiliano Buendía",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.926,
-       "arco": 0.662,
-       "arco2": 0.296,
-       "gol": 0.305
+       "tiro": 0.934,
+       "arco": 0.679,
+       "arco2": 0.314,
+       "gol": 0.338
       },
       {
        "nombre": "Ibrahim Mbaye",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.673,
-       "arco": 0.428,
-       "arco2": 0.108,
+       "tiro": 0.689,
+       "arco": 0.442,
+       "arco2": 0.117,
        "gol": 0
       },
       {
        "nombre": "John McGinn",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.688,
-       "arco": 0.393,
-       "arco2": 0.09,
-       "gol": 0.13
+       "tiro": 0.704,
+       "arco": 0.407,
+       "arco2": 0.097,
+       "gol": 0.146
       },
       {
        "nombre": "Ross Barkley",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.564,
-       "arco": 0.392,
-       "arco2": 0.089,
-       "gol": 0.341
+       "tiro": 0.58,
+       "arco": 0.406,
+       "arco2": 0.096,
+       "gol": 0.376
       },
       {
        "nombre": "Johan Manzambi",
        "partidos": 3,
        "min": 45,
-       "tiro": 0.55,
-       "arco": 0.329,
-       "arco2": 0.061,
-       "gol": 0.154
+       "tiro": 0.566,
+       "arco": 0.341,
+       "arco2": 0.066,
+       "gol": 0.172
       }
      ],
      "visita": [
@@ -3775,55 +2567,55 @@
        "nombre": "Désiré Doué",
        "partidos": 3,
        "min": 45,
-       "tiro": 0.865,
-       "arco": 0.753,
-       "arco2": 0.408,
-       "gol": 0.397
+       "tiro": 0.876,
+       "arco": 0.768,
+       "arco2": 0.429,
+       "gol": 0.435
       },
       {
        "nombre": "Fabián Ruiz",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.952,
-       "arco": 0.734,
-       "arco2": 0.382,
-       "gol": 0.472
+       "tiro": 0.958,
+       "arco": 0.749,
+       "arco2": 0.402,
+       "gol": 0.513
       },
       {
        "nombre": "Ferran Torres",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.81,
-       "arco": 0.631,
-       "arco2": 0.263,
-       "gol": 0.344
+       "tiro": 0.824,
+       "arco": 0.647,
+       "arco2": 0.28,
+       "gol": 0.378
       },
       {
        "nombre": "Ousmane Dembélé",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.833,
-       "arco": 0.567,
-       "arco2": 0.204,
-       "gol": 0.332
+       "tiro": 0.846,
+       "arco": 0.582,
+       "arco2": 0.218,
+       "gol": 0.365
       },
       {
        "nombre": "João Neves",
        "partidos": 4,
        "min": 83,
-       "tiro": 0.809,
-       "arco": 0.562,
-       "arco2": 0.201,
-       "gol": 0.208
+       "tiro": 0.822,
+       "arco": 0.578,
+       "arco2": 0.214,
+       "gol": 0.231
       },
       {
        "nombre": "Senny Mayulu",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.651,
-       "arco": 0.546,
-       "arco2": 0.188,
-       "gol": 0.199
+       "tiro": 0.667,
+       "arco": 0.562,
+       "arco2": 0.2,
+       "gol": 0.222
       }
      ]
     }
@@ -4265,55 +3057,55 @@
        "nombre": "Anthony Gordon",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.944,
-       "arco": 0.808,
-       "arco2": 0.491,
-       "gol": 0.514
+       "tiro": 0.955,
+       "arco": 0.83,
+       "arco2": 0.529,
+       "gol": 0.516
       },
       {
        "nombre": "Gabriel Jesus",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.867,
-       "arco": 0.702,
-       "arco2": 0.341,
-       "gol": 0.375
+       "tiro": 0.886,
+       "arco": 0.728,
+       "arco2": 0.374,
+       "gol": 0.377
       },
       {
        "nombre": "Fermín López",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.913,
-       "arco": 0.675,
-       "arco2": 0.31,
-       "gol": 0.196
+       "tiro": 0.927,
+       "arco": 0.701,
+       "arco2": 0.34,
+       "gol": 0.197
       },
       {
        "nombre": "Raphinha",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.747,
-       "arco": 0.626,
-       "arco2": 0.258,
-       "gol": 0.6
+       "tiro": 0.772,
+       "arco": 0.652,
+       "arco2": 0.285,
+       "gol": 0.602
       },
       {
        "nombre": "Lamine Yamal",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.931,
-       "arco": 0.57,
-       "arco2": 0.207,
-       "gol": 0.388
+       "tiro": 0.943,
+       "arco": 0.596,
+       "arco2": 0.23,
+       "gol": 0.39
       },
       {
        "nombre": "Karim Adeyemi",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.846,
-       "arco": 0.541,
-       "arco2": 0.184,
-       "gol": 0.42
+       "tiro": 0.866,
+       "arco": 0.567,
+       "arco2": 0.205,
+       "gol": 0.422
       }
      ],
      "visita": [
@@ -4321,54 +3113,54 @@
        "nombre": "Erling Haaland",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.928,
-       "arco": 0.8,
-       "arco2": 0.477,
-       "gol": 0.463
+       "tiro": 0.938,
+       "arco": 0.817,
+       "arco2": 0.506,
+       "gol": 0.507
       },
       {
        "nombre": "Rayan Cherki",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.946,
-       "arco": 0.688,
-       "arco2": 0.325,
-       "gol": 0.282
+       "tiro": 0.954,
+       "arco": 0.708,
+       "arco2": 0.349,
+       "gol": 0.313
       },
       {
        "nombre": "Elliot Anderson",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.891,
-       "arco": 0.634,
-       "arco2": 0.267,
-       "gol": 0.157
+       "tiro": 0.904,
+       "arco": 0.655,
+       "arco2": 0.287,
+       "gol": 0.177
       },
       {
        "nombre": "Antoine Semenyo",
        "partidos": 2,
        "min": 79,
-       "tiro": 0.953,
-       "arco": 0.584,
-       "arco2": 0.219,
+       "tiro": 0.961,
+       "arco": 0.604,
+       "arco2": 0.237,
        "gol": 0
       },
       {
        "nombre": "Phil Foden",
        "partidos": 3,
        "min": 53,
-       "tiro": 0.761,
-       "arco": 0.558,
-       "arco2": 0.197,
-       "gol": 0.406
+       "tiro": 0.779,
+       "arco": 0.578,
+       "arco2": 0.214,
+       "gol": 0.447
       },
       {
        "nombre": "Iliman Ndiaye",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.747,
-       "arco": 0.445,
-       "arco2": 0.118,
+       "tiro": 0.766,
+       "arco": 0.463,
+       "arco2": 0.129,
        "gol": 0
       }
      ]
@@ -4420,7 +3212,7 @@
       "titulo": "Bayern Munich return to form as Hertha Berlin are hit for six in DFB Pokal",
       "fecha": "2026-12-01T22:16:53Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401932935",
-      "alerta": false
+      "alerta": true
      }
     ],
     "tabla": null
@@ -4447,24 +3239,6 @@
       "titulo": "Madueke, Gyökeres score as Arsenal hold off Slavia Prague",
       "fecha": "2026-11-04T22:10:12Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401915381",
-      "alerta": false
-     },
-     {
-      "titulo": "Mason Greenwood goal in vain as Fenerbahce held by Slavia Prague",
-      "fecha": "2026-10-21T07:42:34Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50235361/mason-greenwood-goal-vain-fenerbahce-held-slavia-prague",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Man United, Bayern Munich coast to big wins",
-      "fecha": "2026-09-10T22:03:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49830057/uefa-champions-league-live-updates-roma-fenerbahce-bayern-munich-bodo-glimt-manchester-united-sabah",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League draw: Arsenal vs. Madrid, Barcelona vs. PSG highlight league phase",
-      "fecha": "2026-08-27T18:41:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49743130/uefa-champions-league-draw-2026-27-psg-arsenal-barcelona-real-madrid",
       "alerta": false
      }
     ],
@@ -4811,55 +3585,55 @@
        "nombre": "Harry Kane",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.97,
-       "arco": 0.706,
-       "arco2": 0.346,
-       "gol": 0.503
+       "tiro": 0.968,
+       "arco": 0.699,
+       "arco2": 0.338,
+       "gol": 0.496
       },
       {
        "nombre": "Tom Bischof",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.886,
-       "arco": 0.619,
-       "arco2": 0.251,
+       "tiro": 0.881,
+       "arco": 0.612,
+       "arco2": 0.244,
        "gol": 0
       },
       {
        "nombre": "Dayot Upamecano",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.71,
-       "arco": 0.524,
-       "arco2": 0.171,
-       "gol": 0.219
+       "tiro": 0.703,
+       "arco": 0.517,
+       "arco2": 0.166,
+       "gol": 0.215
       },
       {
        "nombre": "Michael Olise",
        "partidos": 3,
        "min": 30,
-       "tiro": 0.723,
-       "arco": 0.442,
-       "arco2": 0.116,
-       "gol": 0.208
+       "tiro": 0.716,
+       "arco": 0.436,
+       "arco2": 0.113,
+       "gol": 0.204
       },
       {
        "nombre": "Aleksandar Pavlovic",
        "partidos": 3,
        "min": 60,
-       "tiro": 0.607,
-       "arco": 0.373,
-       "arco2": 0.08,
+       "tiro": 0.6,
+       "arco": 0.367,
+       "arco2": 0.078,
        "gol": 0
       },
       {
        "nombre": "Konrad Laimer",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.819,
-       "arco": 0.348,
-       "arco2": 0.069,
-       "gol": 0.192
+       "tiro": 0.813,
+       "arco": 0.343,
+       "arco2": 0.067,
+       "gol": 0.189
       }
      ],
      "visita": [
@@ -4867,55 +3641,55 @@
        "nombre": "Lukás Provod",
        "partidos": 2,
        "min": 34,
-       "tiro": 0.769,
-       "arco": 0.487,
-       "arco2": 0.144,
-       "gol": 0.151
+       "tiro": 0.839,
+       "arco": 0.564,
+       "arco2": 0.202,
+       "gol": 0.168
       },
       {
        "nombre": "Wiktor Nowak",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.605,
-       "arco": 0.372,
-       "arco2": 0.08,
-       "gol": 0.173
+       "tiro": 0.686,
+       "arco": 0.439,
+       "arco2": 0.115,
+       "gol": 0.193
       },
       {
        "nombre": "Oskar Kubiak",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.619,
-       "arco": 0.338,
-       "arco2": 0.065,
+       "tiro": 0.699,
+       "arco": 0.402,
+       "arco2": 0.095,
        "gol": 0
       },
       {
        "nombre": "Emmanuel Dennis Ayaosi",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.748,
-       "arco": 0.205,
-       "arco2": 0.023,
+       "tiro": 0.821,
+       "arco": 0.249,
+       "arco2": 0.034,
        "gol": 0
       },
       {
        "nombre": "Mubarak Suleiman",
        "partidos": 4,
        "min": 75,
-       "tiro": 0.61,
-       "arco": 0.172,
-       "arco2": 0.016,
+       "tiro": 0.69,
+       "arco": 0.209,
+       "arco2": 0.024,
        "gol": 0
       },
       {
        "nombre": "Danijel Sturm",
        "partidos": 4,
        "min": 45,
-       "tiro": 0.509,
-       "arco": 0.163,
-       "arco2": 0.014,
-       "gol": 0.196
+       "tiro": 0.588,
+       "arco": 0.199,
+       "arco2": 0.021,
+       "gol": 0.218
       }
      ]
     }
@@ -5357,54 +4131,54 @@
        "nombre": "Matheus Cunha",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.889,
-       "arco": 0.786,
-       "arco2": 0.456,
-       "gol": 0.524
+       "tiro": 0.878,
+       "arco": 0.77,
+       "arco2": 0.432,
+       "gol": 0.493
       },
       {
        "nombre": "Bruno Fernandes",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.949,
-       "arco": 0.72,
-       "arco2": 0.363,
-       "gol": 0.615
+       "tiro": 0.941,
+       "arco": 0.703,
+       "arco2": 0.342,
+       "gol": 0.582
       },
       {
        "nombre": "Joshua Zirkzee",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.78,
-       "arco": 0.531,
-       "arco2": 0.176,
-       "gol": 0.247
+       "tiro": 0.765,
+       "arco": 0.515,
+       "arco2": 0.164,
+       "gol": 0.229
       },
       {
        "nombre": "Amad Diallo",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.808,
-       "arco": 0.483,
-       "arco2": 0.142,
+       "tiro": 0.793,
+       "arco": 0.468,
+       "arco2": 0.132,
        "gol": 0
       },
       {
        "nombre": "Bryan Mbeumo",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.669,
-       "arco": 0.358,
-       "arco2": 0.073,
+       "tiro": 0.652,
+       "arco": 0.345,
+       "arco2": 0.068,
        "gol": 0
       },
       {
        "nombre": "Kobbie Mainoo",
        "partidos": 3,
        "min": 60,
-       "tiro": 0.239,
-       "arco": 0.239,
-       "arco2": 0.031,
+       "tiro": 0.229,
+       "arco": 0.229,
+       "arco2": 0.029,
        "gol": 0
       }
      ],
@@ -5413,54 +4187,54 @@
        "nombre": "Antonio Nusa",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.912,
-       "arco": 0.703,
-       "arco2": 0.342,
-       "gol": 0.459
+       "tiro": 0.929,
+       "arco": 0.733,
+       "arco2": 0.381,
+       "gol": 0.446
       },
       {
        "nombre": "Ridle Baku",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.795,
-       "arco": 0.652,
-       "arco2": 0.285,
-       "gol": 0.211
+       "tiro": 0.822,
+       "arco": 0.683,
+       "arco2": 0.319,
+       "gol": 0.204
       },
       {
        "nombre": "Brajan Gruda",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.79,
-       "arco": 0.623,
-       "arco2": 0.255,
-       "gol": 0.231
+       "tiro": 0.817,
+       "arco": 0.654,
+       "arco2": 0.287,
+       "gol": 0.224
       },
       {
        "nombre": "Rômulo",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.695,
-       "arco": 0.327,
-       "arco2": 0.06,
+       "tiro": 0.725,
+       "arco": 0.35,
+       "arco2": 0.07,
        "gol": 0
       },
       {
        "nombre": "Christoph Baumgartner",
        "partidos": 3,
        "min": 53,
-       "tiro": 0.558,
-       "arco": 0.239,
-       "arco2": 0.031,
+       "tiro": 0.59,
+       "arco": 0.257,
+       "arco2": 0.036,
        "gol": 0
       },
       {
        "nombre": "Christopher Nkunku",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.288,
-       "arco": 0.202,
-       "arco2": 0.022,
+       "tiro": 0.309,
+       "arco": 0.218,
+       "arco2": 0.026,
        "gol": 0
       }
      ]
@@ -5545,18 +4319,6 @@
       "titulo": "CF7: Portugal move on from Ronaldo with 'special' goal from new No. 7 Forbs",
       "fecha": "2026-11-18T00:41:39Z",
       "url": "https://www.espn.com/soccer/story/_/id/50514967/portugal-carlos-forbs-cristiano-ronaldo-7-jersey-wales",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Arsenal eye move for Brugge's Tresoldi",
-      "fecha": "2026-10-21T21:55:09Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50235336/manchester-united-keen-palace-duo-sarr-mateta",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Man United eye move for Brugge defender Seys",
-      "fecha": "2026-09-25T22:41:26Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50025646/bayern-eye-barcelona-world-cup-winner-olmo",
       "alerta": false
      }
     ],
@@ -5903,54 +4665,54 @@
        "nombre": "Noa Lang",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.959,
-       "arco": 0.897,
-       "arco2": 0.663,
-       "gol": 0.271
+       "tiro": 0.936,
+       "arco": 0.859,
+       "arco2": 0.582,
+       "gol": 0.265
       },
       {
        "nombre": "Scott McTominay",
        "partidos": 4,
        "min": 90,
-       "tiro": 0.998,
-       "arco": 0.804,
-       "arco2": 0.485,
-       "gol": 0.572
+       "tiro": 0.995,
+       "arco": 0.754,
+       "arco2": 0.41,
+       "gol": 0.563
       },
       {
        "nombre": "Matteo Politano",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.852,
-       "arco": 0.797,
-       "arco2": 0.473,
-       "gol": 0.198
+       "tiro": 0.807,
+       "arco": 0.746,
+       "arco2": 0.398,
+       "gol": 0.194
       },
       {
        "nombre": "Rasmus Højlund",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.956,
-       "arco": 0.607,
-       "arco2": 0.24,
-       "gol": 0.194
+       "tiro": 0.932,
+       "arco": 0.553,
+       "arco2": 0.193,
+       "gol": 0.19
       },
       {
        "nombre": "Amir Rrahmani",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.601,
-       "arco": 0.458,
-       "arco2": 0.126,
-       "gol": 0.191
+       "tiro": 0.547,
+       "arco": 0.41,
+       "arco2": 0.099,
+       "gol": 0.187
       },
       {
        "nombre": "Sam Beukema",
        "partidos": 3,
        "min": 67,
-       "tiro": 0.4,
-       "arco": 0.4,
-       "arco2": 0.093,
+       "tiro": 0.356,
+       "arco": 0.356,
+       "arco2": 0.072,
        "gol": 0
       }
      ],
@@ -5959,55 +4721,55 @@
        "nombre": "Nicolo Tresoldi",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.991,
-       "arco": 0.892,
-       "arco2": 0.652,
-       "gol": 0.751
+       "tiro": 0.987,
+       "arco": 0.87,
+       "arco2": 0.606,
+       "gol": 0.707
       },
       {
        "nombre": "Carlos Forbs",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.904,
-       "arco": 0.69,
-       "arco2": 0.327,
-       "gol": 0.409
+       "tiro": 0.883,
+       "arco": 0.658,
+       "arco2": 0.291,
+       "gol": 0.372
       },
       {
        "nombre": "Felix Lemarechal",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.807,
-       "arco": 0.482,
-       "arco2": 0.141,
+       "tiro": 0.779,
+       "arco": 0.453,
+       "arco2": 0.123,
        "gol": 0
       },
       {
        "nombre": "Joaquin Seys",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.623,
-       "arco": 0.386,
-       "arco2": 0.087,
-       "gol": 0.24
+       "tiro": 0.591,
+       "arco": 0.361,
+       "arco2": 0.075,
+       "gol": 0.215
       },
       {
        "nombre": "Hugo Vetlesen",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.677,
-       "arco": 0.364,
-       "arco2": 0.076,
-       "gol": 0.225
+       "tiro": 0.645,
+       "arco": 0.339,
+       "arco2": 0.066,
+       "gol": 0.201
       },
       {
        "nombre": "Hans Vanaken",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.654,
-       "arco": 0.233,
-       "arco2": 0.03,
-       "gol": 0.258
+       "tiro": 0.622,
+       "arco": 0.216,
+       "arco2": 0.025,
+       "gol": 0.231
       }
      ]
     }
@@ -6449,54 +5211,54 @@
        "nombre": "Abde Ezzalzouli",
        "partidos": 4,
        "min": 83,
-       "tiro": 0.964,
-       "arco": 0.649,
-       "arco2": 0.282,
-       "gol": 0.14
+       "tiro": 0.979,
+       "arco": 0.704,
+       "arco2": 0.343,
+       "gol": 0.172
       },
       {
        "nombre": "Marc Roca",
        "partidos": 5,
        "min": 45,
-       "tiro": 0.575,
-       "arco": 0.348,
-       "arco2": 0.069,
+       "tiro": 0.629,
+       "arco": 0.391,
+       "arco2": 0.089,
        "gol": 0
       },
       {
        "nombre": "Antony",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.847,
-       "arco": 0.331,
-       "arco2": 0.062,
+       "tiro": 0.887,
+       "arco": 0.373,
+       "arco2": 0.08,
        "gol": 0
       },
       {
        "nombre": "Isco",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.684,
-       "arco": 0.319,
-       "arco2": 0.057,
-       "gol": 0.199
+       "tiro": 0.737,
+       "arco": 0.359,
+       "arco2": 0.074,
+       "gol": 0.241
       },
       {
        "nombre": "Nelson Deossa",
        "partidos": 5,
        "min": 67,
-       "tiro": 0.773,
-       "arco": 0.281,
-       "arco2": 0.044,
+       "tiro": 0.821,
+       "arco": 0.318,
+       "arco2": 0.057,
        "gol": 0
       },
       {
        "nombre": "Ángel Ortiz",
        "partidos": 4,
        "min": 67,
-       "tiro": 0.281,
-       "arco": 0.281,
-       "arco2": 0.044,
+       "tiro": 0.318,
+       "arco": 0.318,
+       "arco2": 0.057,
        "gol": 0
       }
      ],
@@ -6505,55 +5267,55 @@
        "nombre": "Tasos Douvikas",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.796,
-       "arco": 0.672,
-       "arco2": 0.306,
-       "gol": 0.596
+       "tiro": 0.855,
+       "arco": 0.741,
+       "arco2": 0.392,
+       "gol": 0.677
       },
       {
        "nombre": "Nico Paz",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.921,
-       "arco": 0.619,
-       "arco2": 0.252,
-       "gol": 0.291
+       "tiro": 0.954,
+       "arco": 0.691,
+       "arco2": 0.328,
+       "gol": 0.349
       },
       {
        "nombre": "Lucas Da Cunha",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.809,
-       "arco": 0.529,
-       "arco2": 0.174,
-       "gol": 0.133
+       "tiro": 0.866,
+       "arco": 0.599,
+       "arco2": 0.233,
+       "gol": 0.163
       },
       {
        "nombre": "Assane Diao",
        "partidos": 2,
        "min": 68,
-       "tiro": 0.623,
-       "arco": 0.478,
-       "arco2": 0.139,
-       "gol": 0.461
+       "tiro": 0.694,
+       "arco": 0.546,
+       "arco2": 0.188,
+       "gol": 0.537
       },
       {
        "nombre": "Martin Baturina",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.503,
-       "arco": 0.372,
-       "arco2": 0.08,
-       "gol": 0.199
+       "tiro": 0.572,
+       "arco": 0.432,
+       "arco2": 0.111,
+       "gol": 0.241
       },
       {
        "nombre": "Máximo Perrone",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.45,
-       "arco": 0.361,
-       "arco2": 0.075,
-       "gol": 0.132
+       "tiro": 0.516,
+       "arco": 0.42,
+       "arco2": 0.104,
+       "gol": 0.162
       }
      ]
     }
@@ -6575,36 +5337,6 @@
       "fecha": "2026-11-04T17:27:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50378443/yaya-toure-slovan-bratislava-champions-league-consecutive-defeats",
       "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Ødegaard scores Arsenal winner, Liverpool defeat Atleti",
-      "fecha": "2026-09-09T21:36:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49829954/uefa-champions-league-live-updates-barcelona-feyenoord-liverpool-atletico-madrid-napoli-arsenal",
-      "alerta": false
-     },
-     {
-      "titulo": "Paris Saint-Germain launch UCL defense with 6-goal rout of Slovan",
-      "fecha": "2026-09-09T21:26:05Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915445",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League schedule: Real Madrid open league phase vs. Inter Milan",
-      "fecha": "2026-08-29T21:27:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49765490/champions-league-schedule-real-madrid-inter-psg-arsenal-liverpool",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League draw: Arsenal vs. Madrid, Barcelona vs. PSG highlight league phase",
-      "fecha": "2026-08-27T18:41:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49743130/uefa-champions-league-draw-2026-27-psg-arsenal-barcelona-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League draw: Seeding pots confirmed for league phase",
-      "fecha": "2026-08-27T08:47:47Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49736233/champions-league-phase-draw-seeding-pots-2026-2027",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -6614,44 +5346,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "partidos": 5,
     "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Shakhtar's Champions League win vs. AEK was more than just a game",
-      "fecha": "2026-10-16T11:55:16Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50189050/shakhtar-donetsk-aek-athens-ukraine-russia-uefa-champions-league-gab-marcotti",
-      "alerta": false
-     },
-     {
-      "titulo": "Why are Shakhtar playing Champions League games at Chelsea's Stamford Bridge?",
-      "fecha": "2026-10-14T08:06:24Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50164913/why-shakhtar-playing-champions-league-games-chelsea-stamford-bridge",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Man United, Bayern Munich coast to big wins",
-      "fecha": "2026-09-10T22:03:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49830057/uefa-champions-league-live-updates-roma-fenerbahce-bayern-munich-bodo-glimt-manchester-united-sabah",
-      "alerta": false
-     },
-     {
-      "titulo": "USMNT's Dest scores 1st UCL goal in 6 years to earn draw for PSV",
-      "fecha": "2026-09-10T20:28:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49894569/usa-sergino-dest-goal-psv-eindhoven-champions-league-shakhtar-donetsk",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League schedule: Real Madrid open league phase vs. Inter Milan",
-      "fecha": "2026-08-29T21:27:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49765490/champions-league-schedule-real-madrid-inter-psg-arsenal-liverpool",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League draw: Arsenal vs. Madrid, Barcelona vs. PSG highlight league phase",
-      "fecha": "2026-08-27T18:41:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49743130/uefa-champions-league-draw-2026-27-psg-arsenal-barcelona-real-madrid",
-      "alerta": false
-     }
-    ],
+    "noticias": [],
     "tabla": null
    },
    "prediccion": {
@@ -6995,52 +5690,52 @@
        "nombre": "Tigran Barseghyan",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.634,
-       "arco": 0.395,
-       "arco2": 0.091,
+       "tiro": 0.691,
+       "arco": 0.445,
+       "arco2": 0.118,
        "gol": 0
       },
       {
        "nombre": "Andraz Sporar",
        "partidos": 4,
        "min": 45,
-       "tiro": 0.558,
-       "arco": 0.296,
-       "arco2": 0.049,
+       "tiro": 0.616,
+       "arco": 0.336,
+       "arco2": 0.064,
        "gol": 0
       },
       {
        "nombre": "Suleiman Camara",
        "partidos": 4,
        "min": 45,
-       "tiro": 0.417,
-       "arco": 0.194,
-       "arco2": 0.02,
-       "gol": 0.08
+       "tiro": 0.469,
+       "arco": 0.224,
+       "arco2": 0.027,
+       "gol": 0.105
       },
       {
        "nombre": "Alexej Maros",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.177,
-       "arco": 0.177,
-       "arco2": 0.017,
+       "tiro": 0.204,
+       "arco": 0.204,
+       "arco2": 0.022,
        "gol": 0
       },
       {
        "nombre": "Alen Mustafic",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.208,
-       "arco": 0.11,
-       "arco2": 0.006,
+       "tiro": 0.239,
+       "arco": 0.128,
+       "arco2": 0.009,
        "gol": 0
       },
       {
        "nombre": "Cristian Martínez",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.344,
+       "tiro": 0.39,
        "arco": 0,
        "arco2": 0,
        "gol": 0
@@ -7051,54 +5746,54 @@
        "nombre": "Alisson Santana",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.984,
-       "arco": 0.674,
-       "arco2": 0.308,
+       "tiro": 0.966,
+       "arco": 0.602,
+       "arco2": 0.236,
        "gol": 0
       },
       {
        "nombre": "Pedrinho",
        "partidos": 2,
        "min": 34,
-       "tiro": 0.592,
-       "arco": 0.592,
-       "arco2": 0.227,
-       "gol": 0.393
+       "tiro": 0.522,
+       "arco": 0.522,
+       "arco2": 0.169,
+       "gol": 0.329
       },
       {
        "nombre": "Gleiker Mendoza",
        "partidos": 4,
        "min": 45,
-       "tiro": 0.835,
-       "arco": 0.513,
-       "arco2": 0.163,
-       "gol": 0.551
+       "tiro": 0.773,
+       "arco": 0.447,
+       "arco2": 0.119,
+       "gol": 0.473
       },
       {
        "nombre": "Newertton",
        "partidos": 5,
        "min": 45,
-       "tiro": 0.883,
-       "arco": 0.511,
-       "arco2": 0.161,
+       "tiro": 0.829,
+       "arco": 0.445,
+       "arco2": 0.118,
        "gol": 0
       },
       {
        "nombre": "Yehor Nazaryna",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.878,
-       "arco": 0.409,
-       "arco2": 0.098,
+       "tiro": 0.822,
+       "arco": 0.351,
+       "arco2": 0.07,
        "gol": 0
       },
       {
        "nombre": "Valeriy Bondar",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.302,
-       "arco": 0.302,
-       "arco2": 0.051,
+       "tiro": 0.256,
+       "arco": 0.256,
+       "arco2": 0.036,
        "gol": 0
       }
      ]
@@ -7203,16 +5898,16 @@
    "prediccion": {
     "esperado": {
      "goles": [
-      0.963,
-      1.342
+      0.986,
+      1.375
      ],
      "corners": [
-      4.538,
-      7.137
+      4.049,
+      6.368
      ],
      "arco": [
-      3.594,
-      4.355
+      3.525,
+      4.272
      ],
      "faltas": [
       11.844,
@@ -7225,44 +5920,44 @@
     },
     "resultado": {
      "local": 0.269,
-     "empate": 0.277,
-     "visita": 0.455
+     "empate": 0.273,
+     "visita": 0.458
     },
     "marcadores": [
      {
       "l": 0,
       "v": 1,
-      "p": 0.134
+      "p": 0.13
      },
      {
       "l": 1,
       "v": 1,
-      "p": 0.129
+      "p": 0.128
      },
      {
       "l": 0,
       "v": 0,
-      "p": 0.1
+      "p": 0.094
      },
      {
       "l": 1,
       "v": 0,
-      "p": 0.096
+      "p": 0.093
      },
      {
       "l": 0,
       "v": 2,
-      "p": 0.09
+      "p": 0.089
      },
      {
       "l": 1,
       "v": 2,
-      "p": 0.087
+      "p": 0.088
      },
      {
       "l": 2,
       "v": 1,
-      "p": 0.062
+      "p": 0.063
      },
      {
       "l": 2,
@@ -7270,25 +5965,25 @@
       "p": 0.046
      }
     ],
-    "ambos": 0.457,
+    "ambos": 0.469,
     "rangos": {
      "goles": {
       "min": 1,
       "max": 4,
-      "prob": 0.8159025073277567,
-      "media": 2.305133085734369
+      "prob": 0.8146234831787966,
+      "media": 2.3613248136440883
      },
      "corners": {
-      "min": 6,
-      "max": 16,
-      "prob": 0.733619272196014,
-      "media": 11.674918868402555
+      "min": 5,
+      "max": 14,
+      "prob": 0.7322141364594489,
+      "media": 10.416469002622632
      },
      "arco": {
       "min": 4,
-      "max": 11,
-      "prob": 0.7599434625443747,
-      "media": 7.948772138710983
+      "max": 10,
+      "prob": 0.7027249297633631,
+      "media": 7.796759124087505
      },
      "faltas": {
       "min": 17,
@@ -7307,159 +6002,159 @@
      "goles": [
       {
        "linea": 0.5,
-       "mas": 0.9
+       "mas": 0.906
       },
       {
        "linea": 1.5,
-       "mas": 0.67
+       "mas": 0.683
       },
       {
        "linea": 2.5,
-       "mas": 0.405
+       "mas": 0.42
       },
       {
        "linea": 3.5,
-       "mas": 0.202
+       "mas": 0.213
       },
       {
        "linea": 4.5,
-       "mas": 0.084
+       "mas": 0.091
       }
      ],
      "golesLocal": [
       {
        "linea": 0.5,
-       "mas": 0.618
+       "mas": 0.627
       },
       {
        "linea": 1.5,
-       "mas": 0.251
+       "mas": 0.259
       },
       {
        "linea": 2.5,
-       "mas": 0.074
+       "mas": 0.078
       }
      ],
      "golesVisita": [
       {
        "linea": 0.5,
-       "mas": 0.739
+       "mas": 0.747
       },
       {
        "linea": 1.5,
-       "mas": 0.388
+       "mas": 0.399
       },
       {
        "linea": 2.5,
-       "mas": 0.153
+       "mas": 0.16
       }
      ],
      "corners": [
       {
        "linea": 7.5,
-       "mas": 0.781
-      },
-      {
-       "linea": 8.5,
        "mas": 0.707
       },
       {
+       "linea": 8.5,
+       "mas": 0.62
+      },
+      {
        "linea": 9.5,
-       "mas": 0.627
+       "mas": 0.532
       },
       {
        "linea": 10.5,
-       "mas": 0.546
+       "mas": 0.446
       },
       {
        "linea": 11.5,
-       "mas": 0.467
+       "mas": 0.367
       }
      ],
      "cornersLocal": [
       {
        "linea": 3.5,
-       "mas": 0.612
+       "mas": 0.539
       },
       {
        "linea": 4.5,
-       "mas": 0.454
+       "mas": 0.377
       },
       {
        "linea": 5.5,
-       "mas": 0.316
+       "mas": 0.246
       }
      ],
      "cornersVisita": [
       {
        "linea": 3.5,
-       "mas": 0.854
+       "mas": 0.804
       },
       {
        "linea": 4.5,
-       "mas": 0.755
+       "mas": 0.686
       },
       {
        "linea": 5.5,
-       "mas": 0.641
+       "mas": 0.558
       }
      ],
      "arco": [
       {
        "linea": 6.5,
-       "mas": 0.627
+       "mas": 0.611
       },
       {
        "linea": 7.5,
-       "mas": 0.51
+       "mas": 0.493
       },
       {
        "linea": 8.5,
-       "mas": 0.399
+       "mas": 0.382
       },
       {
        "linea": 9.5,
-       "mas": 0.301
+       "mas": 0.285
       },
       {
        "linea": 10.5,
-       "mas": 0.219
+       "mas": 0.206
       }
      ],
      "arcoLocal": [
       {
        "linea": 2.5,
-       "mas": 0.664
+       "mas": 0.652
       },
       {
        "linea": 3.5,
-       "mas": 0.469
+       "mas": 0.456
       },
       {
        "linea": 4.5,
-       "mas": 0.3
+       "mas": 0.288
       },
       {
        "linea": 5.5,
-       "mas": 0.176
+       "mas": 0.166
       }
      ],
      "arcoVisita": [
       {
        "linea": 2.5,
-       "mas": 0.769
+       "mas": 0.759
       },
       {
        "linea": 3.5,
-       "mas": 0.601
+       "mas": 0.587
       },
       {
        "linea": 4.5,
-       "mas": 0.43
+       "mas": 0.416
       },
       {
        "linea": 5.5,
-       "mas": 0.285
+       "mas": 0.273
       }
      ],
      "faltas": [
@@ -7541,54 +6236,54 @@
        "nombre": "Jorge de Frutos",
        "partidos": 8,
        "min": 83,
-       "tiro": 0.715,
-       "arco": 0.58,
-       "arco2": 0.216,
-       "gol": 0.37
+       "tiro": 0.758,
+       "arco": 0.625,
+       "arco2": 0.258,
+       "gol": 0.389
       },
       {
        "nombre": "Sergio Camello",
        "partidos": 9,
        "min": 53,
-       "tiro": 0.728,
-       "arco": 0.413,
-       "arco2": 0.1,
-       "gol": 0.132
+       "tiro": 0.771,
+       "arco": 0.453,
+       "arco2": 0.123,
+       "gol": 0.14
       },
       {
        "nombre": "Isi Palazón",
        "partidos": 7,
        "min": 68,
-       "tiro": 0.737,
-       "arco": 0.359,
-       "arco2": 0.074,
+       "tiro": 0.779,
+       "arco": 0.396,
+       "arco2": 0.091,
        "gol": 0
       },
       {
        "nombre": "Florian Lejeune",
        "partidos": 10,
        "min": 90,
-       "tiro": 0.803,
-       "arco": 0.256,
-       "arco2": 0.036,
+       "tiro": 0.84,
+       "arco": 0.284,
+       "arco2": 0.045,
        "gol": 0
       },
       {
        "nombre": "Pedro Díaz",
        "partidos": 10,
        "min": 37,
-       "tiro": 0.77,
-       "arco": 0.255,
-       "arco2": 0.036,
+       "tiro": 0.81,
+       "arco": 0.283,
+       "arco2": 0.044,
        "gol": 0
       },
       {
        "nombre": "Giorgi Tsitaishvili",
        "partidos": 10,
        "min": 37,
-       "tiro": 0.602,
-       "arco": 0.218,
-       "arco2": 0.026,
+       "tiro": 0.647,
+       "arco": 0.243,
+       "arco2": 0.032,
        "gol": 0
       }
      ],
@@ -7597,53 +6292,53 @@
        "nombre": "Iñaki Williams",
        "partidos": 10,
        "min": 90,
-       "tiro": 0.948,
-       "arco": 0.64,
-       "arco2": 0.272,
-       "gol": 0.282
+       "tiro": 0.95,
+       "arco": 0.645,
+       "arco2": 0.278,
+       "gol": 0.294
       },
       {
        "nombre": "Nico Williams",
        "partidos": 9,
        "min": 90,
-       "tiro": 0.961,
-       "arco": 0.583,
-       "arco2": 0.218,
-       "gol": 0.216
+       "tiro": 0.963,
+       "arco": 0.588,
+       "arco2": 0.223,
+       "gol": 0.226
       },
       {
        "nombre": "Oihan Sancet",
        "partidos": 7,
        "min": 68,
-       "tiro": 0.856,
-       "arco": 0.525,
-       "arco2": 0.172,
-       "gol": 0.135
+       "tiro": 0.86,
+       "arco": 0.531,
+       "arco2": 0.176,
+       "gol": 0.142
       },
       {
        "nombre": "Álex Berenguer",
        "partidos": 10,
        "min": 75,
-       "tiro": 0.881,
-       "arco": 0.508,
-       "arco2": 0.159,
-       "gol": 0.325
+       "tiro": 0.884,
+       "arco": 0.513,
+       "arco2": 0.163,
+       "gol": 0.339
       },
       {
        "nombre": "Yuri Berchiche",
        "partidos": 9,
        "min": 83,
-       "tiro": 0.876,
-       "arco": 0.269,
-       "arco2": 0.04,
-       "gol": 0.096
+       "tiro": 0.879,
+       "arco": 0.272,
+       "arco2": 0.041,
+       "gol": 0.101
       },
       {
        "nombre": "Robert Navarro",
        "partidos": 9,
        "min": 22,
-       "tiro": 0.396,
-       "arco": 0.241,
+       "tiro": 0.401,
+       "arco": 0.244,
        "arco2": 0.032,
        "gol": 0
       }
@@ -8087,55 +6782,55 @@
        "nombre": "Mikel Merino",
        "partidos": 5,
        "min": 45,
-       "tiro": 0.718,
-       "arco": 0.547,
-       "arco2": 0.188,
+       "tiro": 0.724,
+       "arco": 0.553,
+       "arco2": 0.193,
        "gol": 0
       },
       {
        "nombre": "Eberechi Eze",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.822,
-       "arco": 0.513,
-       "arco2": 0.163,
-       "gol": 0.227
+       "tiro": 0.828,
+       "arco": 0.52,
+       "arco2": 0.167,
+       "gol": 0.24
       },
       {
        "nombre": "Noni Madueke",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.924,
-       "arco": 0.504,
-       "arco2": 0.156,
-       "gol": 0.188
+       "tiro": 0.927,
+       "arco": 0.511,
+       "arco2": 0.161,
+       "gol": 0.2
       },
       {
        "nombre": "Viktor Gyökeres",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.786,
-       "arco": 0.402,
-       "arco2": 0.094,
-       "gol": 0.264
+       "tiro": 0.792,
+       "arco": 0.407,
+       "arco2": 0.097,
+       "gol": 0.279
       },
       {
        "nombre": "Bruno Guimarães",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.679,
-       "arco": 0.347,
-       "arco2": 0.069,
+       "tiro": 0.686,
+       "arco": 0.352,
+       "arco2": 0.071,
        "gol": 0
       },
       {
        "nombre": "Jurriën Timber",
        "partidos": 4,
        "min": 45,
-       "tiro": 0.47,
-       "arco": 0.345,
-       "arco2": 0.068,
-       "gol": 0.172
+       "tiro": 0.476,
+       "arco": 0.35,
+       "arco2": 0.07,
+       "gol": 0.183
       }
      ],
      "visita": [
@@ -8143,54 +6838,54 @@
        "nombre": "Kylian Mbappé",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.982,
-       "arco": 0.9,
-       "arco2": 0.669,
-       "gol": 0.424
+       "tiro": 0.991,
+       "arco": 0.932,
+       "arco2": 0.748,
+       "gol": 0.559
       },
       {
        "nombre": "Arda Güler",
        "partidos": 3,
        "min": 45,
-       "tiro": 0.637,
-       "arco": 0.555,
-       "arco2": 0.195,
-       "gol": 0.121
+       "tiro": 0.693,
+       "arco": 0.611,
+       "arco2": 0.244,
+       "gol": 0.175
       },
       {
        "nombre": "Vinícius Júnior",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.828,
-       "arco": 0.444,
-       "arco2": 0.118,
-       "gol": 0.09
+       "tiro": 0.872,
+       "arco": 0.496,
+       "arco2": 0.151,
+       "gol": 0.13
       },
       {
        "nombre": "Jude Bellingham",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.761,
-       "arco": 0.423,
-       "arco2": 0.106,
-       "gol": 0.131
+       "tiro": 0.811,
+       "arco": 0.474,
+       "arco2": 0.136,
+       "gol": 0.189
       },
       {
        "nombre": "Federico Valverde",
        "partidos": 5,
        "min": 67,
-       "tiro": 0.63,
-       "arco": 0.392,
-       "arco2": 0.089,
-       "gol": 0.212
+       "tiro": 0.687,
+       "arco": 0.44,
+       "arco2": 0.116,
+       "gol": 0.299
       },
       {
        "nombre": "Éder Militão",
        "partidos": 2,
        "min": 79,
-       "tiro": 0.506,
-       "arco": 0.297,
-       "arco2": 0.049,
+       "tiro": 0.561,
+       "arco": 0.337,
+       "arco2": 0.065,
        "gol": 0
       }
      ]
@@ -8633,54 +7328,54 @@
        "nombre": "Serhou Guirassy",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.943,
-       "arco": 0.714,
-       "arco2": 0.356,
-       "gol": 0.384
+       "tiro": 0.952,
+       "arco": 0.735,
+       "arco2": 0.383,
+       "gol": 0.462
       },
       {
        "nombre": "Fábio Silva",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.891,
-       "arco": 0.701,
-       "arco2": 0.34,
-       "gol": 0.128
+       "tiro": 0.904,
+       "arco": 0.722,
+       "arco2": 0.366,
+       "gol": 0.16
       },
       {
        "nombre": "Felix Nmecha",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.81,
-       "arco": 0.463,
-       "arco2": 0.129,
+       "tiro": 0.828,
+       "arco": 0.483,
+       "arco2": 0.142,
        "gol": 0
       },
       {
        "nombre": "Jobe Bellingham",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.658,
-       "arco": 0.415,
-       "arco2": 0.101,
+       "tiro": 0.679,
+       "arco": 0.434,
+       "arco2": 0.112,
        "gol": 0
       },
       {
        "nombre": "Joey Veerman",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.6,
-       "arco": 0.307,
-       "arco2": 0.053,
+       "tiro": 0.621,
+       "arco": 0.321,
+       "arco2": 0.058,
        "gol": 0
       },
       {
        "nombre": "Julian Ryerson",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.33,
-       "arco": 0.181,
-       "arco2": 0.018,
+       "tiro": 0.345,
+       "arco": 0.191,
+       "arco2": 0.019,
        "gol": 0
       }
      ],
@@ -8689,55 +7384,55 @@
        "nombre": "Marcus Thuram",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.883,
-       "arco": 0.483,
-       "arco2": 0.142,
+       "tiro": 0.906,
+       "arco": 0.518,
+       "arco2": 0.166,
        "gol": 0
       },
       {
        "nombre": "Ange-Yoan Bonny",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.508,
-       "arco": 0.413,
-       "arco2": 0.1,
-       "gol": 0.132
+       "tiro": 0.544,
+       "arco": 0.445,
+       "arco2": 0.118,
+       "gol": 0.16
       },
       {
        "nombre": "Djed Spence",
        "partidos": 4,
        "min": 83,
-       "tiro": 0.517,
-       "arco": 0.385,
-       "arco2": 0.086,
+       "tiro": 0.553,
+       "arco": 0.415,
+       "arco2": 0.101,
        "gol": 0
       },
       {
        "nombre": "Pio Esposito",
        "partidos": 3,
        "min": 53,
-       "tiro": 0.605,
-       "arco": 0.371,
-       "arco2": 0.079,
-       "gol": 0.169
+       "tiro": 0.641,
+       "arco": 0.401,
+       "arco2": 0.094,
+       "gol": 0.204
       },
       {
        "nombre": "Petar Sucic",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.572,
-       "arco": 0.346,
-       "arco2": 0.068,
-       "gol": 0.156
+       "tiro": 0.609,
+       "arco": 0.374,
+       "arco2": 0.081,
+       "gol": 0.188
       },
       {
        "nombre": "Carlos Augusto",
        "partidos": 4,
        "min": 90,
-       "tiro": 0.344,
-       "arco": 0.344,
-       "arco2": 0.068,
-       "gol": 0.286
+       "tiro": 0.373,
+       "arco": 0.373,
+       "arco2": 0.08,
+       "gol": 0.34
       }
      ]
     }
@@ -8753,44 +7448,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "partidos": 5,
     "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Will Wirtz gain 'confidence' after Liverpool's victory vs. LASK?",
-      "fecha": "2026-10-15T07:52:19Z",
-      "url": "https://www.espn.com/video/clip/_/id/50187548/will-wirtz-gain-confidence-liverpool-victory-vs-lask",
-      "alerta": false
-     },
-     {
-      "titulo": "Andoni Iraola: Bradley Barcola hat trick will help him settle in at Liverpool",
-      "fecha": "2026-10-15T16:14:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50185074/andoni-iraola-bradley-barcola-hat-trick-settle-liverpool",
-      "alerta": false
-     },
-     {
-      "titulo": "LASK 3-6 Liverpool: Bradley Barcola nets hat-trick for away side in Champions League thriller - as it happened",
-      "fecha": "2026-10-14T20:56:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50182060/lask-liverpool-live-champions-league-latest-updates-commentary-score-result",
-      "alerta": false
-     },
-     {
-      "titulo": "Liverpool rout LASK Linz with Barcola's first UCL hat trick",
-      "fecha": "2026-10-14T19:00:08Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915415",
-      "alerta": false
-     },
-     {
-      "titulo": "Barcola nets hat trick for 1st Liverpool goals in 6-goal UCL rout of LASK Linz",
-      "fecha": "2026-10-14T20:45:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50183340/bradley-barcola-hat-trick-liverpool-lask-champions-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Real Madrid defeat Inter, Man City's Haaland with brace",
-      "fecha": "2026-09-08T22:49:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49829825/uefa-champions-league-live-updates-aston-villa-club-brugge-porto-man-city-real-madrid-internazionale",
-      "alerta": false
-     }
-    ],
+    "noticias": [],
     "tabla": null
    },
    "visita": {
@@ -9179,54 +7837,54 @@
        "nombre": "Sasa Kalajdzic",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.845,
-       "arco": 0.606,
-       "arco2": 0.239,
-       "gol": 0.239
+       "tiro": 0.848,
+       "arco": 0.61,
+       "arco2": 0.243,
+       "gol": 0.229
       },
       {
        "nombre": "Christoph Lang",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.752,
-       "arco": 0.502,
-       "arco2": 0.155,
-       "gol": 0.185
+       "tiro": 0.756,
+       "arco": 0.506,
+       "arco2": 0.158,
+       "gol": 0.177
       },
       {
        "nombre": "Robert Ljubicic",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.811,
-       "arco": 0.379,
-       "arco2": 0.083,
-       "gol": 0.428
+       "tiro": 0.815,
+       "arco": 0.382,
+       "arco2": 0.085,
+       "gol": 0.412
       },
       {
        "nombre": "Krystof Danek",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.477,
-       "arco": 0.351,
-       "arco2": 0.071,
-       "gol": 0.224
+       "tiro": 0.481,
+       "arco": 0.354,
+       "arco2": 0.072,
+       "gol": 0.214
       },
       {
        "nombre": "Kasper Jørgensen",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.637,
-       "arco": 0.333,
-       "arco2": 0.063,
-       "gol": 0.378
+       "tiro": 0.641,
+       "arco": 0.336,
+       "arco2": 0.064,
+       "gol": 0.363
       },
       {
        "nombre": "Moses Usor",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.66,
-       "arco": 0.302,
-       "arco2": 0.051,
+       "tiro": 0.664,
+       "arco": 0.305,
+       "arco2": 0.052,
        "gol": 0
       }
      ],
@@ -9235,55 +7893,55 @@
        "nombre": "Mason Greenwood",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.905,
-       "arco": 0.635,
-       "arco2": 0.267,
-       "gol": 0.322
+       "tiro": 0.915,
+       "arco": 0.652,
+       "arco2": 0.285,
+       "gol": 0.318
       },
       {
        "nombre": "Vedat Muriqi",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.829,
-       "arco": 0.618,
-       "arco2": 0.25,
-       "gol": 0.31
+       "tiro": 0.842,
+       "arco": 0.635,
+       "arco2": 0.267,
+       "gol": 0.306
       },
       {
        "nombre": "Archie Brown",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.511,
-       "arco": 0.415,
-       "arco2": 0.102,
-       "gol": 0.339
+       "tiro": 0.527,
+       "arco": 0.43,
+       "arco2": 0.11,
+       "gol": 0.335
       },
       {
        "nombre": "Romelu Lukaku",
        "partidos": 5,
        "min": 37,
-       "tiro": 0.575,
-       "arco": 0.348,
-       "arco2": 0.069,
+       "tiro": 0.592,
+       "arco": 0.361,
+       "arco2": 0.075,
        "gol": 0
       },
       {
        "nombre": "Kerem Aktürkoglu",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.648,
-       "arco": 0.341,
-       "arco2": 0.066,
+       "tiro": 0.664,
+       "arco": 0.354,
+       "arco2": 0.072,
        "gol": 0
       },
       {
        "nombre": "Oguz Aydin",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.841,
-       "arco": 0.308,
-       "arco2": 0.053,
-       "gol": 0.191
+       "tiro": 0.854,
+       "arco": 0.32,
+       "arco2": 0.058,
+       "gol": 0.189
       }
      ]
     }
@@ -9311,30 +7969,6 @@
       "fecha": "2026-10-27T17:36:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50299296/uefa-bans-lens-fans-liverpool-flares-club-brugge",
       "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Mesloub to replace Gabriel at Man United?",
-      "fecha": "2026-09-21T23:40:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49996901/transfer-rumors-news-arsenal-eye-versatile-dortmund-forward-beier",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Man United, Bayern Munich coast to big wins",
-      "fecha": "2026-09-10T22:03:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49830057/uefa-champions-league-live-updates-roma-fenerbahce-bayern-munich-bodo-glimt-manchester-united-sabah",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League draw: Arsenal vs. Madrid, Barcelona vs. PSG highlight league phase",
-      "fecha": "2026-08-27T18:41:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49743130/uefa-champions-league-draw-2026-27-psg-arsenal-barcelona-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "When is the Champions League league phase draw? Date, how it works, more",
-      "fecha": "2026-08-27T08:18:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49722687/2026-27-champions-league-league-phase-draw-date-how-works-explainer",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -9350,36 +7984,6 @@
       "fecha": "2026-11-08T17:09:43Z",
       "url": "https://www.espn.com/soccer/story/_/id/50421403/tromso-bodo-glimt-stadium-stand-fans-norway",
       "alerta": true
-     },
-     {
-      "titulo": "Musiala returns with a goal in Bayern's Champions League win",
-      "fecha": "2026-09-10T23:06:42Z",
-      "url": "https://www.espn.com/video/clip/_/id/49897129/musiala-returns-goal-bayern-champions-league-win",
-      "alerta": false
-     },
-     {
-      "titulo": "Does Harry Kane deserve to win the Ballon d'Or?",
-      "fecha": "2026-09-10T23:06:22Z",
-      "url": "https://www.espn.com/video/clip/_/id/49897088/does-harry-kane-deserve-win-ballon-dor",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Man United, Bayern Munich coast to big wins",
-      "fecha": "2026-09-10T22:03:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49830057/uefa-champions-league-live-updates-roma-fenerbahce-bayern-munich-bodo-glimt-manchester-united-sabah",
-      "alerta": false
-     },
-     {
-      "titulo": "Bayern Munich rout UCL darlings Bodo with 2nd-half flurry",
-      "fecha": "2026-09-10T21:25:28Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915443",
-      "alerta": false
-     },
-     {
-      "titulo": "Bodo/Glimt coach praises Bayern Munich as 'best team in the world'",
-      "fecha": "2026-09-10T08:45:11Z",
-      "url": "https://www.espn.com/video/clip/_/id/49889806/bodo-glimt-coach-praises-bayern-munich-best-team-world",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -9725,54 +8329,54 @@
        "nombre": "Florian Thauvin",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.885,
-       "arco": 0.661,
-       "arco2": 0.294,
-       "gol": 0.139
+       "tiro": 0.893,
+       "arco": 0.672,
+       "arco2": 0.307,
+       "gol": 0.145
       },
       {
        "nombre": "Matthieu Udol",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.892,
-       "arco": 0.427,
-       "arco2": 0.108,
-       "gol": 0.165
+       "tiro": 0.899,
+       "arco": 0.437,
+       "arco2": 0.113,
+       "gol": 0.171
       },
       {
        "nombre": "Ruben Aguilar",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.62,
-       "arco": 0.383,
-       "arco2": 0.085,
-       "gol": 0.374
+       "tiro": 0.631,
+       "arco": 0.393,
+       "arco2": 0.09,
+       "gol": 0.387
       },
       {
        "nombre": "Thorgan Hazard",
        "partidos": 2,
        "min": 79,
-       "tiro": 0.938,
-       "arco": 0.371,
-       "arco2": 0.079,
+       "tiro": 0.943,
+       "arco": 0.38,
+       "arco2": 0.084,
        "gol": 0
       },
       {
        "nombre": "Amadou Haidara",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.671,
-       "arco": 0.31,
-       "arco2": 0.054,
+       "tiro": 0.683,
+       "arco": 0.318,
+       "arco2": 0.057,
        "gol": 0
       },
       {
        "nombre": "Junior Kadile",
        "partidos": 5,
        "min": 45,
-       "tiro": 0.811,
-       "arco": 0.309,
-       "arco2": 0.054,
+       "tiro": 0.82,
+       "arco": 0.317,
+       "arco2": 0.057,
        "gol": 0
       }
      ],
@@ -9781,54 +8385,54 @@
        "nombre": "Sondre Brunstad Fet",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.801,
-       "arco": 0.554,
-       "arco2": 0.194,
-       "gol": 0.349
+       "tiro": 0.767,
+       "arco": 0.518,
+       "arco2": 0.166,
+       "gol": 0.287
       },
       {
        "nombre": "Jens Petter Hauge",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.925,
-       "arco": 0.476,
-       "arco2": 0.138,
-       "gol": 0.403
+       "tiro": 0.903,
+       "arco": 0.442,
+       "arco2": 0.117,
+       "gol": 0.334
       },
       {
        "nombre": "Patrick Berg",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.796,
-       "arco": 0.411,
-       "arco2": 0.099,
+       "tiro": 0.761,
+       "arco": 0.38,
+       "arco2": 0.083,
        "gol": 0
       },
       {
        "nombre": "Sondre Auklend",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.608,
-       "arco": 0.374,
-       "arco2": 0.081,
+       "tiro": 0.571,
+       "arco": 0.345,
+       "arco2": 0.068,
        "gol": 0
       },
       {
        "nombre": "Andreas Helmersen",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.734,
-       "arco": 0.357,
-       "arco2": 0.073,
-       "gol": 0.296
+       "tiro": 0.697,
+       "arco": 0.328,
+       "arco2": 0.061,
+       "gol": 0.242
       },
       {
        "nombre": "Odin Bjørtuft",
        "partidos": 4,
        "min": 90,
-       "tiro": 0.734,
-       "arco": 0.282,
-       "arco2": 0.044,
+       "tiro": 0.697,
+       "arco": 0.258,
+       "arco2": 0.037,
        "gol": 0
       }
      ]
@@ -9890,44 +8494,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "partidos": 5,
     "bajas": [],
-    "noticias": [
-     {
-      "titulo": "Weekend predictions: Madrid derby heats up LaLiga, Brighton to stun Arsenal?",
-      "fecha": "2026-09-17T19:37:26Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49966527/weekend-predictions-madrid-derby-heats-laliga-brighton-stun-arsenal",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City's Erling Haaland says Porto's Pablo Rosario grabbed his backside",
-      "fecha": "2026-09-09T16:31:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49880158/manchester-city-erling-haaland-champions-league-porto-bottom-pablo-rosario",
-      "alerta": false
-     },
-     {
-      "titulo": "Maresca: Manchester City deserved to win against Porto",
-      "fecha": "2026-09-09T08:22:05Z",
-      "url": "https://www.espn.com/video/clip/_/id/49877465/manchester-city-deserved-win-porto",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Real Madrid defeat Inter, Man City's Haaland with brace",
-      "fecha": "2026-09-08T22:49:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49829825/uefa-champions-league-live-updates-aston-villa-club-brugge-porto-man-city-real-madrid-internazionale",
-      "alerta": false
-     },
-     {
-      "titulo": "Leboeuf loved Man City's Fernandez and Bouaddi midfield partnership",
-      "fecha": "2026-09-08T22:39:51Z",
-      "url": "https://www.espn.com/video/clip/_/id/49873159/leboeuf-loved-man-city-fernandez-bouaddi-midfield-partnership",
-      "alerta": false
-     },
-     {
-      "titulo": "Haaland's historic goals for Man City in Champions League win at Porto prove his necessity",
-      "fecha": "2026-09-08T23:50:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49872237/haaland-historic-goals-man-city-champions-league-win-porto-prove-necessity",
-      "alerta": false
-     }
-    ],
+    "noticias": [],
     "tabla": null
    },
    "prediccion": {
@@ -10271,54 +8838,54 @@
        "nombre": "Bradley Barcola",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.953,
-       "arco": 0.808,
-       "arco2": 0.491,
-       "gol": 0.333
+       "tiro": 0.941,
+       "arco": 0.781,
+       "arco2": 0.449,
+       "gol": 0.376
       },
       {
        "nombre": "Alexis Mac Allister",
        "partidos": 5,
        "min": 67,
-       "tiro": 0.899,
-       "arco": 0.682,
-       "arco2": 0.317,
-       "gol": 0.389
+       "tiro": 0.879,
+       "arco": 0.652,
+       "arco2": 0.285,
+       "gol": 0.436
       },
       {
        "nombre": "Florian Wirtz",
        "partidos": 5,
        "min": 45,
-       "tiro": 0.856,
-       "arco": 0.586,
-       "arco2": 0.221,
-       "gol": 0.183
+       "tiro": 0.833,
+       "arco": 0.557,
+       "arco2": 0.196,
+       "gol": 0.21
       },
       {
        "nombre": "Alexander Isak",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.954,
-       "arco": 0.538,
-       "arco2": 0.181,
-       "gol": 0.358
+       "tiro": 0.942,
+       "arco": 0.509,
+       "arco2": 0.16,
+       "gol": 0.402
       },
       {
        "nombre": "Dominik Szoboszlai",
        "partidos": 3,
        "min": 60,
-       "tiro": 0.668,
-       "arco": 0.424,
-       "arco2": 0.106,
-       "gol": 0.146
+       "tiro": 0.638,
+       "arco": 0.399,
+       "arco2": 0.093,
+       "gol": 0.168
       },
       {
        "nombre": "Virgil van Dijk",
        "partidos": 5,
        "min": 67,
-       "tiro": 0.736,
-       "arco": 0.413,
-       "arco2": 0.1,
+       "tiro": 0.707,
+       "arco": 0.388,
+       "arco2": 0.087,
        "gol": 0
       }
      ],
@@ -10327,55 +8894,55 @@
        "nombre": "Samu Aghehowa",
        "partidos": 4,
        "min": 37,
-       "tiro": 0.724,
-       "arco": 0.643,
-       "arco2": 0.275,
-       "gol": 0.447
+       "tiro": 0.736,
+       "arco": 0.655,
+       "arco2": 0.288,
+       "gol": 0.439
       },
       {
        "nombre": "Santiago Gimenez",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.711,
-       "arco": 0.563,
-       "arco2": 0.201,
+       "tiro": 0.723,
+       "arco": 0.575,
+       "arco2": 0.211,
        "gol": 0
       },
       {
        "nombre": "Gabri Veiga",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.843,
-       "arco": 0.426,
-       "arco2": 0.107,
-       "gol": 0.346
+       "tiro": 0.852,
+       "arco": 0.436,
+       "arco2": 0.113,
+       "gol": 0.34
       },
       {
        "nombre": "Alberto Costa",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.654,
-       "arco": 0.346,
-       "arco2": 0.068,
+       "tiro": 0.666,
+       "arco": 0.355,
+       "arco2": 0.072,
        "gol": 0
       },
       {
        "nombre": "Pablo Rosario",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.523,
-       "arco": 0.309,
-       "arco2": 0.054,
+       "tiro": 0.534,
+       "arco": 0.317,
+       "arco2": 0.057,
        "gol": 0
       },
       {
        "nombre": "Jan Bednarek",
        "partidos": 3,
        "min": 90,
-       "tiro": 0.603,
-       "arco": 0.265,
-       "arco2": 0.039,
-       "gol": 0.298
+       "tiro": 0.615,
+       "arco": 0.273,
+       "arco2": 0.041,
+       "gol": 0.292
       }
      ]
     }
@@ -10421,12 +8988,6 @@
       "fecha": "2026-11-24T23:04:46Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401915298",
       "alerta": false
-     },
-     {
-      "titulo": "USMNT's Ricardo Pepi calls injury minor setback, says recovery started",
-      "fecha": "2026-09-22T16:27:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50006307/united-states-ricardo-pepi-calls-injury-minor-setback-recovery-started",
-      "alerta": true
      }
     ],
     "tabla": null
@@ -10817,54 +9378,54 @@
        "nombre": "Sergiño Dest",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.833,
-       "arco": 0.591,
-       "arco2": 0.225,
-       "gol": 0.099
+       "tiro": 0.869,
+       "arco": 0.638,
+       "arco2": 0.27,
+       "gol": 0.133
       },
       {
        "nombre": "Sven Mijnans",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.888,
-       "arco": 0.421,
-       "arco2": 0.105,
+       "tiro": 0.917,
+       "arco": 0.463,
+       "arco2": 0.129,
        "gol": 0
       },
       {
        "nombre": "Guus Til",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.591,
-       "arco": 0.258,
-       "arco2": 0.036,
-       "gol": 0.099
+       "tiro": 0.638,
+       "arco": 0.287,
+       "arco2": 0.046,
+       "gol": 0.133
       },
       {
        "nombre": "Kodai Sano",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.513,
-       "arco": 0.25,
-       "arco2": 0.034,
-       "gol": 0.096
+       "tiro": 0.559,
+       "arco": 0.279,
+       "arco2": 0.043,
+       "gol": 0.129
       },
       {
        "nombre": "Ivan Perisic",
        "partidos": 5,
        "min": 75,
-       "tiro": 0.669,
-       "arco": 0.242,
-       "arco2": 0.032,
-       "gol": 0.093
+       "tiro": 0.716,
+       "arco": 0.27,
+       "arco2": 0.04,
+       "gol": 0.124
       },
       {
        "nombre": "Ruben Van Bommel",
        "partidos": 4,
        "min": 45,
-       "tiro": 0.644,
-       "arco": 0.205,
-       "arco2": 0.023,
+       "tiro": 0.691,
+       "arco": 0.23,
+       "arco2": 0.029,
        "gol": 0
       }
      ],
@@ -10873,54 +9434,54 @@
        "nombre": "Julián Álvarez",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.89,
-       "arco": 0.668,
-       "arco2": 0.302,
-       "gol": 0.321
+       "tiro": 0.892,
+       "arco": 0.671,
+       "arco2": 0.305,
+       "gol": 0.318
       },
       {
        "nombre": "Alejandro Grimaldo",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.749,
-       "arco": 0.369,
-       "arco2": 0.078,
+       "tiro": 0.752,
+       "arco": 0.372,
+       "arco2": 0.08,
        "gol": 0
       },
       {
        "nombre": "Marcos Llorente",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.324,
-       "arco": 0.324,
-       "arco2": 0.059,
-       "gol": 0.186
+       "tiro": 0.326,
+       "arco": 0.326,
+       "arco2": 0.06,
+       "gol": 0.184
       },
       {
        "nombre": "Dávid Hancko",
        "partidos": 5,
        "min": 90,
-       "tiro": 0.745,
-       "arco": 0.324,
-       "arco2": 0.059,
+       "tiro": 0.749,
+       "arco": 0.326,
+       "arco2": 0.06,
        "gol": 0
       },
       {
        "nombre": "Álex Baena",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.791,
-       "arco": 0.324,
-       "arco2": 0.059,
+       "tiro": 0.794,
+       "arco": 0.326,
+       "arco2": 0.06,
        "gol": 0
       },
       {
        "nombre": "Johnny Cardoso",
        "partidos": 3,
        "min": 37,
-       "tiro": 0.418,
-       "arco": 0.303,
-       "arco2": 0.051,
+       "tiro": 0.421,
+       "arco": 0.306,
+       "arco2": 0.052,
        "gol": 0
       }
      ]
@@ -10949,30 +9510,6 @@
       "fecha": "2026-11-06T20:11:10Z",
       "url": "https://www.espn.com/soccer/story/_/id/49812807/soccer-best-kits-2025-26-stylish-jerseys-probably-missed",
       "alerta": false
-     },
-     {
-      "titulo": "Champions League recap: Ødegaard scores Arsenal winner, Liverpool defeat Atleti",
-      "fecha": "2026-09-09T21:36:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49829954/uefa-champions-league-live-updates-barcelona-feyenoord-liverpool-atletico-madrid-napoli-arsenal",
-      "alerta": false
-     },
-     {
-      "titulo": "Stuttgart's Demirovic scores 12-minute Champions League hat trick",
-      "fecha": "2026-09-09T19:00:47Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49882238/stuttgart-ermedin-demirovic-champions-league-hat-trick-viking",
-      "alerta": false
-     },
-     {
-      "titulo": "Olise scores as Bayern hit 5 in opening win over Stuttgart",
-      "fecha": "2026-08-28T23:48:33Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401884817",
-      "alerta": false
-     },
-     {
-      "titulo": "Champions League draw: Arsenal vs. Madrid, Barcelona vs. PSG highlight league phase",
-      "fecha": "2026-08-27T18:41:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49743130/uefa-champions-league-draw-2026-27-psg-arsenal-barcelona-real-madrid",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -10987,36 +9524,6 @@
       "titulo": "Injury-hit Bayern beaten by Lille to suffer 1st UCL loss ",
       "fecha": "2026-11-25T22:27:29Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401915377",
-      "alerta": true
-     },
-     {
-      "titulo": "Arsenal 3-0 Lille: Gunners overcome stubborn visitors with help from the bench - as it happened",
-      "fecha": "2026-10-13T21:38:15Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50175051/arsenal-lille-live-champions-league-latest-updates-commentary-score-result",
-      "alerta": false
-     },
-     {
-      "titulo": "Arsenal score three goals in seven minutes in classy finish against Lille",
-      "fecha": "2026-10-13T21:48:59Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915417",
-      "alerta": false
-     },
-     {
-      "titulo": "Olivier Giroud on leaving Arsenal: 'Toughest' decision of my career",
-      "fecha": "2026-10-13T08:44:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50172036/olivier-giroud-leaving-arsenal-toughest-choice-my-career",
-      "alerta": false
-     },
-     {
-      "titulo": "Arteta reacts to Messi's praise for 'special' Dowman",
-      "fecha": "2026-10-13T08:24:27Z",
-      "url": "https://www.espn.com/video/clip/_/id/50171925/arteta-reacts-messi-praise-special-dowman",
-      "alerta": false
-     },
-     {
-      "titulo": "Lille consider legal action after Tiago Santos ruptures ACL in tackle",
-      "fecha": "2026-10-12T16:41:09Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50167074/lille-consider-legal-action-tiago-santos-ruptures-acl-tackle",
       "alerta": true
      }
     ],
@@ -11363,54 +9870,54 @@
        "nombre": "Ermedin Demirovic",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.882,
-       "arco": 0.613,
-       "arco2": 0.245,
-       "gol": 0.635
+       "tiro": 0.875,
+       "arco": 0.603,
+       "arco2": 0.237,
+       "gol": 0.617
       },
       {
        "nombre": "Deniz Undav",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.831,
-       "arco": 0.509,
-       "arco2": 0.16,
-       "gol": 0.172
+       "tiro": 0.823,
+       "arco": 0.5,
+       "arco2": 0.154,
+       "gol": 0.165
       },
       {
        "nombre": "Bilal El Khannouss",
        "partidos": 5,
        "min": 83,
-       "tiro": 0.874,
-       "arco": 0.498,
-       "arco2": 0.152,
+       "tiro": 0.867,
+       "arco": 0.489,
+       "arco2": 0.146,
        "gol": 0
       },
       {
        "nombre": "Chris Führich",
        "partidos": 5,
        "min": 68,
-       "tiro": 0.865,
-       "arco": 0.452,
-       "arco2": 0.122,
+       "tiro": 0.858,
+       "arco": 0.444,
+       "arco2": 0.117,
        "gol": 0
       },
       {
        "nombre": "Jamie Leweling",
        "partidos": 5,
        "min": 53,
-       "tiro": 0.837,
-       "arco": 0.364,
-       "arco2": 0.076,
-       "gol": 0.214
+       "tiro": 0.829,
+       "arco": 0.357,
+       "arco2": 0.073,
+       "gol": 0.205
       },
       {
        "nombre": "Josha Vagnoman",
        "partidos": 4,
        "min": 45,
-       "tiro": 0.575,
-       "arco": 0.348,
-       "arco2": 0.069,
+       "tiro": 0.566,
+       "arco": 0.341,
+       "arco2": 0.066,
        "gol": 0
       }
      ],
@@ -11419,55 +9926,55 @@
        "nombre": "Soriba Diaoune",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.723,
-       "arco": 0.423,
-       "arco2": 0.106,
-       "gol": 0.326
+       "tiro": 0.796,
+       "arco": 0.494,
+       "arco2": 0.149,
+       "gol": 0.375
       },
       {
        "nombre": "Dilane Bakwa",
        "partidos": 4,
        "min": 53,
-       "tiro": 0.606,
-       "arco": 0.329,
-       "arco2": 0.061,
+       "tiro": 0.685,
+       "arco": 0.39,
+       "arco2": 0.089,
        "gol": 0
       },
       {
        "nombre": "Ayase Ueda",
        "partidos": 3,
        "min": 23,
-       "tiro": 0.342,
-       "arco": 0.189,
-       "arco2": 0.019,
-       "gol": 0.139
+       "tiro": 0.404,
+       "arco": 0.228,
+       "arco2": 0.028,
+       "gol": 0.164
       },
       {
        "nombre": "Maurits Kjaergaard",
        "partidos": 4,
        "min": 30,
-       "tiro": 0.245,
-       "arco": 0.131,
-       "arco2": 0.009,
+       "tiro": 0.294,
+       "arco": 0.16,
+       "arco2": 0.013,
        "gol": 0
       },
       {
        "nombre": "Ethan Mbappé",
        "partidos": 2,
        "min": 34,
-       "tiro": 0.417,
-       "arco": 0.126,
-       "arco2": 0.008,
+       "tiro": 0.487,
+       "arco": 0.154,
+       "arco2": 0.012,
        "gol": 0
       },
       {
        "nombre": "Alexsandro",
        "partidos": 4,
        "min": 60,
-       "tiro": 0.269,
-       "arco": 0.099,
-       "arco2": 0.005,
-       "gol": 0.106
+       "tiro": 0.322,
+       "arco": 0.121,
+       "arco2": 0.008,
+       "gol": 0.125
       }
      ]
     }
