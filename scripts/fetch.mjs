@@ -14,7 +14,6 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/\b(fc|cf|sc|cd|club|deportivo|sporting|ac|afc|the|de|ssc|as)\b/g, '').replace(/[^a-z0-9]/g, '');
-const ymd = d => d.toISOString().slice(0, 10).replace(/-/g, '');
 
 async function getJSON(url, headers = {}, tries = 3) {
   for (let i = 0; i < tries; i++) {
@@ -159,14 +158,17 @@ function applyContext(t, bajas) {
 // ---------- Principal ----------
 async function main() {
   await fs.mkdir(CACHE, { recursive: true }); await fs.mkdir(path.dirname(OUT), { recursive: true });
-  const now = new Date(), end = new Date(now.getTime() + CFG.dias_adelante * 864e5);
+  const now = new Date();
   const dates = Array.from({ length: CFG.dias_adelante + 1 }, (_, i) => new Date(now.getTime() + i * 864e5).toISOString().slice(0, 10));
   const bajas = await injuriesByDate(dates);
   log('bajas API-Football:', bajas.length, AF_KEY ? '' : '(sin clave)');
   const partidos = [];
   for (const L of CFG.ligas) {
-    const sb = await getJSON(`${ESPN}/${L.espn}/scoreboard?dates=${ymd(now)}-${ymd(end)}`);
-    const evs = (sb?.events || []).filter(e => !e.competitions?.[0]?.status?.type?.completed);
+    const seen = new Set(), evs = [];
+    for (const d of dates) {
+      const sb = await getJSON(`${ESPN}/${L.espn}/scoreboard?dates=${d.replace(/-/g, '')}`);
+      for (const e of sb?.events || []) if (!seen.has(e.id) && !e.competitions?.[0]?.status?.type?.completed) { seen.add(e.id); evs.push(e); }
+    }
     log(L.nombre, 'partidos próximos:', evs.length);
     if (!evs.length) continue;
     const tabla = await standings(L.footballdata);
