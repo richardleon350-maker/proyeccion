@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T23:00:46.306Z",
+ "actualizado": "2026-12-08T23:02:00.264Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -131,6 +131,12 @@
     ],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
+      "fecha": "2026-12-08T22:34:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
+      "alerta": false
+     },
+     {
       "titulo": "Cesc Fàbregas credits Arsenal for 'sticking with' Mikel Arteta",
       "fecha": "2026-12-08T18:11:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league",
@@ -158,12 +164,6 @@
       "titulo": "Champions League Power Rankings before MD5: Who's No. 1?",
       "fecha": "2026-11-23T20:00:56Z",
       "url": "https://www.espn.com/soccer/story/_/id/50563236/uefa-champions-league-power-rankings-matchday-five",
-      "alerta": true
-     },
-     {
-      "titulo": "Champions League upstarts Como suffer Moise Kean injury blow",
-      "fecha": "2026-11-20T18:03:34Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50542117/como-moise-kean-injury-champions-league-italy-serie-a",
       "alerta": true
      }
     ],
@@ -2635,12 +2635,6 @@
       "alerta": false
      },
      {
-      "titulo": "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
-      "fecha": "2026-12-08T12:03:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "alerta": false
-     },
-     {
       "titulo": "Declan Rice: Arsenal's Champions League final defeat still 'hurts'",
       "fecha": "2026-12-08T12:08:33Z",
       "url": "https://www.espn.com/soccer/story/_/id/50721289/arsenal-declan-rice-new-contract-champions-league",
@@ -2650,6 +2644,12 @@
       "titulo": "Man United's attack is better than Arsenal's - Paul Merson",
       "fecha": "2026-12-08T12:32:06Z",
       "url": "https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson",
+      "alerta": false
+     },
+     {
+      "titulo": "Cesc Fàbregas credits Arsenal for 'sticking with' Mikel Arteta",
+      "fecha": "2026-12-08T18:11:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league",
       "alerta": false
      }
     ],
@@ -2703,12 +2703,6 @@
       "alerta": false
      },
      {
-      "titulo": "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
-      "fecha": "2026-12-08T12:03:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "alerta": false
-     },
-     {
       "titulo": "Real Madrid president Florentino Pérez ruptures Achilles, undergoes surgery",
       "fecha": "2026-12-08T18:30:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles",
@@ -2718,6 +2712,12 @@
       "titulo": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
       "fecha": "2026-12-08T08:34:58Z",
       "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
+      "alerta": false
+     },
+     {
+      "titulo": "Burley: Arteta has made Arsenal too robotic",
+      "fecha": "2026-12-07T23:24:47Z",
+      "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic",
       "alerta": false
      }
     ],
@@ -10424,39 +10424,39 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+      "fecha": "2026-12-08T22:58:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Cristiano Ronaldo denied 989th goal by apologetic Al Nassr teammate",
+      "fecha": "2026-12-08T22:43:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50725642/cristiano-ronaldo-al-nassr-goal-teammate-sorry",
+      "alerta": false
+     },
+     {
+      "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
+      "fecha": "2026-12-08T22:40:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
+      "fecha": "2026-12-08T22:34:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
+      "alerta": false
+     },
+     {
       "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
-      "fecha": "2026-12-08T22:03:26Z",
+      "fecha": "2026-12-08T22:51:43Z",
       "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
       "alerta": false
      },
      {
-      "titulo": "Arteta aiming to 'replicate feeling' of 2025 UCL fixture vs. Real Madrid",
-      "fecha": "2026-12-08T20:45:43Z",
-      "url": "https://www.espn.com/video/clip/_/id/50724628/arteta-aiming-replicate-feeling-2025-ucl-fixture-vs-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
-      "fecha": "2026-12-08T20:33:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
-      "alerta": false
-     },
-     {
       "titulo": "Man City chief Ferran Soriano issues defiant response to damning report",
-      "fecha": "2026-12-08T20:24:12Z",
+      "fecha": "2026-12-08T22:24:13Z",
       "url": "https://www.espn.com/soccer/story/_/id/50724243/man-city-ceo-ferran-soriano-premier-league-report-financial",
-      "alerta": false
-     },
-     {
-      "titulo": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
-      "fecha": "2026-12-08T20:36:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
-      "alerta": false
-     },
-     {
-      "titulo": "Man United arrive early for RB Leipzig match in response to fan protests",
-      "fecha": "2026-12-08T19:44:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
       "alerta": false
      }
     ],
@@ -10469,39 +10469,39 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+      "fecha": "2026-12-08T22:58:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Cristiano Ronaldo denied 989th goal by apologetic Al Nassr teammate",
+      "fecha": "2026-12-08T22:43:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50725642/cristiano-ronaldo-al-nassr-goal-teammate-sorry",
+      "alerta": false
+     },
+     {
+      "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
+      "fecha": "2026-12-08T22:40:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
+      "fecha": "2026-12-08T22:34:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
+      "alerta": false
+     },
+     {
       "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
-      "fecha": "2026-12-08T22:03:26Z",
+      "fecha": "2026-12-08T22:51:43Z",
       "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
       "alerta": false
      },
      {
-      "titulo": "Arteta aiming to 'replicate feeling' of 2025 UCL fixture vs. Real Madrid",
-      "fecha": "2026-12-08T20:45:43Z",
-      "url": "https://www.espn.com/video/clip/_/id/50724628/arteta-aiming-replicate-feeling-2025-ucl-fixture-vs-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
-      "fecha": "2026-12-08T20:33:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
-      "alerta": false
-     },
-     {
       "titulo": "Man City chief Ferran Soriano issues defiant response to damning report",
-      "fecha": "2026-12-08T20:24:12Z",
+      "fecha": "2026-12-08T22:24:13Z",
       "url": "https://www.espn.com/soccer/story/_/id/50724243/man-city-ceo-ferran-soriano-premier-league-report-financial",
-      "alerta": false
-     },
-     {
-      "titulo": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
-      "fecha": "2026-12-08T20:36:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
-      "alerta": false
-     },
-     {
-      "titulo": "Man United arrive early for RB Leipzig match in response to fan protests",
-      "fecha": "2026-12-08T19:44:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
       "alerta": false
      }
     ],
