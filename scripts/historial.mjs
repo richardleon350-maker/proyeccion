@@ -1,6 +1,7 @@
 // Historial de aciertos: guarda la última predicción antes de cada partido y,
 // cuando el partido termina, la compara con lo que pasó de verdad.
 import fs from 'node:fs/promises';
+import { checkPick } from './backtest.mjs';
 
 const pick = (m, ...keys) => { for (const k of keys) if (m?.[k.toLowerCase()] != null) return m[k.toLowerCase()]; return null; };
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, '');
@@ -10,7 +11,7 @@ function snapshot(p) {
   const shooters = [...x.jugadores.local.map(j => ({ ...j, lado: 'local' })), ...x.jugadores.visita.map(j => ({ ...j, lado: 'visita' }))]
     .sort((a, b) => b.arco - a.arco).slice(0, 3).map(j => ({ nombre: j.nombre, lado: j.lado, p: j.arco }));
   return { id: p.id, lg: p.lg, liga: p.liga, fecha: p.fecha, local: p.local.nombre, visita: p.visita.nombre,
-    resultado: x.resultado, resumen: R, rematadores: shooters, guardado: new Date().toISOString() };
+    resultado: x.resultado, resumen: R, rematadores: shooters, picks: x.picks || [], guardado: new Date().toISOString() };
 }
 
 function evaluate(s, g) {
@@ -42,6 +43,15 @@ function evaluate(s, g) {
     const p = roster(j.lado).find(q => norm(q.nombre) === norm(j.nombre));
     if (!p || (!p.titular && !p.entro)) continue; // no jugó: no cuenta
     add('Jugador tira al arco', j.nombre, j.p, (pick(p.s, 'shotsOnTarget') ?? 0) >= 1);
+  }
+  const lado = s => ({ goles: s === sl ? loc.goles : vis.goles, corners: pick(s, 'wonCorners'), arco: pick(s, 'shotsOnTarget'), tarjetas: (pick(s, 'yellowCards') ?? 0) + (pick(s, 'redCards') ?? 0) });
+  const rr = { ...real, lado: { local: lado(sl), visita: lado(sv) } };
+  const arcoJug = {}; for (const r of g.jugadores) for (const p of r.lista) if (p.titular || p.entro) arcoJug[norm(p.nombre)] = pick(p.s, 'shotsOnTarget') ?? 0;
+  const nm = l => l === 'local' ? s.local : l === 'visita' ? s.visita : '';
+  for (const k of s.picks || []) {
+    const ok = checkPick(k, rr, arcoJug); if (ok == null) continue;
+    const txt = k.stat === 'resultado' ? (k.op === 'gana' ? 'Gana ' : 'Gana o empata ') + nm(k.lado) : k.stat === 'btts' ? 'Ambos marcan: ' + k.op : k.stat === 'jugador' ? k.jugador : `${nm(k.lado) ? nm(k.lado) + ': ' : ''}${k.op === 'over' ? 'más' : 'menos'} de ${k.linea} ${k.stat}`;
+    add('Pick ' + (k.destacado ? 'destacado' : 'confianza ' + k.nivel), txt, k.p, ok);
   }
   const brier = ['local', 'empate', 'visita'].reduce((a, k) => a + (s.resultado[k] - (k === res ? 1 : 0)) ** 2, 0);
   return { real, apuestas: out, brier };
