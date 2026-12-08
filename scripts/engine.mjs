@@ -25,7 +25,8 @@ export function range(d, c = 0.7) {
 }
 
 // Parámetros del modelo (ajustados con scripts/backtest.mjs).
-export const PARAMS = { reg: 0, rho: 0, damp: 0.6, disp: { corners: 9, tiros: 14, tirosTot: 16, faltas: 25, tarjetas: 6 } };
+// Ajustados el 2026-12-08 con 427 partidos (scripts/backtest.mjs; 70% para ajustar, 30% para comprobar).
+export const PARAMS = { reg: 4, rho: 0, spread: 0.8, home: 1.1, damp: 0.6, shot: 0.65, disp: { corners: 40, tiros: 40, tirosTot: 40, faltas: 40, tarjetas: 80 } };
 const r3 = x => Math.round(x * 1000) / 1000;
 
 /**
@@ -40,10 +41,11 @@ export function predict(h0, a0, liga, extra = {}, P = PARAMS) {
     return { ...t, gf: f(t.gf, liga.g), ga: f(t.ga, liga.g), cf: f(t.cf, liga.c), ca: f(t.ca, liga.c), sf: f(t.sf, liga.s), sa: f(t.sa, liga.s),
       tf: t.tf ? f(t.tf, liga.t || t.tf) : t.tf, ta: t.ta ? f(t.ta, liga.t || t.ta) : t.ta, fc: f(t.fc, liga.f), k: f(t.k, liga.k) }; };
   const h = P.reg ? shrink(h0) : h0, a = P.reg ? shrink(a0) : a0;
-  const xg = (t, o) => t.gf * o.ga / liga.g * t.ataque * o.defensa;
+  // spread < 1 acerca la fuerza de los equipos al promedio (el fútbol es más parejo de lo que dicen los promedios).
+  const xg = (t, o) => liga.g * (t.gf / liga.g) ** P.spread * (o.ga / liga.g) ** P.spread * t.ataque * o.defensa;
   const x = (t, o, f, c, base) => t[f] * o[c] / base * (0.5 + 0.5 * t.ataque) * (0.7 + 0.3 * o.defensa);
   const m = {
-    gh: xg(h, a), ga: xg(a, h),
+    gh: xg(h, a) * P.home, ga: xg(a, h) / P.home,
     ch: x(h, a, 'cf', 'ca', liga.c), ca: x(a, h, 'cf', 'ca', liga.c),
     sh: x(h, a, 'sf', 'sa', liga.s), sa: x(a, h, 'sf', 'sa', liga.s),
     th: h.tf ? x(h, a, 'tf', 'ta', liga.t || 11) : 0, ta: a.tf ? x(a, h, 'tf', 'ta', liga.t || 11) : 0,
@@ -70,7 +72,7 @@ export function predict(h0, a0, liga, extra = {}, P = PARAMS) {
 
   const players = (t, muS, baseS, muG) => (t.jugadores || []).map(p => {
     const f = (p.min / 90) * (baseS > 0 ? 1 + P.damp * (muS / baseS - 1) : 1); // el contexto del partido mueve al jugador menos que al equipo
-    const ls = p.tiros90 * f, lt = p.arco90 * f;
+    const ls = p.tiros90 * f * P.shot, lt = p.arco90 * f * P.shot;
     const lgx = p.goles90 * (p.min / 90) * (t.gf > 0 ? 1 + P.damp * (muG / t.gf - 1) : 1);
     return { nombre: p.nombre, partidos: p.partidos, min: Math.round(p.min),
       tiro: r3(1 - Math.exp(-ls)), arco: r3(1 - Math.exp(-lt)), arco2: r3(1 - Math.exp(-lt) * (1 + lt)), gol: r3(1 - Math.exp(-lgx)) };
@@ -96,6 +98,33 @@ export function predict(h0, a0, liga, extra = {}, P = PARAMS) {
     tiros: m.th + m.ta > 0 ? { seguro: safe(tt, half(40)), exacto: mode(tt) } : null,
     faltas: { seguro: safe(tf, half(45)), exacto: mode(tf) },
   };
+  // Picks: apuestas concretas con su probabilidad. Cada pick lleva lo necesario para comprobarlo después.
+  const jug = { local: players(h, m.sh, h.sf, m.gh), visita: players(a, m.sa, a.sf, m.ga) };
+  const picks = [];
+  const P_ = (tipo, lado, stat, op, linea, p) => { if (p != null) picks.push({ tipo, lado, stat, op, linea, p: r3(p) }); };
+  const overL = (d, lines) => { const o = safe(d, lines); return o ? [o.linea, o.p] : null; };
+  const underL = (d, lines) => { for (const l of lines) { const p = 1 - over(d, l); if (p >= TH) return [l, p]; } return null; };
+  if (Math.max(H, A) >= 0.6) P_('Ganador', H > A ? 'local' : 'visita', 'resultado', 'gana', null, Math.max(H, A));
+  else { const b = [['local', H + D], ['visita', A + D]].sort((u, w) => w[1] - u[1])[0]; P_('Doble oportunidad', b[0], 'resultado', 'gana_o_empata', null, b[1]); }
+  const o25 = over(tg, 2.5); P_(o25 >= 0.5 ? 'Más de 2.5 goles' : 'Menos de 2.5 goles', 'partido', 'goles', o25 >= 0.5 ? 'over' : 'under', 2.5, Math.max(o25, 1 - o25));
+  const og = overL(tg, half(8)); if (og && og[0] !== 2.5) P_('+Goles', 'partido', 'goles', 'over', ...og);
+  const ug = underL(tg, [2.5, 3.5, 4.5]); if (ug && ug[0] !== 2.5) P_('-Goles', 'partido', 'goles', 'under', ...ug);
+  P_('Ambos marcan', 'partido', 'btts', btts >= 0.5 ? 'si' : 'no', null, Math.max(btts, 1 - btts));
+  for (const [tipo, stat, d] of [['+Tarjetas', 'tarjetas', tk], ['+Córners', 'corners', tc], ['+Tiros al arco', 'arco', ts], ['+Tiros totales', 'tiros', m.th + m.ta > 0 ? tt : null]]) {
+    if (!d) continue; const o = overL(d, half(45)); if (o) P_(tipo, 'partido', stat, 'over', ...o);
+  }
+  for (const [lado, mg, mc, ms, mk] of [['local', dhA, m.ch, m.sh, m.kh], ['visita', daA, m.ca, m.sa, m.ka]]) {
+    const g = overL(mg, half(4)); if (g) P_('Equipo +goles', lado, 'goles', 'over', ...g);
+    const c = overL(dist(mc, DISP.corners), half(15)); if (c) P_('Equipo +córners', lado, 'corners', 'over', ...c);
+    const sa = overL(dist(ms, DISP.tiros), half(15)); if (sa) P_('Equipo +tiros al arco', lado, 'arco', 'over', ...sa);
+    const k = overL(dist(mk, DISP.tarjetas), half(8)); if (k) P_('Equipo +tarjetas', lado, 'tarjetas', 'over', ...k);
+  }
+  [...jug.local.map(j => ['local', j]), ...jug.visita.map(j => ['visita', j])].sort((u, w) => w[1].arco - u[1].arco).slice(0, 2)
+    .forEach(([lado, j]) => picks.push({ tipo: 'Jugador tira al arco', lado, stat: 'jugador', op: 'arco', jugador: j.nombre, linea: 0.5, p: j.arco }));
+  // Fuerza: probabilidad, con un pequeño castigo a las líneas triviales (+0.5).
+  picks.forEach(k => { k.nivel = k.p >= 0.78 ? 'alta' : k.p >= 0.65 ? 'media' : 'baja'; });
+  const fuerza = k => k.p - (k.linea === 0.5 && k.stat !== 'jugador' ? 0.08 : 0);
+  [...picks].filter(k => k.nivel !== 'baja').sort((u, w) => fuerza(w) - fuerza(u)).slice(0, 3).forEach(k => { k.destacado = true; });
   return {
     esperado: { goles: [r3(m.gh), r3(m.ga)], tiros: [r3(m.th), r3(m.ta)], corners: [r3(m.ch), r3(m.ca)], arco: [r3(m.sh), r3(m.sa)], faltas: [r3(m.fh), r3(m.fa)], tarjetas: [r3(m.kh), r3(m.ka)] },
     resultado: { local: r3(H), empate: r3(D), visita: r3(A) },
@@ -110,7 +139,8 @@ export function predict(h0, a0, liga, extra = {}, P = PARAMS) {
       faltas: ou(tf, [20.5, 22.5, 24.5, 26.5, 28.5]),
       tarjetas: ou(tk, [2.5, 3.5, 4.5, 5.5, 6.5]), tarjetasLocal: team(m.kh, DISP.tarjetas, [0.5, 1.5, 2.5]), tarjetasVisita: team(m.ka, DISP.tarjetas, [0.5, 1.5, 2.5]),
     },
-    jugadores: { local: players(h, m.sh, h.sf, m.gh), visita: players(a, m.sa, a.sf, m.ga) },
+    jugadores: jug,
     resumen,
+    picks,
   };
 }

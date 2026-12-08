@@ -19,7 +19,7 @@ h1{font-size:clamp(32px,5vw,46px)}h2{font-size:28px;margin:0 0 12px}h3{font-size
 select,button{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 button{cursor:pointer}button:focus,select:focus,a:focus{outline:3px solid var(--acc);outline-offset:1px}
 .list{display:grid;gap:8px}
-.m{display:grid;grid-template-columns:70px minmax(0,1fr) 150px;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-align:left;width:100%}
+.m{display:grid;grid-template-columns:86px minmax(0,1fr) 150px;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-align:left;width:100%}
 .m .t{font:700 20px "Barlow Condensed"}.m .p{font:600 15px "Barlow Condensed";text-align:right;white-space:nowrap}
 .day{font:700 22px "Barlow Condensed";margin:18px 0 6px}
 .bar{display:flex;height:40px;border-radius:6px;overflow:hidden;margin:12px 0 4px}
@@ -34,6 +34,11 @@ th,td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right;white
 th:first-child,td:first-child{text-align:left;white-space:normal}th{font-size:13px;color:var(--mut);font-weight:600}
 .pb{display:inline-block;width:60px;height:8px;background:var(--line);border-radius:4px;margin-right:8px;vertical-align:middle;overflow:hidden}.pb i{display:block;height:100%;background:var(--pitch2)}
 .alert{color:var(--warn);font-weight:600}
+.top3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:10px 0 18px}
+.tp{background:var(--acc);color:#10201a;border-radius:10px;padding:14px 16px}.tp b{display:block;font:700 24px/1.1 "Barlow Condensed";margin:4px 0}.tp span{font-size:14px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.n-alta{background:#0f3d2e;color:#f3f7f2}.n-media{background:#cfe6d9;color:#10201a}.n-baja{background:var(--line);color:var(--mut)}
+.pk td:first-child{font-weight:600}.star{color:#b08900}
 ul{padding-left:18px;margin:6px 0}li{margin:4px 0}a{color:inherit}
 .scroll{overflow-x:auto}
 @media(max-width:600px){.m{grid-template-columns:52px minmax(0,1fr)}.m .p{grid-column:2;text-align:left}table{font-size:13px}}
@@ -52,7 +57,7 @@ const pct=p=>(p*100).toFixed(p<0.1?1:0)+'%';
 const TZ='America/Guayaquil';
 const day=d=>new Date(d).toLocaleDateString('es-EC',{timeZone:TZ,weekday:'long',day:'numeric',month:'long'});
 const hour=d=>new Date(d).toLocaleTimeString('es-EC',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
-let D=null;
+let D=null,BT=null;const btP=fetch('data/backtest.json?'+Date.now()).then(r=>r.json()).then(b=>{BT=b}).catch(()=>{});
 const pr=p=>`<span class="pb"><i style="width:${(p*100).toFixed(1)}%"></i></span>${pct(p)}`;
 function list(){
   $('back').hidden=true;const f=$('lg').value;
@@ -60,9 +65,25 @@ function list(){
   if(!ps.length){$('app').innerHTML='<p>No hay partidos próximos para esta selección.</p>';return}
   let last='',h='';
   ps.forEach((p,i)=>{const d=day(p.fecha);if(d!==last){h+=`<div class="day">${esc(d)}</div>`;last=d}
-    const r=p.prediccion?.resultado;
-    h+=`<button class="m" data-i="${D.partidos.indexOf(p)}"><span class="num">${esc(hour(p.fecha))}</span><span><span class="t">${esc(p.local.nombre)} vs ${esc(p.visita.nombre)}</span><br><span class="note">${esc(p.liga)}</span></span><span class="p">${r?`L ${pct(r.local)} · E ${pct(r.empate)} · V ${pct(r.visita)}`:'Sin datos suficientes'}</span></button>`});
+    const r=p.prediccion?.resultado;const tk=p.prediccion?.picks?.find(k=>k.destacado);
+    h+=`<button class="m" data-i="${D.partidos.indexOf(p)}"><span class="num" style="white-space:nowrap">${esc(hour(p.fecha))}</span><span><span class="t">${esc(p.local.nombre)} vs ${esc(p.visita.nombre)}</span><br><span class="note">${esc(p.liga)}${tk?' · Pick fuerte: '+esc(ptxt(tk,p.local.nombre,p.visita.nombre))+' ('+pct(tk.p)+')':''}</span></span><span class="p">${r?`L ${pct(r.local)} · E ${pct(r.empate)} · V ${pct(r.visita)}`:'Sin datos suficientes'}</span></button>`});
   $('app').innerHTML=`<div class="list">${h}</div>`;
+}
+function ptxt(k,L,V){const tm=k.lado==='local'?L:k.lado==='visita'?V:'';const U={goles:'goles',corners:'córners',arco:'tiros al arco',tiros:'tiros totales',tarjetas:'tarjetas'};
+  if(k.stat==='resultado')return k.op==='gana'?`Gana ${tm}`:`${tm} gana o empata`;
+  if(k.stat==='btts')return 'Ambos marcan: '+(k.op==='si'?'sí':'no');
+  if(k.stat==='jugador')return `${k.jugador} (${tm}) tira al arco`;
+  const t=`${k.op==='over'?'Más':'Menos'} de ${k.linea} ${U[k.stat]}`;return k.lado==='partido'?t:`${tm}: ${t.charAt(0).toLowerCase()+t.slice(1)}`}
+function picksHtml(x,L,V){
+  const ps=x.picks;if(!ps?.length)return '';
+  const hist=k=>{const b=BT?.picksNuevos?.[k.tipo];return b&&b.n>=30?`${pct(b.acierto)} en ${b.n} partidos de prueba`:''};
+  const lvl=k=>`<span class="chip n-${k.nivel}">Confianza ${k.nivel}</span>`;
+  const top=ps.filter(k=>k.destacado).sort((a,b)=>b.p-a.p);
+  const grp=[['Partido',ps.filter(k=>k.lado==='partido'||k.stat==='resultado')],[L,ps.filter(k=>k.lado==='local'&&k.stat!=='resultado'&&k.stat!=='jugador')],[V,ps.filter(k=>k.lado==='visita'&&k.stat!=='resultado'&&k.stat!=='jugador')],['Jugadores',ps.filter(k=>k.stat==='jugador')]];
+  return `<h2 style="margin-top:24px">Picks del partido</h2>
+  <p class="note">Confianza alta: 78% o más. Media: 65 a 78%. Baja: menos de 65%. En la prueba con partidos ya jugados, los picks de confianza alta acertaron ${BT?.picksNuevos?.['Nivel alta']?pct(BT.picksNuevos['Nivel alta'].acierto):'cerca del 83%'} y los destacados ${BT?.picksNuevos?.Destacados?pct(BT.picksNuevos.Destacados.acierto):'cerca del 84%'}.</p>
+  ${top.length?`<div class="top3">${top.map(k=>`<div class="tp"><span>Pick más fuerte</span><b>${esc(ptxt(k,L,V))}</b><span>Probabilidad ${pct(k.p)}</span></div>`).join('')}</div>`:''}
+  <div class="grid">${grp.filter(g=>g[1].length).map(([t,a])=>`<div class="card"><h3>${esc(t)}</h3><table class="pk"><tbody>${a.sort((u,w)=>w.p-u.p).map(k=>`<tr><td>${k.destacado?'<span class="star">★ </span>':''}${esc(ptxt(k,L,V))}${hist(k)?`<br><span class="note">Históricamente: ${esc(hist(k))}</span>`:''}</td><td>${pct(k.p)}<br>${lvl(k)}</td></tr>`).join('')}</tbody></table></div>`).join('')}</div>`;
 }
 function resumen(x,L,V,all){
   const R=x.resumen;if(!R)return '';
@@ -82,7 +103,7 @@ function resumen(x,L,V,all){
   const ex=[];const e=(k,u)=>{const o=R[k];if(o?.exacto)ex.push(`<tr><td>${esc(o.exacto.valor+' '+u)}</td><td>${pr(o.exacto.p)}</td></tr>`)};
   ex.push(`<tr><td>Marcador ${R.marcador.l} - ${R.marcador.v}</td><td>${pr(R.marcador.p)}</td></tr>`);
   e('goles','goles');e('tiros','tiros totales');e('arco','tiros al arco');e('corners','córners');e('tarjetas','tarjetas');e('faltas','faltas');
-  return `<section class="card" style="margin-top:28px;border:2px solid var(--pitch2)"><h2>Dato general del partido</h2><p class="note">Lo que el modelo ve más probable. Las líneas "+" son las más altas con al menos 70% de probabilidad.</p><div class="grid"><div><h3>Lo más probable</h3><table><tbody>${li.join('')}</tbody></table></div><div><h3>Número exacto más probable</h3><table><tbody>${ex.join('')}</tbody></table><p class="note">Un número exacto casi nunca pasa del 25%: hay muchos valores posibles cerca.</p></div></div></section>`;
+  return `<section class="card" style="margin-top:28px;border:2px solid var(--pitch2)"><h2>Dato general del partido</h2><p class="note">El valor exacto con más probabilidad de cada estadística. Para apostar, usa los picks de arriba.</p><div class="grid"><div><h3>Número exacto más probable</h3><table><tbody>${ex.join('')}</tbody></table><p class="note">Un número exacto casi nunca pasa del 25%: hay muchos valores posibles cerca.</p></div></div></section>`;
 }
 function rng(r,u){return [r.min===r.max?`${r.min} ${u}`:`Entre ${r.min} y ${r.max} ${u}`,`Probabilidad de ese rango: ${pct(r.prob)}. Promedio esperado ${r.media.toFixed(1)}`]}
 function detail(i){
@@ -107,6 +128,7 @@ function detail(i){
    <div class="bar">${[[r.local,'#f2d21b'],[r.empate,'#cfdcd4'],[r.visita,'#7fd3a8']].map(([v,c])=>`<div style="flex-basis:${v*100}%;background:${c}">${pct(v)}</div>`).join('')}</div>
    <div class="teams note" style="color:#b9d3c6;font-size:13px"><span>Gana local</span><span>Empate</span><span>Gana visita</span></div>
   </section>
+  ${picksHtml(x,L,V)}
   <h2 style="margin-top:24px">Predicción</h2>
   <div class="grid">${C('Ganador',win[0],'Probabilidad '+pct(win[1]))}${C('Marcador más probable',sc.l+' - '+sc.v,'Probabilidad '+pct(sc.p)+'. Le siguen '+x.marcadores.slice(1,3).map(s=>s.l+'-'+s.v).join(' y '))}${C('Goles',...rng(x.rangos.goles,'goles'))}${C('Ambos marcan',x.ambos>=0.5?'Sí':'No','Probabilidad '+pct(Math.max(x.ambos,1-x.ambos)))}${C('Tiros al arco',...rng(x.rangos.arco,'tiros'))}${x.rangos.tiros?C('Tiros totales',...rng(x.rangos.tiros,'tiros')):''}${C('Córners',...rng(x.rangos.corners,'córners'))}${C('Tarjetas',...rng(x.rangos.tarjetas,'tarjetas'))}${C('Faltas',...rng(x.rangos.faltas,'faltas'))}${all[0]?C('Quién patea al arco',all[0][0].nombre+' ('+all[0][1]+')',pct(all[0][0].arco)+' de al menos un tiro al arco'+(all[1]?'. Le sigue '+all[1][0].nombre+' con '+pct(all[1][0].arco):'')):''}</div>
   <h2 style="margin-top:28px">Contexto de los equipos</h2>
@@ -130,7 +152,7 @@ async function hist(){
 }
 document.addEventListener('click',e=>{if(e.target.id==='hist')hist();const b=e.target.closest('[data-i]');if(b)detail(+b.dataset.i);if(e.target.id==='back'){history.replaceState(null,'',location.pathname);list()}});
 $('lg').addEventListener('change',list);
-fetch('data/predicciones.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;
+Promise.all([fetch('data/predicciones.json?'+Date.now()).then(r=>r.json()),btP]).then(([d])=>{D=d;
   $('upd').textContent='Actualizado: '+new Date(d.actualizado).toLocaleString('es-EC',{timeZone:TZ,dateStyle:'medium',timeStyle:'short'})+' (hora de Ecuador). Fuentes: ESPN'+(d.fuentes.apifootball?', API-Football':'')+(d.fuentes.footballdata?', football-data.org':'')+'.';
   const ls=[...new Set(d.partidos.map(p=>p.liga))];$('lg').innerHTML='<option value="">Todas las ligas</option>'+ls.map(l=>`<option>${esc(l)}</option>`).join('');
   if(location.hash==='#aciertos'){hist();return}const h=location.hash.slice(2);const k=d.partidos.findIndex(p=>p.id===h);k>=0?detail(k):list();

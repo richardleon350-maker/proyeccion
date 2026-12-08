@@ -42,7 +42,9 @@ export async function loadCases() {
       const sl = st(loc.id), sv = st(vis.id);
       const both = k => (pick(sl, k) ?? 0) + (pick(sv, k) ?? 0);
       const real = { gl: loc.goles, gv: vis.goles, corners: both('wonCorners'), arco: both('shotsOnTarget'), tiros: both('totalShots'),
-        faltas: both('foulsCommitted'), tarjetas: both('yellowCards') + both('redCards') };
+        faltas: both('foulsCommitted'), tarjetas: both('yellowCards') + both('redCards'),
+        lado: { local: { goles: loc.goles, corners: pick(sl, 'wonCorners'), arco: pick(sl, 'shotsOnTarget'), tarjetas: (pick(sl, 'yellowCards') ?? 0) + (pick(sl, 'redCards') ?? 0) },
+                visita: { goles: vis.goles, corners: pick(sv, 'wonCorners'), arco: pick(sv, 'shotsOnTarget'), tarjetas: (pick(sv, 'yellowCards') ?? 0) + (pick(sv, 'redCards') ?? 0) } } };
       const arcoJug = {};
       for (const r of g.jugadores) for (const p of r.lista) if (p.titular || p.entro) arcoJug[norm(p.nombre)] = pick(p.s, 'shotsOnTarget') ?? 0;
       const h = { ...ph, ...ph.casa, ataque: 1, defensa: 1 }, a = { ...pa, ...pa.fuera, ataque: 1, defensa: 1 };
@@ -53,8 +55,18 @@ export async function loadCases() {
   return cases;
 }
 
+// Comprueba un pick contra lo que pasó. Devuelve true/false, o null si no se puede comprobar.
+export function checkPick(k, r, arcoJug) {
+  const res = r.gl > r.gv ? 'local' : r.gl < r.gv ? 'visita' : 'empate';
+  if (k.stat === 'resultado') return k.op === 'gana' ? res === k.lado : res === k.lado || res === 'empate';
+  if (k.stat === 'btts') return (k.op === 'si') === (r.gl > 0 && r.gv > 0);
+  if (k.stat === 'jugador') { const v = arcoJug?.[norm(k.jugador)]; return v == null ? null : v >= 1; }
+  const v = k.lado === 'partido' ? (k.stat === 'goles' ? r.gl + r.gv : r[k.stat]) : r.lado?.[k.lado]?.[k.stat];
+  if (v == null) return null;
+  return k.op === 'over' ? v > k.linea : v < k.linea;
+}
 export function evaluate(cases, P = PARAMS) {
-  const M = { n: 0, acc: 0, brier: 0, ll: 0, o25: 0, btts: 0, cnt: {}, picks: {}, tirador: { n: 0, ok: 0, p: 0 } };
+  const M = { n: 0, acc: 0, brier: 0, ll: 0, o25: 0, btts: 0, cnt: {}, picks: {}, pk: {}, tirador: { n: 0, ok: 0, p: 0 } };
   const addPick = (tipo, p, ok) => { const t = M.picks[tipo] ||= { n: 0, ok: 0, p: 0 }; t.n++; t.ok += ok ? 1 : 0; t.p += p; };
   for (const c of cases) {
     const x = predict(c.h, c.a, c.liga, {}, P), r = c.real, R = x.resumen;
@@ -81,6 +93,10 @@ export function evaluate(cases, P = PARAMS) {
     const line = (tipo, o, v) => { if (o && v != null) addPick(tipo, o.p, v > o.linea); };
     line('+Goles', R.goles.seguro, r.gl + r.gv); line('+Tarjetas', R.tarjetas.seguro, r.tarjetas); line('+Córners', R.corners.seguro, r.corners);
     line('+Tiros al arco', R.arco.seguro, r.arco); line('+Tiros totales', R.tiros?.seguro, r.tiros); line('+Faltas', R.faltas.seguro, r.faltas);
+    for (const k of x.picks) {
+      const ok = checkPick(k, r, c.arcoJug); if (ok == null) continue;
+      for (const key of [k.tipo, 'Nivel ' + k.nivel, ...(k.destacado ? ['Destacados'] : [])]) { const t = M.pk[key] ||= { n: 0, ok: 0, p: 0 }; t.n++; t.ok += ok ? 1 : 0; t.p += k.p; }
+    }
     const sh = [...x.jugadores.local, ...x.jugadores.visita].sort((u, w) => w.arco - u.arco).slice(0, 2);
     for (const j of sh) { const v = c.arcoJug[norm(j.nombre)]; if (v == null) continue; M.tirador.n++; M.tirador.ok += v >= 1 ? 1 : 0; M.tirador.p += j.arco; }
   }
@@ -88,10 +104,11 @@ export function evaluate(cases, P = PARAMS) {
   return { n, acierto1x2: M.acc / n, brier1x2: M.brier / n, logloss1x2: M.ll / n, brierO25: M.o25 / n, brierBTTS: M.btts / n,
     conteos: Object.fromEntries(Object.entries(M.cnt).map(([k, q]) => [k, { ll: q.ll / q.n, mae: q.mae / q.n, sesgo: q.bias / q.n }])),
     picks: Object.fromEntries(Object.entries(M.picks).map(([k, q]) => [k, { n: q.n, acierto: q.ok / q.n, probMedia: q.p / q.n }])),
+    picksNuevos: Object.fromEntries(Object.entries(M.pk).map(([k, q]) => [k, { n: q.n, acierto: q.ok / q.n, probMedia: q.p / q.n }])),
     tirador: { n: M.tirador.n, acierto: M.tirador.ok / M.tirador.n, probMedia: M.tirador.p / M.tirador.n } };
 }
 
 if (process.argv[1]?.endsWith('backtest.mjs')) {
   const cases = await loadCases();
-  console.log(JSON.stringify(evaluate(cases), null, 1));
+  console.log(JSON.stringify({ fecha: new Date().toISOString(), ...evaluate(cases) }, null, 1));
 }

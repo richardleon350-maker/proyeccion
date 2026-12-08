@@ -19,6 +19,7 @@ jobs:
         env:
           APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
           FOOTBALLDATA_KEY: ${{ secrets.FOOTBALLDATA_KEY }}
+      - run: node scripts/backtest.mjs > docs/data/backtest.json
       - name: Guardar datos
         run: |
           git config user.name "proyeccion-bot"
