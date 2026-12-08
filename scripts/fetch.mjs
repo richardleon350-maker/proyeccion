@@ -5,9 +5,10 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { predict } from './engine.mjs';
 import { updateHistory } from './historial.mjs';
+import { teamProfile } from './perfil.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
+export const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
 const CACHE = path.join(ROOT, 'data', 'cache');
 const OUT = path.join(ROOT, 'docs', 'data', 'predicciones.json');
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
@@ -16,7 +17,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/\b(fc|cf|sc|cd|club|deportivo|sporting|ac|afc|the|de|ssc|as)\b/g, '').replace(/[^a-z0-9]/g, '');
 
-async function getJSON(url, headers = {}, tries = 3) {
+export async function getJSON(url, headers = {}, tries = 3) {
   for (let i = 0; i < tries; i++) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 proyeccion-personal', ...headers } });
@@ -27,7 +28,7 @@ async function getJSON(url, headers = {}, tries = 3) {
   }
   return null;
 }
-async function pool(items, n, fn) {
+export async function pool(items, n, fn) {
   const out = []; let i = 0;
   await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k]); } }));
   return out;
@@ -36,7 +37,7 @@ const statsMap = arr => Object.fromEntries((arr || []).map(s => [String(s.name |
 const pick = (m, ...keys) => { for (const k of keys) if (m[k.toLowerCase()] != null) return m[k.toLowerCase()]; return null; };
 
 // ---------- ESPN ----------
-async function summary(lg, id) {
+export async function summary(lg, id) {
   const f = path.join(CACHE, `${lg}-${id}.json`);
   try { return JSON.parse(await fs.readFile(f, 'utf8')); } catch {}
   const s = await getJSON(`${ESPN}/${lg}/summary?event=${id}`);
@@ -53,48 +54,6 @@ async function summary(lg, id) {
   };
   if (done) await fs.writeFile(f, JSON.stringify(slim));
   return slim;
-}
-
-function teamProfile(teamId, games) {
-  // Promedios por partido: a favor y en contra. Peso mayor a los partidos recientes.
-  const mk = () => ({ n: 0, c: 0, gf: 0, ga: 0, cf: 0, ca: 0, sf: 0, sa: 0, tf: 0, ta: 0, fc: 0, k: 0 });
-  const all = mk(), casa = mk(), fuera = mk(); const pl = {};
-  games.forEach((g, idx) => {
-    const me = g.equipos.find(e => e.id == teamId), op = g.equipos.find(e => e.id != teamId);
-    const sm = g.stats.find(t => t.id == teamId)?.s, so = g.stats.find(t => t.id != teamId)?.s;
-    if (!me || !op || !sm || !so) return;
-    const w = 1 + 0.08 * (games.length - idx); // más reciente = más peso (games ordenados del más reciente)
-    const shots = m => pick(m, 'shotsOnTarget', 'shotsongoal', 'ontargetscoringatt');
-    const corners = m => pick(m, 'wonCorners', 'cornerKicks', 'corners');
-    for (const acc of [all, me.local ? casa : fuera]) {
-      acc.n += w; acc.c++; acc.gf += w * me.goles; acc.ga += w * op.goles;
-      acc.cf += w * (corners(sm) ?? 0); acc.ca += w * (corners(so) ?? 0);
-      acc.sf += w * (shots(sm) ?? 0); acc.sa += w * (shots(so) ?? 0);
-      acc.tf += w * (pick(sm, 'totalShots') ?? 0); acc.ta += w * (pick(so, 'totalShots') ?? 0);
-      acc.fc += w * (pick(sm, 'foulsCommitted', 'fouls') ?? 0);
-      acc.k += w * ((pick(sm, 'yellowCards') ?? 0) + (pick(sm, 'redCards') ?? 0));
-    }
-    const ros = g.jugadores.find(r => r.id == teamId)?.lista || [];
-    ros.forEach(p => {
-      if (!p.titular && !p.entro) return;
-      const min = p.titular ? (p.salio ? 68 : 90) : 22;
-      const q = pl[p.id] ||= { nombre: p.nombre, min: 0, tiros: 0, arco: 0, goles: 0, partidos: 0, recientes: 0 };
-      q.min += min; q.partidos++; if (idx < 3) q.recientes += min;
-      q.tiros += pick(p.s, 'totalShots', 'shots') ?? 0; q.arco += pick(p.s, 'shotsOnTarget') ?? 0; q.goles += pick(p.s, 'totalGoals', 'goals') ?? 0;
-    });
-  });
-  if (!all.n) return null;
-  const t = {}; for (const k of ['gf', 'ga', 'cf', 'ca', 'sf', 'sa', 'tf', 'ta', 'fc', 'k']) t[k] = all[k] / all.n;
-  // Local y visita: promedio de esa condición, mezclado con el total según cuántos partidos haya (pocos partidos = más peso al total).
-  const blend = v => { const o = {}, w = v.c / (v.c + 4); for (const k of ['gf', 'ga', 'cf', 'ca', 'sf', 'sa', 'tf', 'ta', 'fc', 'k']) o[k] = v.n ? w * v[k] / v.n + (1 - w) * t[k] : t[k]; o.n = v.c; return o; };
-  t.casa = blend(casa); t.fuera = blend(fuera);
-  t.partidos = games.length;
-  t.jugadores = Object.entries(pl).filter(([, q]) => q.min >= 120).map(([id, q]) => ({
-    id, nombre: q.nombre, partidos: q.partidos,
-    min: Math.min(90, q.recientes ? q.recientes / Math.min(3, q.partidos) : q.min / q.partidos),
-    tiros90: q.tiros / q.min * 90, arco90: q.arco / q.min * 90, goles90: q.goles / q.min * 90,
-  })).filter(p => p.tiros90 > 0 || p.goles90 > 0).sort((u, w) => w.arco90 * w.min - u.arco90 * u.min).slice(0, 6);
-  return t;
 }
 
 async function teamGames(lg, teamId, n) {
@@ -215,4 +174,4 @@ async function main() {
   await fs.writeFile(OUT, JSON.stringify({ actualizado: now.toISOString(), fuentes: { espn: true, apifootball: !!AF_KEY, footballdata: !!FD_KEY }, consultasApiFootball: afCalls, partidos }, null, 1));
   log('listo:', partidos.length, 'partidos,', partidos.filter(p => p.prediccion).length, 'con predicción');
 }
-await main();
+if (process.argv[1]?.endsWith('fetch.mjs')) await main();

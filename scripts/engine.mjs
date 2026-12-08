@@ -13,7 +13,6 @@ const pois = (k, l) => Math.exp(-l + k * Math.log(Math.max(l, 1e-9)) - lgamma(k 
 const nb = (k, mu, r) => Math.exp(lgamma(k + r) - lgamma(r) - lgamma(k + 1) + r * Math.log(r / (r + mu)) + k * Math.log(Math.max(mu, 1e-9) / (r + mu)));
 export const dist = (mu, r = 0, n = 60) => Array.from({ length: n }, (_, k) => (r ? nb(k, mu, r) : pois(k, mu)));
 export const over = (d, line) => 1 - d.slice(0, Math.floor(line) + 1).reduce((a, b) => a + b, 0);
-const conv = (a, b) => { const o = new Array(a.length + b.length).fill(0); a.forEach((x, i) => b.forEach((y, j) => { o[i + j] += x * y; })); return o; };
 
 // Rango más corto alrededor de la moda que cubre al menos `c` de probabilidad.
 export function range(d, c = 0.7) {
@@ -25,15 +24,22 @@ export function range(d, c = 0.7) {
   return { min: lo, max: hi, prob: acc, media: d.reduce((s, p, k) => s + p * k, 0) };
 }
 
-const DISP = { corners: 9, tiros: 14, tirosTot: 16, faltas: 25, tarjetas: 6 };
+// Parámetros del modelo (ajustados con scripts/backtest.mjs).
+export const PARAMS = { reg: 0, rho: 0, damp: 0.6, disp: { corners: 9, tiros: 14, tirosTot: 16, faltas: 25, tarjetas: 6 } };
 const r3 = x => Math.round(x * 1000) / 1000;
 
 /**
  * h, a: { nombre, gf, ga, cf, ca, sf, sa, fc, k, ataque (multiplicador), defensa (multiplicador), jugadores: [{nombre, min, tiros90, arco90, goles90}] }
  * liga: { g, c, s, f, k } promedios por equipo y partido.
  */
-export function predict(h, a, liga, extra = {}) {
+export function predict(h0, a0, liga, extra = {}, P = PARAMS) {
+  const DISP = P.disp;
   const riv = 1 + (extra.rival || 0) / 100;
+  // Regresión a la media de la liga: con pocos partidos, los promedios extremos se acercan al promedio general.
+  const shrink = t => { const n = t.n ?? t.partidos ?? 10, k = P.reg, f = (v, b) => (v * n + b * k) / (n + k);
+    return { ...t, gf: f(t.gf, liga.g), ga: f(t.ga, liga.g), cf: f(t.cf, liga.c), ca: f(t.ca, liga.c), sf: f(t.sf, liga.s), sa: f(t.sa, liga.s),
+      tf: t.tf ? f(t.tf, liga.t || t.tf) : t.tf, ta: t.ta ? f(t.ta, liga.t || t.ta) : t.ta, fc: f(t.fc, liga.f), k: f(t.k, liga.k) }; };
+  const h = P.reg ? shrink(h0) : h0, a = P.reg ? shrink(a0) : a0;
   const xg = (t, o) => t.gf * o.ga / liga.g * t.ataque * o.defensa;
   const x = (t, o, f, c, base) => t[f] * o[c] / base * (0.5 + 0.5 * t.ataque) * (0.7 + 0.3 * o.defensa);
   const m = {
@@ -44,14 +50,18 @@ export function predict(h, a, liga, extra = {}) {
     fh: h.fc * riv, fa: a.fc * riv, kh: h.k * riv, ka: a.k * riv,
   };
   const dh = dist(m.gh, 0, 11), da = dist(m.ga, 0, 11);
-  let H = 0, D = 0, A = 0; const scores = [];
+  // Matriz de marcadores con corrección Dixon-Coles para resultados cortos (0-0, 1-0, 0-1, 1-1).
+  const tau = (i, j) => i === 0 && j === 0 ? 1 - m.gh * m.ga * P.rho : i === 0 && j === 1 ? 1 + m.gh * P.rho : i === 1 && j === 0 ? 1 + m.ga * P.rho : i === 1 && j === 1 ? 1 - P.rho : 1;
+  let H = 0, D = 0, A = 0, T = 0, btts = 0; const scores = [], tg = new Array(22).fill(0);
+  dh.forEach((p, i) => da.forEach((q, j) => { const v = Math.max(0, p * q * tau(i, j)); T += v; }));
   dh.forEach((p, i) => da.forEach((q, j) => {
-    const v = p * q; if (i > j) H += v; else if (i === j) D += v; else A += v;
+    const v = Math.max(0, p * q * tau(i, j)) / T; if (i > j) H += v; else if (i === j) D += v; else A += v;
+    tg[i + j] += v; if (i > 0 && j > 0) btts += v;
     if (i < 7 && j < 7) scores.push({ l: i, v: j, p: v });
   }));
-  const T = H + D + A; H /= T; D /= T; A /= T;
   scores.sort((u, w) => w.p - u.p);
-  const tg = conv(dh, da), btts = (1 - dh[0]) * (1 - da[0]);
+  const dhA = dh.map((_, i) => da.reduce((s, q, j) => s + Math.max(0, dh[i] * q * tau(i, j)), 0) / T);
+  const daA = da.map((_, j) => dh.reduce((s, p, i) => s + Math.max(0, p * da[j] * tau(i, j)), 0) / T);
   const tc = dist(m.ch + m.ca, DISP.corners), ts = dist(m.sh + m.sa, DISP.tiros);
   const tt = dist(m.th + m.ta, DISP.tirosTot);
   const tf = dist(m.fh + m.fa, DISP.faltas), tk = dist(m.kh + m.ka, DISP.tarjetas);
@@ -59,9 +69,9 @@ export function predict(h, a, liga, extra = {}) {
   const team = (mu, disp, lines) => lines.map(l => ({ linea: l, mas: r3(over(dist(mu, disp), l)) }));
 
   const players = (t, muS, baseS, muG) => (t.jugadores || []).map(p => {
-    const f = (p.min / 90) * (baseS > 0 ? 1 + 0.6 * (muS / baseS - 1) : 1); // el contexto del partido mueve al jugador menos que al equipo
+    const f = (p.min / 90) * (baseS > 0 ? 1 + P.damp * (muS / baseS - 1) : 1); // el contexto del partido mueve al jugador menos que al equipo
     const ls = p.tiros90 * f, lt = p.arco90 * f;
-    const lgx = p.goles90 * (p.min / 90) * (t.gf > 0 ? 1 + 0.6 * (muG / t.gf - 1) : 1);
+    const lgx = p.goles90 * (p.min / 90) * (t.gf > 0 ? 1 + P.damp * (muG / t.gf - 1) : 1);
     return { nombre: p.nombre, partidos: p.partidos, min: Math.round(p.min),
       tiro: r3(1 - Math.exp(-ls)), arco: r3(1 - Math.exp(-lt)), arco2: r3(1 - Math.exp(-lt) * (1 + lt)), gol: r3(1 - Math.exp(-lgx)) };
   }).sort((u, w) => w.arco - u.arco);
@@ -78,7 +88,7 @@ export function predict(h, a, liga, extra = {}) {
     doble: { texto: dc[0][0], p: r3(dc[0][1]) },
     marcador: { l: scores[0].l, v: scores[0].v, p: r3(scores[0].p) },
     goles: { seguro: safe(tg, half(8)), exacto: mode(tg) },
-    golesLocal: { seguro: safe(dh, half(5)) }, golesVisita: { seguro: safe(da, half(5)) },
+    golesLocal: { seguro: safe(dhA, half(5)) }, golesVisita: { seguro: safe(daA, half(5)) },
     ambos: { texto: btts >= 0.5 ? 'sí' : 'no', p: r3(Math.max(btts, 1 - btts)) },
     tarjetas: { seguro: safe(tk, half(12)), exacto: mode(tk) },
     corners: { seguro: safe(tc, half(20)), exacto: mode(tc) },
@@ -93,7 +103,7 @@ export function predict(h, a, liga, extra = {}) {
     ambos: r3(btts),
     rangos: { goles: range(tg), corners: range(tc), arco: range(ts), tiros: m.th + m.ta > 0 ? range(tt) : null, faltas: range(tf), tarjetas: range(tk) },
     mercados: {
-      goles: ou(tg, [0.5, 1.5, 2.5, 3.5, 4.5]), golesLocal: team(m.gh, 0, [0.5, 1.5, 2.5]), golesVisita: team(m.ga, 0, [0.5, 1.5, 2.5]),
+      goles: ou(tg, [0.5, 1.5, 2.5, 3.5, 4.5]), golesLocal: ou(dhA, [0.5, 1.5, 2.5]), golesVisita: ou(daA, [0.5, 1.5, 2.5]),
       corners: ou(tc, [7.5, 8.5, 9.5, 10.5, 11.5]), cornersLocal: team(m.ch, DISP.corners, [3.5, 4.5, 5.5]), cornersVisita: team(m.ca, DISP.corners, [3.5, 4.5, 5.5]),
       arco: ou(ts, [6.5, 7.5, 8.5, 9.5, 10.5]), arcoLocal: team(m.sh, DISP.tiros, [2.5, 3.5, 4.5, 5.5]), arcoVisita: team(m.sa, DISP.tiros, [2.5, 3.5, 4.5, 5.5]),
       tiros: ou(tt, [16.5, 18.5, 20.5, 22.5, 24.5, 26.5]),
