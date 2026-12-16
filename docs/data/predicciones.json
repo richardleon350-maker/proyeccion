@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:54:02.564Z",
+ "actualizado": "2026-12-16T20:06:27.263Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -1704,6 +1704,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Newcastle plan to build new stadium and knock down St James' Park",
+      "fecha": "2026-12-16T13:09:53Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
+      "alerta": false
+     },
+     {
+      "titulo": "Newcastle should have been awarded penalty vs. Sunderland - panel",
+      "fecha": "2026-12-16T12:02:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797836/newcastle-penalty-sunderland-tyne-wear-derby-review-panel",
+      "alerta": false
+     },
+     {
       "titulo": "Gary O'Neil addresses Ipswich future after being taunted by own fans vs. Newcastle",
       "fecha": "2026-12-12T19:11:38Z",
       "url": "https://www.espn.com/soccer/story/_/id/50762166/gary-oneil-ipswich-newcastle",
@@ -1726,18 +1738,6 @@
       "fecha": "2026-12-10T16:24:48Z",
       "url": "https://www.espn.com/soccer/story/_/id/50742452/newcastle-sunderland-premier-league-matthias-jaissle",
       "alerta": false
-     },
-     {
-      "titulo": "Matthias Jaissle fumes at refereeing inconsistencies as Newcastle lose to Sunderland",
-      "fecha": "2026-12-06T22:04:40Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50707263/matthias-jaissle-newcastle-sunderland-fumes-refereeing",
-      "alerta": false
-     },
-     {
-      "titulo": "Sunderland emerge victorious from Tyne-Wear derby again with 1-0 win over 10-man Newcastle",
-      "fecha": "2026-12-06T16:19:13Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878748",
-      "alerta": true
      }
     ],
     "tabla": {
@@ -5836,6 +5836,30 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
+      "fecha": "2026-12-16T13:57:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "alerta": false
+     },
+     {
+      "titulo": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
+      "fecha": "2026-12-16T09:22:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit",
+      "alerta": false
+     },
+     {
+      "titulo": "Onuoha hits back at Evra claim, denies QPR threw game that handed City 2012 title",
+      "fecha": "2026-12-16T19:18:05Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796556/man-city-man-united-nedum-onuoha-patrice-evra",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2026-12-16T07:20:59Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+      "alerta": false
+     },
+     {
       "titulo": "Enzo Maresca sends message to Rayan Cherki after starring role in Man City rout",
       "fecha": "2026-12-15T23:55:14Z",
       "url": "https://www.espn.com/soccer/story/_/id/50793269/man-city-enzo-maresca-rayan-cherki-bradford-carabao-cup",
@@ -5845,30 +5869,6 @@
       "titulo": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
       "fecha": "2026-12-15T23:20:54Z",
       "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result",
-      "fecha": "2026-12-16T00:13:58Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
-      "alerta": false
-     },
-     {
-      "titulo": "How Manchester City cruised into the Carabao Cup semifinals",
-      "fecha": "2026-12-15T22:39:10Z",
-      "url": "https://www.espn.com/video/clip/_/id/50792758/how-manchester-city-cruised-carabao-cup-semifinals",
-      "alerta": false
-     },
-     {
-      "titulo": "Cherki has goal, hat trick of assists as Man City cruise into Carabao semis",
-      "fecha": "2026-12-15T22:04:31Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401932185",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-      "fecha": "2026-12-15T15:15:47Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
       "alerta": false
      }
     ],
@@ -7593,6 +7593,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Como president: Nico Paz's future depends on Real Madrid",
+      "fecha": "2026-12-16T11:23:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797663/nico-paz-como-real-madrid-argentina-transfer-news",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Chelsea eye Como's Ramón to strengthen back line",
       "fecha": "2026-12-13T19:58:40Z",
       "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens",
@@ -7620,12 +7626,6 @@
       "titulo": "Fàbregas on Spain election comments: No intention to get into political debate",
       "fecha": "2026-12-01T13:24:14Z",
       "url": "https://www.espn.com/soccer/story/_/id/50653226/cesc-fabregas-spain-election-pp-vox-como-barcelona",
-      "alerta": false
-     },
-     {
-      "titulo": "Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como",
-      "fecha": "2026-11-29T22:42:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
       "alerta": false
      }
     ],
@@ -9239,6 +9239,24 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+      "fecha": "2026-12-16T14:42:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "alerta": false
+     },
+     {
+      "titulo": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
+      "fecha": "2026-12-16T13:47:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
+      "alerta": false
+     },
+     {
+      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
+      "fecha": "2026-12-16T13:57:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "alerta": false
+     },
+     {
       "titulo": "Andoni Iraola: Liverpool won't turn to 'short-term solutions' in January window",
       "fecha": "2026-12-15T15:07:13Z",
       "url": "https://www.espn.com/soccer/story/_/id/50789420/liverpool-andoni-iraola-transfer-window-injuries-news",
@@ -9255,24 +9273,6 @@
       "fecha": "2026-12-15T11:02:28Z",
       "url": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
       "alerta": false
-     },
-     {
-      "titulo": "Liverpool lack firepower in attack for Premier League title bid - Steven Gerrard",
-      "fecha": "2026-12-14T17:59:48Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50781837/liverpool-premier-league-steven-gerrard",
-      "alerta": false
-     },
-     {
-      "titulo": "Nicol slams Isak after Liverpool's goalless Leeds draw",
-      "fecha": "2026-12-12T20:50:05Z",
-      "url": "https://www.espn.com/video/clip/_/id/50763211/nicol-slams-isak-liverpool-goalless-leeds-draw",
-      "alerta": false
-     },
-     {
-      "titulo": "Andoni Iraola unconcerned by Liverpool goal drought, boos after Leeds draw",
-      "fecha": "2026-12-12T20:02:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -9287,6 +9287,12 @@
     "partidos": 15,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
+      "fecha": "2026-12-16T08:49:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
+      "alerta": false
+     },
      {
       "titulo": "De Zerbi challenges Fernandes to produce 'more' and regain Tottenham place",
       "fecha": "2026-12-15T13:29:25Z",
@@ -9315,12 +9321,6 @@
       "titulo": "Matt Crooks, Oli McBurnie celebrate Hull goals with Jamie O'Hara masks",
       "fecha": "2026-12-14T23:40:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham",
-      "alerta": false
-     },
-     {
-      "titulo": "Hull stun Tottenham to go sixth in Premier League",
-      "fecha": "2026-12-14T22:20:33Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879205",
       "alerta": false
      }
     ],
@@ -10931,6 +10931,24 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+      "fecha": "2026-12-16T14:42:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "alerta": false
+     },
+     {
+      "titulo": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
+      "fecha": "2026-12-16T13:47:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
+      "alerta": false
+     },
+     {
+      "titulo": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
+      "fecha": "2026-12-16T12:28:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
+      "alerta": false
+     },
+     {
       "titulo": "Players 'OK' as Barcelona bus vandalized before Copa del Rey win",
       "fecha": "2026-12-15T23:33:49Z",
       "url": "https://www.espn.com/soccer/story/_/id/50792711/players-ok-barcelona-bus-vandalized-copa-del-rey",
@@ -10946,24 +10964,6 @@
       "titulo": "Kirkland: Barcelona can't ask for anything more from Gabriel Jesus",
       "fecha": "2026-12-15T22:31:51Z",
       "url": "https://www.espn.com/video/clip/_/id/50792713/barcelona-ask-anything-more-gabriel-jesus",
-      "alerta": false
-     },
-     {
-      "titulo": "Barcelona struggle after Cancelo red, still advance to Copa round of 16",
-      "fecha": "2026-12-15T22:27:18Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401938080",
-      "alerta": false
-     },
-     {
-      "titulo": "Real Zaragoza vs. Barcelona - Game Highlights",
-      "fecha": "2026-12-15T22:00:43Z",
-      "url": "https://www.espn.com/video/clip/_/id/50792454/real-zaragoza-vs-barcelona-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Flick warns Barcelona will expect 'difficult game' against Zaragoza",
-      "fecha": "2026-12-14T16:11:57Z",
-      "url": "https://www.espn.com/video/clip/_/id/50780946/flick-warns-barcelona-expect-difficult-game-zaragoza",
       "alerta": false
      }
     ],
