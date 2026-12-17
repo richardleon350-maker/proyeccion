@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T01:59:23.934Z",
+ "actualizado": "2026-12-17T17:00:29.657Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -4178,6 +4178,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Iraola: Victor Munoz made the difference in EFL Cup quarterfinal",
       "fecha": "2026-12-16T23:42:55Z",
       "url": "https://www.espn.com/video/clip/_/id/50803550/victor-munoz-made-difference-efl-cup-quarterfinal",
@@ -4205,12 +4211,6 @@
       "titulo": "Hislop and Leboeuf disagree over 'light' Arsenal penalty",
       "fecha": "2026-12-13T22:46:20Z",
       "url": "https://www.espn.com/video/clip/_/id/50774074/hislop-leboeuf-disagree-light-arsenal-penalty",
-      "alerta": false
-     },
-     {
-      "titulo": "Mikel Arteta: Arsenal players 'took ownership' for bad run as Bournemouth win stops the rot",
-      "fecha": "2026-12-13T17:47:47Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50770648/mikel-arteta-arsenal-bournemouth-premier-league",
       "alerta": false
      }
     ],
@@ -5874,9 +5874,27 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
+      "fecha": "2026-12-17T10:25:34Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "fecha": "2026-12-16T13:57:17Z",
+      "fecha": "2026-12-17T07:51:49Z",
       "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2026-12-17T07:32:33Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
       "alerta": false
      },
      {
@@ -5889,24 +5907,6 @@
       "titulo": "Onuoha hits back at Evra claim, denies QPR threw game that handed City 2012 title",
       "fecha": "2026-12-16T19:18:05Z",
       "url": "https://www.espn.com/soccer/story/_/id/50796556/man-city-man-united-nedum-onuoha-patrice-evra",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-      "fecha": "2026-12-16T07:20:59Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
-      "alerta": false
-     },
-     {
-      "titulo": "Enzo Maresca sends message to Rayan Cherki after starring role in Man City rout",
-      "fecha": "2026-12-15T23:55:14Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50793269/man-city-enzo-maresca-rayan-cherki-bradford-carabao-cup",
-      "alerta": false
-     },
-     {
-      "titulo": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
-      "fecha": "2026-12-15T23:20:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
       "alerta": false
      }
     ],
@@ -7582,6 +7582,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Massimiliano Allegri fumes after waiting for Ruben Amorim interview to finish",
       "fecha": "2026-12-14T10:30:14Z",
       "url": "https://www.espn.com/soccer/story/_/id/50778538/massimiliano-allegri-napoli-ruben-amorim-interview-finish",
@@ -7609,12 +7615,6 @@
       "titulo": "AC Milan owner refuses to confirm January deal for Real Madrid forward Endrick",
       "fecha": "2026-12-11T11:19:24Z",
       "url": "https://www.espn.com/soccer/story/_/id/50750872/ac-milan-owner-endrick-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "Sunderland suffer 'painful' thrashing at AC Milan to dent Europa League hopes",
-      "fecha": "2026-12-11T00:01:40Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50746325/regis-le-bris-sunderland-ac-milan-painful",
       "alerta": false
      }
     ],
@@ -9265,6 +9265,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
+      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
+      "fecha": "2026-12-17T07:51:49Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "alerta": false
+     },
+     {
       "titulo": "Liverpool flex the strength in depth they'll need for holiday fixtures",
       "fecha": "2026-12-17T00:09:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth",
@@ -9287,18 +9299,6 @@
       "fecha": "2026-12-16T22:56:53Z",
       "url": "https://www.espn.com/video/clip/_/id/50802952/are-liverpool-carabao-cup-young-players-ready-premier-league",
       "alerta": false
-     },
-     {
-      "titulo": "Muñoz double leads young Liverpool side's romp into Carabao semifinals",
-      "fecha": "2026-12-16T22:02:10Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401932187",
-      "alerta": false
-     },
-     {
-      "titulo": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
-      "fecha": "2026-12-16T13:47:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -9313,6 +9313,18 @@
     "partidos": 15,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
+      "fecha": "2026-12-17T13:01:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
+      "alerta": false
+     },
+     {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
      {
       "titulo": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
       "fecha": "2026-12-16T08:49:03Z",
@@ -9335,18 +9347,6 @@
       "titulo": "De Zerbi regrets big Christmas gift to Hull as Spurs sink to 12th in table",
       "fecha": "2026-12-15T00:00:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Moreno: There is nothing dynamic about Tottenham's attack",
-      "fecha": "2026-12-14T23:26:20Z",
-      "url": "https://www.espn.com/video/clip/_/id/50783827/there-dynamic-tottenham-attack",
-      "alerta": false
-     },
-     {
-      "titulo": "Matt Crooks, Oli McBurnie celebrate Hull goals with Jamie O'Hara masks",
-      "fecha": "2026-12-14T23:40:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham",
       "alerta": false
      }
     ],
@@ -10158,6 +10158,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan",
       "fecha": "2026-12-14T15:25:51Z",
       "url": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun",
@@ -10185,12 +10191,6 @@
       "titulo": "Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como",
       "fecha": "2026-11-29T22:42:25Z",
       "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-      "alerta": false
-     },
-     {
-      "titulo": "How fallen giants and their fans bounce back from scandal, relegation",
-      "fecha": "2026-11-18T17:00:50Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50512572/fallen-giants-scandal-relegation-manchester-city",
       "alerta": false
      }
     ],
@@ -10957,6 +10957,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
       "fecha": "2026-12-16T13:47:32Z",
       "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
@@ -10984,12 +10990,6 @@
       "titulo": "Kirkland: Barcelona can't ask for anything more from Gabriel Jesus",
       "fecha": "2026-12-15T22:31:51Z",
       "url": "https://www.espn.com/video/clip/_/id/50792713/barcelona-ask-anything-more-gabriel-jesus",
-      "alerta": false
-     },
-     {
-      "titulo": "Barcelona struggle after Cancelo red, still advance to Copa round of 16",
-      "fecha": "2026-12-15T22:27:18Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401938080",
       "alerta": false
      }
     ],
@@ -11805,7 +11805,7 @@
     "noticias": [
      {
       "titulo": "McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa Italia",
-      "fecha": "2026-12-16T23:08:48Z",
+      "fecha": "2026-12-17T08:21:59Z",
       "url": "https://www.espn.com/soccer/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card",
       "alerta": false
      }
@@ -13445,6 +13445,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Brighton edge past Everton to get first win in five, up to third in PL table",
       "fecha": "2026-12-13T16:07:54Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878745",
@@ -13472,12 +13478,6 @@
       "titulo": "Fabian Hürzeler calls for Premier League clarity over handball 'grey zone'",
       "fecha": "2026-12-04T12:15:21Z",
       "url": "https://www.espn.com/soccer/story/_/id/50683669/fabian-hurzeler-brighton-premier-league-handball-grey-zone",
-      "alerta": false
-     },
-     {
-      "titulo": "Premier League distance data: Does running equal winning?",
-      "fecha": "2026-12-04T08:34:38Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked",
       "alerta": false
      }
     ],
@@ -14289,6 +14289,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": " Luke O'Nien rescues Sunderland point against Nottingham Forest ",
       "fecha": "2026-12-13T16:17:04Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878741",
@@ -14317,12 +14323,6 @@
       "fecha": "2026-12-07T22:02:52Z",
       "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
       "alerta": false
-     },
-     {
-      "titulo": "Premier League distance data: Does running equal winning?",
-      "fecha": "2026-12-04T08:34:38Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -14335,7 +14335,7 @@
     "noticias": [
      {
       "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "fecha": "2026-12-16T13:57:17Z",
+      "fecha": "2026-12-17T07:51:49Z",
       "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
       "alerta": false
      },
@@ -15133,15 +15133,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Timber sends Palace into Carabao Cup semis with win over Sunderland",
-      "fecha": "2026-12-16T21:34:07Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401932163",
+      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
+      "fecha": "2026-12-17T07:51:49Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
       "alerta": false
      },
      {
-      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "fecha": "2026-12-16T13:57:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "titulo": "Timber sends Palace into Carabao Cup semis with win over Sunderland",
+      "fecha": "2026-12-16T21:34:07Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401932163",
       "alerta": false
      },
      {
@@ -15182,15 +15182,21 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Timber sends Palace into Carabao Cup semis with win over Sunderland",
-      "fecha": "2026-12-16T21:34:07Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401932163",
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "alerta": false
      },
      {
       "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "fecha": "2026-12-16T13:57:17Z",
+      "fecha": "2026-12-17T07:51:49Z",
       "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "alerta": false
+     },
+     {
+      "titulo": "Timber sends Palace into Carabao Cup semis with win over Sunderland",
+      "fecha": "2026-12-16T21:34:07Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401932163",
       "alerta": false
      },
      {
@@ -15210,12 +15216,6 @@
       "fecha": "2026-12-14T13:22:25Z",
       "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
       "alerta": false
-     },
-     {
-      "titulo": "Man United's crisis deepens in 2-1 loss to Crystal Palace",
-      "fecha": "2026-12-13T23:12:52Z",
-      "url": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
-      "alerta": true
      }
     ],
     "tabla": {
@@ -17598,6 +17598,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Arosa vs. Atlético Madrid - Game Highlights",
       "fecha": "2026-12-16T21:57:20Z",
       "url": "https://www.espn.com/video/clip/_/id/50802466/arosa-vs-atletico-madrid-game-highlights",
@@ -17625,12 +17631,6 @@
       "titulo": "USMNT's Pepi scores milestone goal to rescue point for PSV against Atlético",
       "fecha": "2026-12-10T00:18:57Z",
       "url": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Real Betis wins 6-5 thriller over Atlético Madrid",
-      "fecha": "2026-12-06T22:26:44Z",
-      "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
       "alerta": false
      }
     ],
@@ -18405,6 +18405,24 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Viktor Gyökeres named Sweden's best player of 2026, wins Golden Ball",
+      "fecha": "2026-12-17T10:58:19Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808160/viktor-gyokeres-sweden-arsenal-golden-ball-2026",
+      "alerta": false
+     },
+     {
+      "titulo": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
+      "fecha": "2026-12-17T12:09:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Jurriën Timber signs new Arsenal contract through to 2031",
       "fecha": "2026-12-16T10:40:58Z",
       "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta",
@@ -18421,24 +18439,6 @@
       "fecha": "2026-12-15T21:45:22Z",
       "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
       "alerta": false
-     },
-     {
-      "titulo": "Keller: USMNT's Adams needs to forget about his performance vs. Arsenal",
-      "fecha": "2026-12-15T09:21:31Z",
-      "url": "https://www.espn.com/video/clip/_/id/50787634/usmnt-adams-needs-forget-performance-vs-arsenal",
-      "alerta": false
-     },
-     {
-      "titulo": "Martin Ødegaard: Arsenal 'needed' big win after recent disappointing run",
-      "fecha": "2026-12-14T13:55:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50779573/arsenal-martin-odegaard-premier-league-title-race",
-      "alerta": false
-     },
-     {
-      "titulo": "Hislop and Leboeuf disagree over 'light' Arsenal penalty",
-      "fecha": "2026-12-13T22:46:20Z",
-      "url": "https://www.espn.com/video/clip/_/id/50774074/hislop-leboeuf-disagree-light-arsenal-penalty",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -18454,39 +18454,39 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
+      "fecha": "2026-12-17T14:44:55Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
+      "alerta": false
+     },
+     {
+      "titulo": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
+      "fecha": "2026-12-17T13:01:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
+      "fecha": "2026-12-17T11:06:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "alerta": false
+     },
+     {
+      "titulo": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
+      "fecha": "2026-12-17T12:09:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
       "fecha": "2026-12-16T13:47:32Z",
       "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
-      "alerta": false
-     },
-     {
-      "titulo": "Onuoha hits back at Evra claim, denies QPR threw game that handed City 2012 title",
-      "fecha": "2026-12-16T19:18:05Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50796556/man-city-man-united-nedum-onuoha-patrice-evra",
-      "alerta": false
-     },
-     {
-      "titulo": "How bad are Man United? The damning stats after Crystal Palace defeat",
-      "fecha": "2026-12-16T07:19:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50772793/man-united-stats-crystal-palace-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
-      "fecha": "2026-12-15T21:45:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-      "alerta": false
-     },
-     {
-      "titulo": "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
-      "fecha": "2026-12-15T15:44:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
-      "alerta": false
-     },
-     {
-      "titulo": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
-      "fecha": "2026-12-15T11:28:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
       "alerta": false
      }
     ],
@@ -21758,7 +21758,7 @@
     "noticias": [
      {
       "titulo": "McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa Italia",
-      "fecha": "2026-12-17T00:57:03Z",
+      "fecha": "2026-12-17T08:21:59Z",
       "url": "https://www.espn.com/soccer/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card",
       "alerta": false
      },
@@ -22608,6 +22608,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
       "fecha": "2026-12-16T22:39:14Z",
       "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
@@ -22635,12 +22641,6 @@
       "titulo": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
       "fecha": "2026-12-14T13:55:36Z",
       "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-      "alerta": false
-     },
-     {
-      "titulo": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
-      "fecha": "2026-12-14T10:27:58Z",
-      "url": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
       "alerta": false
      }
     ],
