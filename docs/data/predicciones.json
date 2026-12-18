@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T01:05:51.188Z",
+ "actualizado": "2026-12-18T16:34:12.484Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -30,6 +30,12 @@
       "jugador": "I. Monterisi",
       "tipo": "Missing Fixture",
       "motivo": "Yellow Cards"
+     },
+     {
+      "equipo": "frosinone",
+      "jugador": "O. Fayed",
+      "tipo": "Questionable",
+      "motivo": "Muscle Injury"
      }
     ],
     "noticias": [
@@ -68,12 +74,6 @@
       "jugador": "J. Sutalo",
       "tipo": "Missing Fixture",
       "motivo": "Muscle Injury"
-     },
-     {
-      "equipo": "lazio",
-      "jugador": "M. Zaccagni",
-      "tipo": "Questionable",
-      "motivo": "Knee Injury"
      }
     ],
     "noticias": [
@@ -890,12 +890,6 @@
       "jugador": "S. Pierotti",
       "tipo": "Missing Fixture",
       "motivo": "Ankle Injury"
-     },
-     {
-      "equipo": "lecce",
-      "jugador": "K. Gaspar",
-      "tipo": "Questionable",
-      "motivo": "Muscle Injury"
      }
     ],
     "noticias": [
@@ -6074,6 +6068,24 @@
     ],
     "noticias": [
      {
+      "titulo": "Enzo Maresca: Man City uncertainty won't impact January transfers",
+      "fecha": "2026-12-18T11:58:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
+      "alerta": false
+     },
+     {
+      "titulo": "Maresca confident Man City's appeal won't affect January signings",
+      "fecha": "2026-12-18T11:07:23Z",
+      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2026-12-18T07:50:19Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+      "alerta": false
+     },
+     {
       "titulo": "Is Maresca wrong to criticise Cherki's work ethic?",
       "fecha": "2026-12-17T23:21:49Z",
       "url": "https://www.espn.com/video/clip/_/id/50813097/is-maresca-wrong-criticise-cherki-work-ethic",
@@ -6089,24 +6101,6 @@
       "titulo": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
       "fecha": "2026-12-17T10:25:34Z",
       "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
-      "alerta": false
-     },
-     {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-17T13:19:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "fecha": "2026-12-17T07:51:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-      "fecha": "2026-12-17T07:32:33Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
       "alerta": false
      }
     ],
@@ -8728,21 +8722,9 @@
     "bajas": [
      {
       "equipo": "osasuna",
-      "jugador": "A. Bretones",
-      "tipo": "Missing Fixture",
-      "motivo": "Calf Injury"
-     },
-     {
-      "equipo": "osasuna",
       "jugador": "A. Fernandez",
       "tipo": "Missing Fixture",
       "motivo": "Calf Injury"
-     },
-     {
-      "equipo": "osasuna",
-      "jugador": "M. Gomez",
-      "tipo": "Missing Fixture",
-      "motivo": "Muscle Injury"
      }
     ],
     "noticias": [
@@ -8867,19 +8849,19 @@
    "prediccion": {
     "esperado": {
      "goles": [
-      1.291,
+      1.324,
       1.04
      ],
      "tiros": [
-      12.369,
+      12.52,
       12.309
      ],
      "corners": [
-      4.593,
+      4.649,
       5.157
      ],
      "arco": [
-      3.679,
+      3.724,
       3.325
      ],
      "faltas": [
@@ -8892,9 +8874,9 @@
      ]
     },
     "resultado": {
-     "local": 0.422,
-     "empate": 0.279,
-     "visita": 0.299
+     "local": 0.431,
+     "empate": 0.276,
+     "visita": 0.293
     },
     "marcadores": [
      {
@@ -8905,64 +8887,64 @@
      {
       "l": 1,
       "v": 0,
-      "p": 0.126
+      "p": 0.125
      },
      {
       "l": 0,
       "v": 1,
-      "p": 0.101
+      "p": 0.098
      },
      {
       "l": 0,
       "v": 0,
-      "p": 0.097
+      "p": 0.094
      },
      {
       "l": 2,
       "v": 1,
-      "p": 0.084
+      "p": 0.086
      },
      {
       "l": 2,
       "v": 0,
-      "p": 0.081
+      "p": 0.082
      },
      {
       "l": 1,
       "v": 2,
-      "p": 0.068
+      "p": 0.067
      },
      {
       "l": 0,
       "v": 2,
-      "p": 0.053
+      "p": 0.051
      }
     ],
-    "ambos": 0.469,
+    "ambos": 0.474,
     "rangos": {
      "goles": {
       "min": 1,
       "max": 4,
-      "prob": 0.8153826005780203,
-      "media": 2.3311296926761815
+      "prob": 0.8145687941156765,
+      "media": 2.3632821388415497
      },
      "corners": {
       "min": 6,
       "max": 13,
-      "prob": 0.7574926997484488,
-      "media": 9.749292130052108
+      "prob": 0.7561465075115833,
+      "media": 9.805413653591698
      },
      "arco": {
       "min": 4,
       "max": 9,
-      "prob": 0.7149661007619141,
-      "media": 7.004552621041666
+      "prob": 0.7128930420428021,
+      "media": 7.049511030307199
      },
      "tiros": {
       "min": 18,
       "max": 30,
-      "prob": 0.7024648030976678,
-      "media": 24.67707982116994
+      "prob": 0.7003547076383657,
+      "media": 24.828177441577466
      },
      "faltas": {
       "min": 20,
@@ -8981,37 +8963,37 @@
      "goles": [
       {
        "linea": 0.5,
-       "mas": 0.903
+       "mas": 0.906
       },
       {
        "linea": 1.5,
-       "mas": 0.676
+       "mas": 0.683
       },
       {
        "linea": 2.5,
-       "mas": 0.412
+       "mas": 0.421
       },
       {
        "linea": 3.5,
-       "mas": 0.207
+       "mas": 0.214
       },
       {
        "linea": 4.5,
-       "mas": 0.087
+       "mas": 0.091
       }
      ],
      "golesLocal": [
       {
        "linea": 0.5,
-       "mas": 0.725
+       "mas": 0.734
       },
       {
        "linea": 1.5,
-       "mas": 0.37
+       "mas": 0.382
       },
       {
        "linea": 2.5,
-       "mas": 0.141
+       "mas": 0.148
       }
      ],
      "golesVisita": [
@@ -9031,37 +9013,37 @@
      "corners": [
       {
        "linea": 7.5,
-       "mas": 0.727
+       "mas": 0.732
       },
       {
        "linea": 8.5,
-       "mas": 0.616
+       "mas": 0.622
       },
       {
        "linea": 9.5,
-       "mas": 0.5
+       "mas": 0.506
       },
       {
        "linea": 10.5,
-       "mas": 0.388
+       "mas": 0.395
       },
       {
        "linea": 11.5,
-       "mas": 0.289
+       "mas": 0.295
       }
      ],
      "cornersLocal": [
       {
        "linea": 3.5,
-       "mas": 0.659
+       "mas": 0.668
       },
       {
        "linea": 4.5,
-       "mas": 0.479
+       "mas": 0.489
       },
       {
        "linea": 5.5,
-       "mas": 0.316
+       "mas": 0.326
       }
      ],
      "cornersVisita": [
@@ -9081,41 +9063,41 @@
      "arco": [
       {
        "linea": 6.5,
-       "mas": 0.539
+       "mas": 0.545
       },
       {
        "linea": 7.5,
-       "mas": 0.402
+       "mas": 0.408
       },
       {
        "linea": 8.5,
-       "mas": 0.281
+       "mas": 0.287
       },
       {
        "linea": 9.5,
-       "mas": 0.186
+       "mas": 0.19
       },
       {
        "linea": 10.5,
-       "mas": 0.116
+       "mas": 0.119
       }
      ],
      "arcoLocal": [
       {
        "linea": 2.5,
-       "mas": 0.698
+       "mas": 0.706
       },
       {
        "linea": 3.5,
-       "mas": 0.495
+       "mas": 0.504
       },
       {
        "linea": 4.5,
-       "mas": 0.311
+       "mas": 0.32
       },
       {
        "linea": 5.5,
-       "mas": 0.175
+       "mas": 0.181
       }
      ],
      "arcoVisita": [
@@ -9139,27 +9121,27 @@
      "tiros": [
       {
        "linea": 16.5,
-       "mas": 0.911
+       "mas": 0.915
       },
       {
        "linea": 18.5,
-       "mas": 0.837
+       "mas": 0.842
       },
       {
        "linea": 20.5,
-       "mas": 0.735
+       "mas": 0.743
       },
       {
        "linea": 22.5,
-       "mas": 0.615
+       "mas": 0.624
       },
       {
        "linea": 24.5,
-       "mas": 0.488
+       "mas": 0.497
       },
       {
        "linea": 26.5,
-       "mas": 0.366
+       "mas": 0.375
       }
      ],
      "faltas": [
@@ -9241,26 +9223,26 @@
        "nombre": "Ante Budimir",
        "partidos": 16,
        "min": 68,
-       "tiro": 0.776,
-       "arco": 0.492,
-       "arco2": 0.148,
-       "gol": 0.457
+       "tiro": 0.778,
+       "arco": 0.494,
+       "arco2": 0.149,
+       "gol": 0.462
       },
       {
        "nombre": "Raúl Moro",
        "partidos": 13,
        "min": 75,
-       "tiro": 0.606,
-       "arco": 0.267,
-       "arco2": 0.039,
+       "tiro": 0.609,
+       "arco": 0.269,
+       "arco2": 0.04,
        "gol": 0
       },
       {
        "nombre": "Jorge Herrando",
        "partidos": 5,
        "min": 60,
-       "tiro": 0.234,
-       "arco": 0.234,
+       "tiro": 0.236,
+       "arco": 0.236,
        "arco2": 0.03,
        "gol": 0
       },
@@ -9268,17 +9250,17 @@
        "nombre": "Aimar Oroz",
        "partidos": 7,
        "min": 75,
-       "tiro": 0.633,
-       "arco": 0.182,
+       "tiro": 0.636,
+       "arco": 0.183,
        "arco2": 0.018,
-       "gol": 0.158
+       "gol": 0.16
       },
       {
        "nombre": "Jonathan Dubasin",
        "partidos": 14,
        "min": 30,
-       "tiro": 0.266,
-       "arco": 0.143,
+       "tiro": 0.268,
+       "arco": 0.144,
        "arco2": 0.011,
        "gol": 0
       },
@@ -9286,8 +9268,8 @@
        "nombre": "Raúl García",
        "partidos": 16,
        "min": 22,
-       "tiro": 0.326,
-       "arco": 0.123,
+       "tiro": 0.328,
+       "arco": 0.124,
        "arco2": 0.008,
        "gol": 0.037
       }
@@ -9343,11 +9325,11 @@
     "resumen": {
      "ganador": {
       "texto": "local",
-      "p": 0.422
+      "p": 0.431
      },
      "doble": {
       "texto": "local o visita (no hay empate)",
-      "p": 0.721
+      "p": 0.724
      },
      "marcador": {
       "l": 1,
@@ -9357,17 +9339,17 @@
      "goles": {
       "seguro": {
        "linea": 0.5,
-       "p": 0.903
+       "p": 0.906
       },
       "exacto": {
        "valor": 2,
-       "p": 0.264
+       "p": 0.263
       }
      },
      "golesLocal": {
       "seguro": {
        "linea": 0.5,
-       "p": 0.725
+       "p": 0.734
       }
      },
      "golesVisita": {
@@ -9375,7 +9357,7 @@
      },
      "ambos": {
       "texto": "no",
-      "p": 0.531
+      "p": 0.526
      },
      "tarjetas": {
       "seguro": {
@@ -9390,7 +9372,7 @@
      "corners": {
       "seguro": {
        "linea": 7.5,
-       "p": 0.727
+       "p": 0.732
       },
       "exacto": {
        "valor": 9,
@@ -9400,7 +9382,7 @@
      "arco": {
       "seguro": {
        "linea": 4.5,
-       "p": 0.805
+       "p": 0.809
       },
       "exacto": {
        "valor": 6,
@@ -9410,7 +9392,7 @@
      "tiros": {
       "seguro": {
        "linea": 20.5,
-       "p": 0.735
+       "p": 0.743
       },
       "exacto": {
        "valor": 24,
@@ -9435,7 +9417,7 @@
       "stat": "resultado",
       "op": "gana_o_empata",
       "linea": null,
-      "p": 0.701,
+      "p": 0.707,
       "nivel": "media"
      },
      {
@@ -9444,7 +9426,7 @@
       "stat": "goles",
       "op": "under",
       "linea": 2.5,
-      "p": 0.588,
+      "p": 0.579,
       "nivel": "baja"
      },
      {
@@ -9453,7 +9435,7 @@
       "stat": "goles",
       "op": "over",
       "linea": 0.5,
-      "p": 0.903,
+      "p": 0.906,
       "nivel": "alta",
       "destacado": true
      },
@@ -9463,7 +9445,7 @@
       "stat": "goles",
       "op": "under",
       "linea": 3.5,
-      "p": 0.793,
+      "p": 0.786,
       "nivel": "alta"
      },
      {
@@ -9472,7 +9454,7 @@
       "stat": "btts",
       "op": "no",
       "linea": null,
-      "p": 0.531,
+      "p": 0.526,
       "nivel": "baja"
      },
      {
@@ -9490,7 +9472,7 @@
       "stat": "corners",
       "op": "over",
       "linea": 7.5,
-      "p": 0.727,
+      "p": 0.732,
       "nivel": "media"
      },
      {
@@ -9499,7 +9481,7 @@
       "stat": "arco",
       "op": "over",
       "linea": 4.5,
-      "p": 0.805,
+      "p": 0.809,
       "nivel": "alta"
      },
      {
@@ -9508,7 +9490,7 @@
       "stat": "tiros",
       "op": "over",
       "linea": 20.5,
-      "p": 0.735,
+      "p": 0.743,
       "nivel": "media"
      },
      {
@@ -9517,7 +9499,7 @@
       "stat": "goles",
       "op": "over",
       "linea": 0.5,
-      "p": 0.725,
+      "p": 0.734,
       "nivel": "media"
      },
      {
@@ -9526,18 +9508,18 @@
       "stat": "corners",
       "op": "over",
       "linea": 2.5,
-      "p": 0.821,
-      "nivel": "alta"
+      "p": 0.827,
+      "nivel": "alta",
+      "destacado": true
      },
      {
       "tipo": "Equipo +tiros al arco",
       "lado": "local",
       "stat": "arco",
       "op": "over",
-      "linea": 1.5,
-      "p": 0.871,
-      "nivel": "alta",
-      "destacado": true
+      "linea": 2.5,
+      "p": 0.706,
+      "nivel": "media"
      },
      {
       "tipo": "Equipo +tarjetas",
@@ -9593,7 +9575,7 @@
       "op": "arco",
       "jugador": "Ante Budimir",
       "linea": 0.5,
-      "p": 0.492,
+      "p": 0.494,
       "nivel": "baja"
      }
     ]
@@ -10506,6 +10488,12 @@
       "jugador": "Wesley Franca",
       "tipo": "Missing Fixture",
       "motivo": "Groin Injury"
+     },
+     {
+      "equipo": "roma",
+      "jugador": "M. Hermoso",
+      "tipo": "Questionable",
+      "motivo": "Leg Injury"
      }
     ],
     "noticias": [
@@ -11416,21 +11404,21 @@
       "jugador": "Lamine Yamal",
       "tipo": "Missing Fixture",
       "motivo": "Hamstring Injury"
-     },
-     {
-      "equipo": "barcelona",
-      "jugador": "Pedri",
-      "tipo": "Missing Fixture",
-      "motivo": "Groin Injury"
-     },
-     {
-      "equipo": "barcelona",
-      "jugador": "X. Espart",
-      "tipo": "Questionable",
-      "motivo": "Ankle Injury"
      }
     ],
     "noticias": [
+     {
+      "titulo": "Flick: Barcelona hopeful Lamine Yamal can make January return from injury",
+      "fecha": "2026-12-18T14:06:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817947/barcelona-hopeful-lamine-yamal-january-return-hansi-flick",
+      "alerta": true
+     },
+     {
+      "titulo": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
+      "fecha": "2026-12-18T10:44:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
+      "alerta": false
+     },
      {
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-17T13:19:44Z",
@@ -11453,18 +11441,6 @@
       "titulo": "Players 'OK' as Barcelona bus vandalized before Copa del Rey win",
       "fecha": "2026-12-15T23:33:49Z",
       "url": "https://www.espn.com/soccer/story/_/id/50792711/players-ok-barcelona-bus-vandalized-copa-del-rey",
-      "alerta": false
-     },
-     {
-      "titulo": "Barcelona's Cancelo apologizes after red card for mocking ref with glasses gesture",
-      "fecha": "2026-12-15T23:10:19Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee",
-      "alerta": false
-     },
-     {
-      "titulo": "Kirkland: Barcelona can't ask for anything more from Gabriel Jesus",
-      "fecha": "2026-12-15T22:31:51Z",
-      "url": "https://www.espn.com/video/clip/_/id/50792713/barcelona-ask-anything-more-gabriel-jesus",
       "alerta": false
      }
     ],
@@ -11490,16 +11466,16 @@
      },
      {
       "equipo": "realsociedad",
+      "jugador": "G. Guedes",
+      "tipo": "Questionable",
+      "motivo": "Ankle Injury"
+     },
+     {
+      "equipo": "realsociedad",
       "jugador": "C. Soler",
       "tipo": "Missing Fixture",
       "motivo": "Hamstring Injury",
       "impacto": "Jugador clave en ataque"
-     },
-     {
-      "equipo": "realsociedad",
-      "jugador": "G. Guedes",
-      "tipo": "Questionable",
-      "motivo": "Ankle Injury"
      }
     ],
     "noticias": [
@@ -11549,19 +11525,19 @@
    "prediccion": {
     "esperado": {
      "goles": [
-      3.484,
+      3.529,
       1.258
      ],
      "tiros": [
-      20.254,
+      20.38,
       10.038
      ],
      "corners": [
-      7.072,
+      7.116,
       4.744
      ],
      "arco": [
-      8.257,
+      8.308,
       3.919
      ],
      "faltas": [
@@ -11574,9 +11550,9 @@
      ]
     },
     "resultado": {
-     "local": 0.788,
-     "empate": 0.116,
-     "visita": 0.096
+     "local": 0.793,
+     "empate": 0.114,
+     "visita": 0.093
     },
     "marcadores": [
      {
@@ -11587,17 +11563,17 @@
      {
       "l": 4,
       "v": 1,
-      "p": 0.067
+      "p": 0.068
      },
      {
       "l": 2,
       "v": 1,
-      "p": 0.067
+      "p": 0.065
      },
      {
       "l": 3,
       "v": 0,
-      "p": 0.062
+      "p": 0.061
      },
      {
       "l": 4,
@@ -11607,44 +11583,44 @@
      {
       "l": 2,
       "v": 0,
-      "p": 0.053
+      "p": 0.052
      },
      {
       "l": 3,
       "v": 2,
-      "p": 0.049
+      "p": 0.048
      },
      {
       "l": 5,
       "v": 1,
-      "p": 0.047
+      "p": 0.048
      }
     ],
-    "ambos": 0.694,
+    "ambos": 0.695,
     "rangos": {
      "goles": {
       "min": 2,
       "max": 6,
-      "prob": 0.7494659850384543,
-      "media": 4.734717724276304
+      "prob": 0.7451828708427509,
+      "media": 4.778424035223817
      },
      "corners": {
-      "min": 8,
+      "min": 7,
       "max": 15,
-      "prob": 0.7007102084055017,
-      "media": 11.81610526955873
+      "prob": 0.7538542050585028,
+      "media": 11.8598490810406
      },
      "arco": {
       "min": 8,
       "max": 16,
-      "prob": 0.7476608779931189,
-      "media": 12.176161659935769
+      "prob": 0.7468171175895416,
+      "media": 12.22723751162741
      },
      "tiros": {
       "min": 22,
-      "max": 36,
-      "prob": 0.7005574363416452,
-      "media": 30.270725652250057
+      "max": 37,
+      "prob": 0.7311452795777421,
+      "media": 30.394364688747626
      },
      "faltas": {
       "min": 16,
@@ -11663,37 +11639,37 @@
      "goles": [
       {
        "linea": 0.5,
-       "mas": 0.991
+       "mas": 0.992
       },
       {
        "linea": 1.5,
-       "mas": 0.95
+       "mas": 0.952
       },
       {
        "linea": 2.5,
-       "mas": 0.852
+       "mas": 0.856
       },
       {
        "linea": 3.5,
-       "mas": 0.697
+       "mas": 0.703
       },
       {
        "linea": 4.5,
-       "mas": 0.513
+       "mas": 0.521
       }
      ],
      "golesLocal": [
       {
        "linea": 0.5,
-       "mas": 0.969
+       "mas": 0.971
       },
       {
        "linea": 1.5,
-       "mas": 0.862
+       "mas": 0.867
       },
       {
        "linea": 2.5,
-       "mas": 0.676
+       "mas": 0.684
       }
      ],
      "golesVisita": [
@@ -11713,37 +11689,37 @@
      "corners": [
       {
        "linea": 7.5,
-       "mas": 0.871
+       "mas": 0.873
       },
       {
        "linea": 8.5,
-       "mas": 0.797
+       "mas": 0.8
       },
       {
        "linea": 9.5,
-       "mas": 0.708
+       "mas": 0.712
       },
       {
        "linea": 10.5,
-       "mas": 0.608
+       "mas": 0.613
       },
       {
        "linea": 11.5,
-       "mas": 0.505
+       "mas": 0.51
       }
      ],
      "cornersLocal": [
       {
        "linea": 3.5,
-       "mas": 0.904
+       "mas": 0.907
       },
       {
        "linea": 4.5,
-       "mas": 0.811
+       "mas": 0.815
       },
       {
        "linea": 5.5,
-       "mas": 0.687
+       "mas": 0.692
       }
      ],
      "cornersVisita": [
@@ -11763,23 +11739,23 @@
      "arco": [
       {
        "linea": 6.5,
-       "mas": 0.936
+       "mas": 0.938
       },
       {
        "linea": 7.5,
-       "mas": 0.888
+       "mas": 0.89
       },
       {
        "linea": 8.5,
-       "mas": 0.821
+       "mas": 0.824
       },
       {
        "linea": 9.5,
-       "mas": 0.737
+       "mas": 0.741
       },
       {
        "linea": 10.5,
-       "mas": 0.642
+       "mas": 0.647
       }
      ],
      "arcoLocal": [
@@ -11789,15 +11765,15 @@
       },
       {
        "linea": 3.5,
-       "mas": 0.951
+       "mas": 0.952
       },
       {
        "linea": 4.5,
-       "mas": 0.893
+       "mas": 0.895
       },
       {
        "linea": 5.5,
-       "mas": 0.805
+       "mas": 0.809
       }
      ],
      "arcoVisita": [
@@ -11825,23 +11801,23 @@
       },
       {
        "linea": 18.5,
-       "mas": 0.959
+       "mas": 0.96
       },
       {
        "linea": 20.5,
-       "mas": 0.92
+       "mas": 0.922
       },
       {
        "linea": 22.5,
-       "mas": 0.861
+       "mas": 0.864
       },
       {
        "linea": 24.5,
-       "mas": 0.781
+       "mas": 0.786
       },
       {
        "linea": 26.5,
-       "mas": 0.684
+       "mas": 0.69
       }
      ],
      "faltas": [
@@ -11923,55 +11899,55 @@
        "nombre": "Raphinha",
        "partidos": 15,
        "min": 60,
-       "tiro": 0.873,
-       "arco": 0.644,
-       "arco2": 0.276,
-       "gol": 0.709
+       "tiro": 0.874,
+       "arco": 0.645,
+       "arco2": 0.278,
+       "gol": 0.712
       },
       {
        "nombre": "Anthony Gordon",
        "partidos": 15,
        "min": 68,
-       "tiro": 0.86,
-       "arco": 0.637,
-       "arco2": 0.269,
-       "gol": 0.223
+       "tiro": 0.861,
+       "arco": 0.638,
+       "arco2": 0.27,
+       "gol": 0.224
       },
       {
        "nombre": "Fermín López",
        "partidos": 13,
        "min": 53,
-       "tiro": 0.763,
-       "arco": 0.524,
-       "arco2": 0.171,
-       "gol": 0.407
+       "tiro": 0.765,
+       "arco": 0.525,
+       "arco2": 0.172,
+       "gol": 0.409
       },
       {
        "nombre": "Dani Olmo",
        "partidos": 13,
        "min": 60,
-       "tiro": 0.836,
-       "arco": 0.514,
-       "arco2": 0.164,
-       "gol": 0.194
+       "tiro": 0.837,
+       "arco": 0.516,
+       "arco2": 0.165,
+       "gol": 0.196
       },
       {
        "nombre": "Karim Adeyemi",
        "partidos": 16,
        "min": 67,
-       "tiro": 0.843,
-       "arco": 0.496,
-       "arco2": 0.151,
-       "gol": 0.185
+       "tiro": 0.844,
+       "arco": 0.498,
+       "arco2": 0.152,
+       "gol": 0.187
       },
       {
        "nombre": "Gabriel Jesus",
        "partidos": 10,
        "min": 37,
-       "tiro": 0.628,
-       "arco": 0.316,
-       "arco2": 0.056,
-       "gol": 0.434
+       "tiro": 0.629,
+       "arco": 0.317,
+       "arco2": 0.057,
+       "gol": 0.436
       }
      ],
      "visita": [
@@ -12016,11 +11992,11 @@
     "resumen": {
      "ganador": {
       "texto": "local",
-      "p": 0.788
+      "p": 0.793
      },
      "doble": {
       "texto": "local o empate",
-      "p": 0.904
+      "p": 0.907
      },
      "marcador": {
       "l": 3,
@@ -12029,18 +12005,18 @@
      },
      "goles": {
       "seguro": {
-       "linea": 2.5,
-       "p": 0.852
+       "linea": 3.5,
+       "p": 0.703
       },
       "exacto": {
        "valor": 4,
-       "p": 0.184
+       "p": 0.183
       }
      },
      "golesLocal": {
       "seguro": {
        "linea": 1.5,
-       "p": 0.862
+       "p": 0.867
       }
      },
      "golesVisita": {
@@ -12051,7 +12027,7 @@
      },
      "ambos": {
       "texto": "sí",
-      "p": 0.694
+      "p": 0.695
      },
      "tarjetas": {
       "seguro": {
@@ -12066,7 +12042,7 @@
      "corners": {
       "seguro": {
        "linea": 9.5,
-       "p": 0.708
+       "p": 0.712
       },
       "exacto": {
        "valor": 11,
@@ -12076,7 +12052,7 @@
      "arco": {
       "seguro": {
        "linea": 9.5,
-       "p": 0.737
+       "p": 0.741
       },
       "exacto": {
        "valor": 11,
@@ -12086,7 +12062,7 @@
      "tiros": {
       "seguro": {
        "linea": 25.5,
-       "p": 0.734
+       "p": 0.739
       },
       "exacto": {
        "valor": 29,
@@ -12111,7 +12087,7 @@
       "stat": "resultado",
       "op": "gana",
       "linea": null,
-      "p": 0.788,
+      "p": 0.793,
       "nivel": "alta"
      },
      {
@@ -12120,9 +12096,18 @@
       "stat": "goles",
       "op": "over",
       "linea": 2.5,
-      "p": 0.852,
+      "p": 0.856,
       "nivel": "alta",
       "destacado": true
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.703,
+      "nivel": "media"
      },
      {
       "tipo": "Ambos marcan",
@@ -12130,7 +12115,7 @@
       "stat": "btts",
       "op": "si",
       "linea": null,
-      "p": 0.694,
+      "p": 0.695,
       "nivel": "media"
      },
      {
@@ -12148,7 +12133,7 @@
       "stat": "corners",
       "op": "over",
       "linea": 9.5,
-      "p": 0.708,
+      "p": 0.712,
       "nivel": "media"
      },
      {
@@ -12157,7 +12142,7 @@
       "stat": "arco",
       "op": "over",
       "linea": 9.5,
-      "p": 0.737,
+      "p": 0.741,
       "nivel": "media"
      },
      {
@@ -12166,7 +12151,7 @@
       "stat": "tiros",
       "op": "over",
       "linea": 25.5,
-      "p": 0.734,
+      "p": 0.739,
       "nivel": "media"
      },
      {
@@ -12175,7 +12160,7 @@
       "stat": "goles",
       "op": "over",
       "linea": 1.5,
-      "p": 0.862,
+      "p": 0.867,
       "nivel": "alta",
       "destacado": true
      },
@@ -12185,7 +12170,7 @@
       "stat": "corners",
       "op": "over",
       "linea": 4.5,
-      "p": 0.811,
+      "p": 0.815,
       "nivel": "alta"
      },
      {
@@ -12194,7 +12179,7 @@
       "stat": "arco",
       "op": "over",
       "linea": 5.5,
-      "p": 0.805,
+      "p": 0.809,
       "nivel": "alta"
      },
      {
@@ -12250,7 +12235,7 @@
       "op": "arco",
       "jugador": "Raphinha",
       "linea": 0.5,
-      "p": 0.644,
+      "p": 0.645,
       "nivel": "baja"
      },
      {
@@ -12260,7 +12245,7 @@
       "op": "arco",
       "jugador": "Anthony Gordon",
       "linea": 0.5,
-      "p": 0.637,
+      "p": 0.638,
       "nivel": "baja"
      }
     ]
@@ -13920,6 +13905,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Rio Ferdinand's son Tate named on Brighton bench for first time",
+      "fecha": "2026-12-18T09:50:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816672/rio-ferdinand-tate-brighton-debut",
+      "alerta": false
+     },
+     {
       "titulo": "Brighton scrape through in Conference League after Panathinaikos draw\n",
       "fecha": "2026-12-17T22:26:39Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401915616",
@@ -13947,12 +13938,6 @@
       "titulo": "Brighton let two-goal lead slip against Monaco, miss chance to top Conference League table",
       "fecha": "2026-12-11T07:38:51Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401915732",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-      "fecha": "2026-12-04T21:50:33Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
       "alerta": false
      }
     ],
@@ -18880,6 +18865,30 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Mikel Arteta: 'Very dangerous' Man United will avoid Premier League relegation",
+      "fecha": "2026-12-18T15:39:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818573/mikel-arteta-man-united-arsenal",
+      "alerta": false
+     },
+     {
+      "titulo": "Arteta: Manchester United won't be relegated from the Premier League",
+      "fecha": "2026-12-18T15:32:27Z",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+      "fecha": "2026-12-18T15:10:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "alerta": false
+     },
+     {
+      "titulo": "RB Leipzig rule out January transfer for Arsenal-linked Antonio Nusa",
+      "fecha": "2026-12-17T23:22:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
+      "alerta": false
+     },
+     {
       "titulo": "Viktor Gyökeres named Sweden's best player of 2026, wins Golden Ball",
       "fecha": "2026-12-17T10:58:19Z",
       "url": "https://www.espn.com/soccer/story/_/id/50808160/viktor-gyokeres-sweden-arsenal-golden-ball-2026",
@@ -18889,30 +18898,6 @@
       "titulo": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
       "fecha": "2026-12-17T12:09:13Z",
       "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-17T13:19:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "Jurriën Timber signs new Arsenal contract through to 2031",
-      "fecha": "2026-12-16T10:40:58Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta",
-      "alerta": false
-     },
-     {
-      "titulo": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
-      "fecha": "2026-12-15T23:20:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
-      "fecha": "2026-12-15T21:45:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
       "alerta": false
      }
     ],
@@ -18929,6 +18914,30 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Mikel Arteta: 'Very dangerous' Man United will avoid Premier League relegation",
+      "fecha": "2026-12-18T15:39:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818573/mikel-arteta-man-united-arsenal",
+      "alerta": false
+     },
+     {
+      "titulo": "Arteta: Manchester United won't be relegated from the Premier League",
+      "fecha": "2026-12-18T15:32:27Z",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
+      "fecha": "2026-12-18T12:03:23Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+      "fecha": "2026-12-18T12:18:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+      "alerta": false
+     },
+     {
       "titulo": "Are Man United right to target Simakan in January?",
       "fecha": "2026-12-17T23:20:58Z",
       "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
@@ -18938,30 +18947,6 @@
       "titulo": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
       "fecha": "2026-12-17T21:23:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "alerta": false
-     },
-     {
-      "titulo": "Ex-England captain Paul Ince charged over assaulting police officer, motoring offences",
-      "fecha": "2026-12-17T19:25:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
-      "alerta": false
-     },
-     {
-      "titulo": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
-      "fecha": "2026-12-17T14:44:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
-      "alerta": false
-     },
-     {
-      "titulo": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
-      "fecha": "2026-12-17T13:01:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
-      "alerta": false
-     },
-     {
-      "titulo": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
-      "fecha": "2026-12-17T12:09:13Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
       "alerta": false
      }
     ],
@@ -23083,6 +23068,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Real Madrid drawn against giant killers Europa in Copa del Rey round of 16",
+      "fecha": "2026-12-18T13:37:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817837/real-madrid-europa-barcelona",
+      "alerta": false
+     },
+     {
+      "titulo": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
+      "fecha": "2026-12-18T10:44:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
+      "alerta": false
+     },
+     {
       "titulo": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
       "fecha": "2026-12-17T23:11:45Z",
       "url": "https://www.espn.com/soccer/story/_/id/50812794/endrick-real-madrid-january-transfer",
@@ -23104,18 +23101,6 @@
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-17T13:19:44Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
-      "fecha": "2026-12-16T22:39:14Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "alerta": false
-     },
-     {
-      "titulo": "Madrid's Mourinho blasts Endrick entourage: 'They are not helping him'",
-      "fecha": "2026-12-16T16:25:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50799872/madrid-mourinho-blasts-endrick-entourage-not-helping-him",
       "alerta": false
      }
     ],
@@ -23931,6 +23916,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+      "fecha": "2026-12-18T15:10:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "alerta": false
+     },
+     {
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-17T13:19:44Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
@@ -23959,12 +23950,6 @@
       "fecha": "2026-12-10T01:26:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
       "alerta": false
-     },
-     {
-      "titulo": "Mohammed Kudus and Abde Ezzalzouli are lighting up Europe again after injuries",
-      "fecha": "2026-12-08T09:18:00Z",
-      "url": "https://www.espn.com/espn/story/_/id/50720762/mohammed-kudus-abde-ezzalzouli-lighting-europe-injuries",
-      "alerta": true
      }
     ],
     "tabla": {
@@ -24742,6 +24727,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Timothée Chalamet tells Levi Colwill: Football heartbreak led to acting career",
+      "fecha": "2026-12-18T15:56:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818148/timothee-chalamet-levi-colwill-chelsea",
+      "alerta": false
+     },
+     {
       "titulo": "João Pedro in line for Chelsea return vs. Aston Villa after 2 months out",
       "fecha": "2026-12-17T18:25:33Z",
       "url": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
@@ -24769,12 +24760,6 @@
       "titulo": "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
       "fecha": "2026-12-14T14:20:58Z",
       "url": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Chelsea eye Como's Ramón to strengthen back line",
-      "fecha": "2026-12-13T19:58:40Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens",
       "alerta": false
      }
     ],
