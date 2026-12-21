@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T00:51:29.203Z",
+ "actualizado": "2026-12-21T20:00:24.994Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -57,8 +57,8 @@
      }
     ],
     "tabla": {
-     "pos": 8,
-     "pts": 24,
+     "pos": 7,
+     "pts": 25,
      "forma": null
     }
    },
@@ -68,6 +68,12 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "LaLiga 2026-27 midseason awards: José Mourinho, Lamine Yamal among winners",
+      "fecha": "2026-12-21T08:42:53Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
+      "alerta": false
+     },
      {
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-17T13:19:44Z",
@@ -97,17 +103,11 @@
       "fecha": "2026-12-10T01:26:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
       "alerta": false
-     },
-     {
-      "titulo": "Mohammed Kudus and Abde Ezzalzouli are lighting up Europe again after injuries",
-      "fecha": "2026-12-08T09:18:00Z",
-      "url": "https://www.espn.com/espn/story/_/id/50720762/mohammed-kudus-abde-ezzalzouli-lighting-europe-injuries",
-      "alerta": true
      }
     ],
     "tabla": {
      "pos": 4,
-     "pts": 31,
+     "pts": 32,
      "forma": null
     }
    },
@@ -880,6 +880,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Chelsea vs. Aston Villa LIVE: Premier League score, updates and commentary",
+      "fecha": "2026-12-21T19:18:49Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50849268/chelsea-aston-villa-live-premier-league-updates",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-21T11:06:56Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
       "fecha": "2026-12-18T22:13:01Z",
       "url": "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
@@ -902,23 +914,11 @@
       "fecha": "2026-12-17T17:04:40Z",
       "url": "https://www.espn.com/video/clip/_/id/50810334/alonso-confident-chelsea-attacking-options-ahead-january-transfer-window",
       "alerta": false
-     },
-     {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-17T13:19:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "Chelsea should have had free kick against Man City - former referee Dermot Gallagher",
-      "fecha": "2026-12-14T20:29:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50782610/chelsea-man-city-free-kick-premier-league",
-      "alerta": false
      }
     ],
     "tabla": {
      "pos": 9,
-     "pts": 23,
+     "pts": 24,
      "forma": null
     }
    },
@@ -928,6 +928,18 @@
     "partidos": 15,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Chelsea vs. Aston Villa LIVE: Premier League score, updates and commentary",
+      "fecha": "2026-12-21T19:47:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50849268/chelsea-aston-villa-live-premier-league-updates",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-21T11:06:56Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
      {
       "titulo": "Alonso confident in Chelsea's attacking options ahead of January transfer window",
       "fecha": "2026-12-17T17:04:40Z",
@@ -951,23 +963,11 @@
       "fecha": "2026-12-13T18:47:44Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879208",
       "alerta": false
-     },
-     {
-      "titulo": "Unai Emery signs new contract at Aston Villa to 2031",
-      "fecha": "2026-12-10T11:37:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50740377/unai-emery-aston-villa-new-contract-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "How teams can qualify for 2026-27 Champions League knockout rounds",
-      "fecha": "2026-12-10T01:26:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
-      "alerta": false
      }
     ],
     "tabla": {
-     "pos": 11,
-     "pts": 22,
+     "pos": 10,
+     "pts": 23,
      "forma": null
     }
    },
