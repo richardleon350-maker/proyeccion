@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:53:24.742Z",
+ "actualizado": "2026-12-23T17:40:42.608Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -20,15 +20,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -69,15 +69,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -868,15 +868,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -917,21 +917,21 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "alerta": false
-     },
-     {
       "titulo": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
-      "fecha": "2026-12-22T07:27:50Z",
+      "fecha": "2026-12-23T07:46:38Z",
       "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
       "alerta": false
      },
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
+      "fecha": "2026-12-23T07:46:24Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -1716,6 +1716,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
       "fecha": "2026-12-22T21:21:21Z",
       "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
@@ -1725,12 +1731,6 @@
       "titulo": "January transfer needs for all 20 Premier League teams",
       "fecha": "2026-12-22T08:04:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
@@ -1765,15 +1765,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -2560,6 +2560,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "England assistant coach Anthony Barry in talks over Ipswich vacancy",
       "fecha": "2026-12-22T19:38:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50860700/england-assistant-coach-anthony-barry-talks-ipswich",
@@ -2569,12 +2575,6 @@
       "titulo": "January transfer needs for all 20 Premier League teams",
       "fecha": "2026-12-22T08:04:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
@@ -2609,15 +2609,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -3408,6 +3408,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Roberto De Zerbi would rather lose than see Tottenham dive to win a penalty",
+      "fecha": "2026-12-23T08:38:46Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
+      "alerta": false
+     },
+     {
       "titulo": "De Zerbi: 'Nothing is decided' about Richarlison, January transfers",
       "fecha": "2026-12-22T19:37:08Z",
       "url": "https://www.espn.com/soccer/story/_/id/50860279/roberto-de-zerbi-decided-richarlison-transfers",
@@ -3436,12 +3442,6 @@
       "fecha": "2026-12-20T12:59:26Z",
       "url": "https://www.espn.com/soccer/story/_/id/50836908/andy-robertson-tottenham-hotspur-successful",
       "alerta": false
-     },
-     {
-      "titulo": "Cody Gakpo's silky double lifts Liverpool over Spurs",
-      "fecha": "2026-12-19T22:10:22Z",
-      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -3453,15 +3453,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -4252,15 +4252,21 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Iraola wary of Hull's unbeaten home record",
+      "fecha": "2026-12-23T16:33:12Z",
+      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
       "alerta": false
      },
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
+      "fecha": "2026-12-23T07:46:24Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -4280,12 +4286,6 @@
       "fecha": "2026-12-19T18:54:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50827833/erling-haaland-man-city-hull-arsenal",
       "alerta": false
-     },
-     {
-      "titulo": "Hull in the Champions League? No possession, no problem -- how they're defying odds",
-      "fecha": "2026-12-15T11:57:24Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -4301,15 +4301,27 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Iraola wary of Hull's unbeaten home record",
+      "fecha": "2026-12-23T16:33:12Z",
+      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
+      "alerta": false
+     },
+     {
+      "titulo": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
+      "fecha": "2026-12-23T16:35:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
       "alerta": false
      },
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
+      "fecha": "2026-12-23T07:46:24Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -4322,18 +4334,6 @@
       "titulo": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
       "fecha": "2026-12-21T12:00:13Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-      "fecha": "2026-12-20T14:28:20Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-      "alerta": false
-     },
-     {
-      "titulo": "Cody Gakpo's silky double lifts Liverpool over Spurs",
-      "fecha": "2026-12-19T22:10:22Z",
-      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
       "alerta": false
      }
     ],
@@ -5100,15 +5100,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      },
      {
@@ -5149,39 +5149,39 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Maresca admits Man City need to rest Haaland",
+      "fecha": "2026-12-23T12:10:10Z",
+      "url": "https://www.espn.com/video/clip/_/id/50866163/maresca-admits-man-city-need-rest-haaland",
+      "alerta": false
+     },
+     {
+      "titulo": "Nico O'Reilly deal proves Man City attractive despite charges - Enzo Maresca",
+      "fecha": "2026-12-23T11:43:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2026-12-23T07:46:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-23T07:46:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Report: Nico O'Reilly set to sign new Manchester City deal",
       "fecha": "2026-12-22T19:16:52Z",
       "url": "https://www.espn.com/soccer/story/_/id/50860513/nico-oreilly-sign-new-manchester-city-deal-report",
       "alerta": false
      },
      {
-      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-      "fecha": "2026-12-22T09:57:57Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
-      "alerta": false
-     },
-     {
       "titulo": "Man City charges: Appeal hearing ends, club awaits verdict",
       "fecha": "2026-12-22T12:22:53Z",
       "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Are Premier League referees biased against certain teams? Data explains",
-      "fecha": "2026-12-22T08:07:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
-      "alerta": false
-     },
-     {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-22T07:26:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      }
     ],
