@@ -1,10 +1,5951 @@
 {
- "actualizado": "2026-12-22T17:47:10.190Z",
+ "actualizado": "2026-12-23T01:53:24.742Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
   "footballdata": true
  },
  "consultasApiFootball": 1,
- "partidos": []
+ "partidos": [
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401878737",
+   "fecha": "2026-12-26T12:30Z",
+   "estadio": "Villa Park",
+   "local": {
+    "nombre": "Aston Villa",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
+      "fecha": "2026-12-22T08:43:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "alerta": false
+     },
+     {
+      "titulo": "Robson: Chelsea still lack a clear identity under Alonso",
+      "fecha": "2026-12-22T00:15:53Z",
+      "url": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
+      "alerta": false
+     },
+     {
+      "titulo": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
+      "fecha": "2026-12-21T23:57:47Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+      "alerta": false
+     },
+     {
+      "titulo": "Chelsea's failing transfer strategy on full display in Aston Villa loss",
+      "fecha": "2026-12-22T00:38:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 7,
+     "pts": 25,
+     "forma": null
+    }
+   },
+   "visita": {
+    "nombre": "Leeds United",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Calvert-Lewin leads Leeds past 10-man Fulham",
+      "fecha": "2026-12-19T17:20:21Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879201",
+      "alerta": false
+     },
+     {
+      "titulo": "USMNT's Antonee Robinson sent off in Fulham defeat to Leeds",
+      "fecha": "2026-12-19T17:35:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds",
+      "alerta": false
+     },
+     {
+      "titulo": "Andoni Iraola unconcerned by Liverpool goal drought, boos after Leeds draw",
+      "fecha": "2026-12-12T20:02:46Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos",
+      "alerta": false
+     },
+     {
+      "titulo": "Liverpool 0-0 Leeds: Iraola's side blunted at Anfield - as it happened",
+      "fecha": "2026-12-12T17:10:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50759343/liverpool-leeds-united-live-premier-league-updates",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 5,
+     "pts": 27,
+     "forma": null
+    }
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      1.378,
+      1.087
+     ],
+     "tiros": [
+      14.031,
+      12.286
+     ],
+     "corners": [
+      5.393,
+      3.765
+     ],
+     "arco": [
+      4.463,
+      3.667
+     ],
+     "faltas": [
+      11.848,
+      13.006
+     ],
+     "tarjetas": [
+      2.245,
+      1.985
+     ]
+    },
+    "resultado": {
+     "local": 0.435,
+     "empate": 0.269,
+     "visita": 0.296
+    },
+    "marcadores": [
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.127
+     },
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.117
+     },
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.092
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.088
+     },
+     {
+      "l": 0,
+      "v": 0,
+      "p": 0.085
+     },
+     {
+      "l": 2,
+      "v": 0,
+      "p": 0.081
+     },
+     {
+      "l": 1,
+      "v": 2,
+      "p": 0.069
+     },
+     {
+      "l": 0,
+      "v": 2,
+      "p": 0.05
+     }
+    ],
+    "ambos": 0.496,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.8108124267444573,
+      "media": 2.464640319358063
+     },
+     "corners": {
+      "min": 6,
+      "max": 12,
+      "prob": 0.7102173282621168,
+      "media": 9.158071146491135
+     },
+     "arco": {
+      "min": 5,
+      "max": 11,
+      "prob": 0.7446760530469357,
+      "media": 8.129513430231746
+     },
+     "tiros": {
+      "min": 19,
+      "max": 32,
+      "prob": 0.7164854369673648,
+      "media": 26.31624577558909
+     },
+     "faltas": {
+      "min": 18,
+      "max": 31,
+      "prob": 0.7351194030234618,
+      "media": 24.854526706770002
+     },
+     "tarjetas": {
+      "min": 2,
+      "max": 6,
+      "prob": 0.7774333376070656,
+      "media": 4.230289620537421
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.915
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.705
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.447
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.235
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.104
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.748
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.401
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.161
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.663
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.296
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.097
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.669
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.55
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.431
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.322
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.231
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.768
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.612
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.448
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.512
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.327
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.187
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.679
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.551
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.424
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.309
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.214
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.807
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.638
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.456
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.295
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.696
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.493
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.309
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.173
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.943
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.888
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.808
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.705
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.587
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.466
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.744
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.625
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.499
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.377
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.27
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.786
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.604
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.415
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.255
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.141
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.891
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.652
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.388
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.859
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.587
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.319
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "Nicolas Jackson",
+       "partidos": 15,
+       "min": 75,
+       "tiro": 0.817,
+       "arco": 0.48,
+       "arco2": 0.14,
+       "gol": 0.432
+      },
+      {
+       "nombre": "Johan Manzambi",
+       "partidos": 13,
+       "min": 68,
+       "tiro": 0.831,
+       "arco": 0.366,
+       "arco2": 0.077,
+       "gol": 0.197
+      },
+      {
+       "nombre": "Alysson",
+       "partidos": 15,
+       "min": 37,
+       "tiro": 0.468,
+       "arco": 0.283,
+       "arco2": 0.044,
+       "gol": 0.318
+      },
+      {
+       "nombre": "Ibrahim Mbaye",
+       "partidos": 13,
+       "min": 37,
+       "tiro": 0.514,
+       "arco": 0.251,
+       "arco2": 0.034,
+       "gol": 0.099
+      },
+      {
+       "nombre": "John McGinn",
+       "partidos": 16,
+       "min": 75,
+       "tiro": 0.474,
+       "arco": 0.227,
+       "arco2": 0.028,
+       "gol": 0.116
+      },
+      {
+       "nombre": "Ian Maatsen",
+       "partidos": 13,
+       "min": 90,
+       "tiro": 0.537,
+       "arco": 0.185,
+       "arco2": 0.018,
+       "gol": 0
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Dominic Calvert-Lewin",
+       "partidos": 16,
+       "min": 83,
+       "tiro": 0.776,
+       "arco": 0.545,
+       "arco2": 0.187,
+       "gol": 0.415
+      },
+      {
+       "nombre": "Sean Longstaff",
+       "partidos": 12,
+       "min": 83,
+       "tiro": 0.486,
+       "arco": 0.393,
+       "arco2": 0.09,
+       "gol": 0.223
+      },
+      {
+       "nombre": "Jayden Bogle",
+       "partidos": 15,
+       "min": 90,
+       "tiro": 0.649,
+       "arco": 0.317,
+       "arco2": 0.057,
+       "gol": 0.134
+      },
+      {
+       "nombre": "Ao Tanaka",
+       "partidos": 15,
+       "min": 68,
+       "tiro": 0.549,
+       "arco": 0.162,
+       "arco2": 0.014,
+       "gol": 0
+      },
+      {
+       "nombre": "Joe Rodon",
+       "partidos": 5,
+       "min": 58,
+       "tiro": 0.224,
+       "arco": 0.119,
+       "arco2": 0.007,
+       "gol": 0
+      },
+      {
+       "nombre": "Tarik Muharemovic",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.378,
+       "arco": 0.112,
+       "arco2": 0.007,
+       "gol": 0
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.435
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.731
+     },
+     "marcador": {
+      "l": 1,
+      "v": 1,
+      "p": 0.127
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.705
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.258
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.748
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.504
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.786
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.189
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.779
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.12
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.795
+      },
+      "exacto": {
+       "valor": 7,
+       "p": 0.128
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 22.5,
+       "p": 0.705
+      },
+      "exacto": {
+       "valor": 25,
+       "p": 0.061
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.744
+      },
+      "exacto": {
+       "valor": 24,
+       "p": 0.064
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Doble oportunidad",
+      "lado": "local",
+      "stat": "resultado",
+      "op": "gana_o_empata",
+      "linea": null,
+      "p": 0.704,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Menos de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 2.5,
+      "p": 0.553,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.705,
+      "nivel": "media"
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 3.5,
+      "p": 0.765,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "no",
+      "linea": null,
+      "p": 0.504,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.786,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 6.5,
+      "p": 0.779,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 5.5,
+      "p": 0.795,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 22.5,
+      "p": 0.705,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "local",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.748,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.768,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.807,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.891,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.712,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.869,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.859,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Dominic Calvert-Lewin",
+      "linea": 0.5,
+      "p": 0.545,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Nicolas Jackson",
+      "linea": 0.5,
+      "p": 0.48,
+      "nivel": "baja"
+     }
+    ]
+   }
+  },
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401879197",
+   "fecha": "2026-12-26T15:00Z",
+   "estadio": "Hill Dickinson Stadium",
+   "local": {
+    "nombre": "Everton",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Liam Delap fires Nottingham Forest past Everton to move clear of relegation danger",
+      "fecha": "2026-12-20T16:19:25Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879198",
+      "alerta": false
+     },
+     {
+      "titulo": "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
+      "fecha": "2026-12-17T22:59:25Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+      "alerta": false
+     },
+     {
+      "titulo": "Everton end Fleetwood's fairytale run to reach Carabao Cup semifinals",
+      "fecha": "2026-12-17T22:00:43Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401932186",
+      "alerta": false
+     },
+     {
+      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
+      "fecha": "2026-12-17T07:51:49Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 14,
+     "pts": 18,
+     "forma": null
+    }
+   },
+   "visita": {
+    "nombre": "Sunderland",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
+      "fecha": "2026-12-22T07:27:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Kevin Danso snatches a late point for Sunderland against Crystal Palace",
+      "fecha": "2026-12-20T16:15:05Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878738",
+      "alerta": false
+     },
+     {
+      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
+      "fecha": "2026-12-17T07:51:49Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
+      "alerta": false
+     },
+     {
+      "titulo": "Timber sends Palace into Carabao Cup semis with win over Sunderland",
+      "fecha": "2026-12-16T21:34:07Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401932163",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 16,
+     "pts": 14,
+     "forma": null
+    }
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      1.705,
+      1.019
+     ],
+     "tiros": [
+      17.03,
+      12.634
+     ],
+     "corners": [
+      6.377,
+      3.591
+     ],
+     "arco": [
+      4.992,
+      3.532
+     ],
+     "faltas": [
+      9.554,
+      12.173
+     ],
+     "tarjetas": [
+      1.969,
+      2.086
+     ]
+    },
+    "resultado": {
+     "local": 0.535,
+     "empate": 0.24,
+     "visita": 0.226
+    },
+    "marcadores": [
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.114
+     },
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.112
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.097
+     },
+     {
+      "l": 2,
+      "v": 0,
+      "p": 0.095
+     },
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.067
+     },
+     {
+      "l": 0,
+      "v": 0,
+      "p": 0.066
+     },
+     {
+      "l": 1,
+      "v": 2,
+      "p": 0.058
+     },
+     {
+      "l": 3,
+      "v": 1,
+      "p": 0.055
+     }
+    ],
+    "ambos": 0.523,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.7937115104683352,
+      "media": 2.7239110716279558
+     },
+     "corners": {
+      "min": 6,
+      "max": 13,
+      "prob": 0.7516261820159099,
+      "media": 9.967809311261702
+     },
+     "arco": {
+      "min": 5,
+      "max": 11,
+      "prob": 0.7329150360460455,
+      "media": 8.524319657500307
+     },
+     "tiros": {
+      "min": 22,
+      "max": 36,
+      "prob": 0.7088425498240144,
+      "media": 29.65019038791353
+     },
+     "faltas": {
+      "min": 16,
+      "max": 27,
+      "prob": 0.7046426302428543,
+      "media": 21.727391968107387
+     },
+     "tarjetas": {
+      "min": 2,
+      "max": 6,
+      "prob": 0.7853970007567102,
+      "media": 4.054323748387072
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.934
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.756
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.512
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.291
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.141
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.818
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.508
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.244
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.639
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.271
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.084
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.747
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.639
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.525
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.413
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.311
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.86
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.742
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.598
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.477
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.295
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.163
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.721
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.599
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.473
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.355
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.254
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.859
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.717
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.548
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.383
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.673
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.465
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.284
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.155
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.978
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.952
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.907
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.842
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.756
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.653
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.561
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.424
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.3
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.199
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.124
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.762
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.572
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.381
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.227
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.122
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.857
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.582
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.315
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.872
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.613
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.346
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "Iliman Ndiaye",
+       "partidos": 2,
+       "min": 90,
+       "tiro": 0.743,
+       "arco": 0.639,
+       "arco2": 0.271,
+       "gol": 0
+      },
+      {
+       "nombre": "Thierno Barry",
+       "partidos": 16,
+       "min": 83,
+       "tiro": 0.876,
+       "arco": 0.53,
+       "arco2": 0.175,
+       "gol": 0.402
+      },
+      {
+       "nombre": "Kiernan Dewsbury-Hall",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.841,
+       "arco": 0.474,
+       "arco2": 0.136,
+       "gol": 0.262
+      },
+      {
+       "nombre": "Tyler Dibling",
+       "partidos": 8,
+       "min": 75,
+       "tiro": 0.731,
+       "arco": 0.301,
+       "arco2": 0.051,
+       "gol": 0.179
+      },
+      {
+       "nombre": "Jarrad Branthwaite",
+       "partidos": 15,
+       "min": 90,
+       "tiro": 0.374,
+       "arco": 0.171,
+       "arco2": 0.015,
+       "gol": 0
+      },
+      {
+       "nombre": "Tyrique George",
+       "partidos": 16,
+       "min": 45,
+       "tiro": 0.5,
+       "arco": 0.167,
+       "arco2": 0.015,
+       "gol": 0.059
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Enzo Le Fée",
+       "partidos": 12,
+       "min": 79,
+       "tiro": 0.665,
+       "arco": 0.28,
+       "arco2": 0.043,
+       "gol": 0.213
+      },
+      {
+       "nombre": "Jules Ahoka",
+       "partidos": 8,
+       "min": 90,
+       "tiro": 0.598,
+       "arco": 0.262,
+       "arco2": 0.038,
+       "gol": 0
+      },
+      {
+       "nombre": "Nordi Mukiele",
+       "partidos": 14,
+       "min": 90,
+       "tiro": 0.541,
+       "arco": 0.253,
+       "arco2": 0.035,
+       "gol": 0.068
+      },
+      {
+       "nombre": "Wilson Isidor",
+       "partidos": 13,
+       "min": 45,
+       "tiro": 0.626,
+       "arco": 0.218,
+       "arco2": 0.026,
+       "gol": 0.193
+      },
+      {
+       "nombre": "Nilson Angulo",
+       "partidos": 15,
+       "min": 60,
+       "tiro": 0.354,
+       "arco": 0.216,
+       "arco2": 0.025,
+       "gol": 0.068
+      },
+      {
+       "nombre": "Kevin Danso",
+       "partidos": 9,
+       "min": 90,
+       "tiro": 0.253,
+       "arco": 0.136,
+       "arco2": 0.01,
+       "gol": 0.101
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.535
+     },
+     "doble": {
+      "texto": "local o empate",
+      "p": 0.774
+     },
+     "marcador": {
+      "l": 1,
+      "v": 1,
+      "p": 0.114
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.756
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.243
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.818
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.523
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.762
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.191
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.747
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.114
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.721
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.126
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 25.5,
+       "p": 0.706
+      },
+      "exacto": {
+       "valor": 28,
+       "p": 0.056
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.759
+      },
+      "exacto": {
+       "valor": 21,
+       "p": 0.07
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Doble oportunidad",
+      "lado": "local",
+      "stat": "resultado",
+      "op": "gana_o_empata",
+      "linea": null,
+      "p": 0.774,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Más de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.512,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.756,
+      "nivel": "media"
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 3.5,
+      "p": 0.709,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "si",
+      "linea": null,
+      "p": 0.523,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.762,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 7.5,
+      "p": 0.747,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 6.5,
+      "p": 0.721,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 25.5,
+      "p": 0.706,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "local",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.818,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 4.5,
+      "p": 0.742,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.717,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.857,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.862,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.856,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.872,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Iliman Ndiaye",
+      "linea": 0.5,
+      "p": 0.639,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Thierno Barry",
+      "linea": 0.5,
+      "p": 0.53,
+      "nivel": "baja"
+     }
+    ]
+   }
+  },
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401878734",
+   "fecha": "2026-12-26T15:00Z",
+   "estadio": "Craven Cottage",
+   "local": {
+    "nombre": "Fulham",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+      "fecha": "2026-12-22T21:21:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Calvert-Lewin leads Leeds past 10-man Fulham",
+      "fecha": "2026-12-19T17:20:21Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879201",
+      "alerta": false
+     },
+     {
+      "titulo": "USMNT's Antonee Robinson sent off in Fulham defeat to Leeds",
+      "fecha": "2026-12-19T17:35:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds",
+      "alerta": false
+     },
+     {
+      "titulo": "U.S. legend Ream retires from game as 'dream comes to an end'",
+      "fecha": "2026-12-14T02:06:19Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50776080/united-states-legend-tim-ream-retires",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 17,
+     "pts": 13,
+     "forma": null
+    }
+   },
+   "visita": {
+    "nombre": "Brighton & Hove Albion",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Brighton 4-0 Ipswich: Seagulls go third with dominant win -- as it happened",
+      "fecha": "2026-12-20T16:06:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50836729/brighton-hove-albion-ipswich-town-live-premier-league-updates",
+      "alerta": false
+     },
+     {
+      "titulo": "Diego Gómez brace helps Brighton thrash Ipswich, go third in Premier League",
+      "fecha": "2026-12-20T16:01:35Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878739",
+      "alerta": false
+     },
+     {
+      "titulo": "Rio Ferdinand's son Tate named on Brighton bench for first time",
+      "fecha": "2026-12-18T09:50:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816672/rio-ferdinand-tate-brighton-debut",
+      "alerta": false
+     },
+     {
+      "titulo": "Brighton scrape through in Conference League after Panathinaikos draw\n",
+      "fecha": "2026-12-17T22:26:39Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401915616",
+      "alerta": false
+     }
+    ],
+    "tabla": null
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      0.989,
+      1.328
+     ],
+     "tiros": [
+      13.817,
+      14.807
+     ],
+     "corners": [
+      4.86,
+      4.191
+     ],
+     "arco": [
+      4.571,
+      4.395
+     ],
+     "faltas": [
+      11.376,
+      12.742
+     ],
+     "tarjetas": [
+      2.076,
+      2.215
+     ]
+    },
+    "resultado": {
+     "local": 0.278,
+     "empate": 0.277,
+     "visita": 0.444
+    },
+    "marcadores": [
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.131
+     },
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.129
+     },
+     {
+      "l": 0,
+      "v": 0,
+      "p": 0.099
+     },
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.098
+     },
+     {
+      "l": 0,
+      "v": 2,
+      "p": 0.087
+     },
+     {
+      "l": 1,
+      "v": 2,
+      "p": 0.086
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.064
+     },
+     {
+      "l": 2,
+      "v": 0,
+      "p": 0.048
+     }
+    ],
+    "ambos": 0.461,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.8156932944045181,
+      "media": 2.3163639537997356
+     },
+     "corners": {
+      "min": 6,
+      "max": 12,
+      "prob": 0.7119684142863225,
+      "media": 9.050316267996367
+     },
+     "arco": {
+      "min": 6,
+      "max": 12,
+      "prob": 0.7129998596299847,
+      "media": 8.966014794659364
+     },
+     "tiros": {
+      "min": 21,
+      "max": 35,
+      "prob": 0.7211067384302937,
+      "media": 28.6161779874459
+     },
+     "faltas": {
+      "min": 17,
+      "max": 29,
+      "prob": 0.7089708625718159,
+      "media": 24.11779881250386
+     },
+     "tarjetas": {
+      "min": 2,
+      "max": 6,
+      "prob": 0.7739965453201387,
+      "media": 4.291368770672788
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.901
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.673
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.408
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.204
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.086
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.628
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.26
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.078
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.735
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.383
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.149
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.658
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.537
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.418
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.311
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.22
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.699
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.526
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.361
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.592
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.406
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.252
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.762
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.649
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.527
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.408
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.301
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.819
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.656
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.475
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.313
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.799
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.627
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.444
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.284
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.97
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.937
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.883
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.806
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.709
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.599
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.706
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.581
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.452
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.332
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.231
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.794
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.615
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.426
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.265
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.148
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.871
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.611
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.344
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.888
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.645
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.38
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "Rodrigo Muniz",
+       "partidos": 14,
+       "min": 83,
+       "tiro": 0.812,
+       "arco": 0.511,
+       "arco2": 0.161,
+       "gol": 0.375
+      },
+      {
+       "nombre": "Oscar Bobb",
+       "partidos": 11,
+       "min": 68,
+       "tiro": 0.598,
+       "arco": 0.289,
+       "arco2": 0.047,
+       "gol": 0.08
+      },
+      {
+       "nombre": "Kevin",
+       "partidos": 8,
+       "min": 37,
+       "tiro": 0.468,
+       "arco": 0.271,
+       "arco2": 0.04,
+       "gol": 0
+      },
+      {
+       "nombre": "César Palacios",
+       "partidos": 13,
+       "min": 45,
+       "tiro": 0.483,
+       "arco": 0.152,
+       "arco2": 0.012,
+       "gol": 0.078
+      },
+      {
+       "nombre": "Ryan Sessegnon",
+       "partidos": 10,
+       "min": 23,
+       "tiro": 0.281,
+       "arco": 0.139,
+       "arco2": 0.01,
+       "gol": 0.043
+      },
+      {
+       "nombre": "Alex Iwobi",
+       "partidos": 16,
+       "min": 53,
+       "tiro": 0.425,
+       "arco": 0.136,
+       "arco2": 0.01,
+       "gol": 0.042
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Jack Hinshelwood",
+       "partidos": 10,
+       "min": 53,
+       "tiro": 0.782,
+       "arco": 0.447,
+       "arco2": 0.119,
+       "gol": 0.318
+      },
+      {
+       "nombre": "Diego Gómez",
+       "partidos": 16,
+       "min": 68,
+       "tiro": 0.828,
+       "arco": 0.43,
+       "arco2": 0.11,
+       "gol": 0.203
+      },
+      {
+       "nombre": "Charalambos Kostoulas",
+       "partidos": 16,
+       "min": 53,
+       "tiro": 0.717,
+       "arco": 0.396,
+       "arco2": 0.092,
+       "gol": 0.196
+      },
+      {
+       "nombre": "Pascal Gross",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.684,
+       "arco": 0.337,
+       "arco2": 0.065,
+       "gol": 0.312
+      },
+      {
+       "nombre": "Georginio Rutter",
+       "partidos": 13,
+       "min": 37,
+       "tiro": 0.591,
+       "arco": 0.281,
+       "arco2": 0.044,
+       "gol": 0
+      },
+      {
+       "nombre": "Yasin Ayari",
+       "partidos": 15,
+       "min": 45,
+       "tiro": 0.61,
+       "arco": 0.27,
+       "arco2": 0.04,
+       "gol": 0.122
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.444
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.723
+     },
+     "marcador": {
+      "l": 0,
+      "v": 1,
+      "p": 0.131
+     },
+     "goles": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.901
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.265
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.735
+      }
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.539
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.794
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.189
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.77
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.121
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.762
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.122
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 24.5,
+       "p": 0.709
+      },
+      "exacto": {
+       "valor": 27,
+       "p": 0.057
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.706
+      },
+      "exacto": {
+       "valor": 23,
+       "p": 0.065
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Doble oportunidad",
+      "lado": "visita",
+      "stat": "resultado",
+      "op": "gana_o_empata",
+      "linea": null,
+      "p": 0.722,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Menos de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 2.5,
+      "p": 0.592,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.901,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 3.5,
+      "p": 0.796,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "no",
+      "linea": null,
+      "p": 0.539,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.794,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 6.5,
+      "p": 0.77,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 6.5,
+      "p": 0.762,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 24.5,
+      "p": 0.709,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.848,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.819,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.871,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "visita",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.735,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.774,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.799,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.888,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Rodrigo Muniz",
+      "linea": 0.5,
+      "p": 0.511,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Jack Hinshelwood",
+      "linea": 0.5,
+      "p": 0.447,
+      "nivel": "baja"
+     }
+    ]
+   }
+  },
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401879196",
+   "fecha": "2026-12-26T15:00Z",
+   "estadio": "Portman Road",
+   "local": {
+    "nombre": "Ipswich Town",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "England assistant coach Anthony Barry in talks over Ipswich vacancy",
+      "fecha": "2026-12-22T19:38:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50860700/england-assistant-coach-anthony-barry-talks-ipswich",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
+      "fecha": "2026-12-20T20:16:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+      "alerta": true
+     },
+     {
+      "titulo": "Unwanted Premier League record broken for games without a clean sheet",
+      "fecha": "2026-12-20T20:18:16Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50838835/ipswich-premier-league-record-clean-sheet",
+      "alerta": false
+     },
+     {
+      "titulo": "Brighton 4-0 Ipswich: Seagulls go third with dominant win -- as it happened",
+      "fecha": "2026-12-20T16:06:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50836729/brighton-hove-albion-ipswich-town-live-premier-league-updates",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 19,
+     "pts": 12,
+     "forma": null
+    }
+   },
+   "visita": {
+    "nombre": "Brentford",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Yoane Wissa's attempt to prod Brentford fans backfires spectacularly",
+      "fecha": "2026-12-19T15:32:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50827240/yoane-wissa-brentford-newcastle",
+      "alerta": true
+     },
+     {
+      "titulo": "Ten-man Brentford thumped at home by Newcastle",
+      "fecha": "2026-12-19T14:37:40Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879203",
+      "alerta": false
+     },
+     {
+      "titulo": "Brentford climb into Premier League top four after 2-0 win over Fulham",
+      "fecha": "2026-12-12T17:07:01Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879206",
+      "alerta": false
+     },
+     {
+      "titulo": "Ogden: Man City face 'mountain to climb' after commission report",
+      "fecha": "2026-12-06T17:29:40Z",
+      "url": "https://www.espn.com/video/clip/_/id/50703570/man-city-face-mountain-climb-commission-report",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 6,
+     "pts": 25,
+     "forma": null
+    }
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      1.183,
+      1.742
+     ],
+     "tiros": [
+      14.668,
+      13.971
+     ],
+     "corners": [
+      3.873,
+      4.368
+     ],
+     "arco": [
+      4.6,
+      4.427
+     ],
+     "faltas": [
+      11.109,
+      12.237
+     ],
+     "tarjetas": [
+      2.082,
+      2.061
+     ]
+    },
+    "resultado": {
+     "local": 0.259,
+     "empate": 0.236,
+     "visita": 0.505
+    },
+    "marcadores": [
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.111
+     },
+     {
+      "l": 1,
+      "v": 2,
+      "p": 0.096
+     },
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.093
+     },
+     {
+      "l": 0,
+      "v": 2,
+      "p": 0.081
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.065
+     },
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.063
+     },
+     {
+      "l": 2,
+      "v": 2,
+      "p": 0.057
+     },
+     {
+      "l": 1,
+      "v": 3,
+      "p": 0.056
+     }
+    ],
+    "ambos": 0.572,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.774020233198252,
+      "media": 2.9251691453990927
+     },
+     "corners": {
+      "min": 5,
+      "max": 11,
+      "prob": 0.7420304590536699,
+      "media": 8.241420467226462
+     },
+     "arco": {
+      "min": 6,
+      "max": 12,
+      "prob": 0.7122765482676443,
+      "media": 9.027553891077662
+     },
+     "tiros": {
+      "min": 21,
+      "max": 35,
+      "prob": 0.7209360312095593,
+      "media": 28.631845640218106
+     },
+     "faltas": {
+      "min": 17,
+      "max": 29,
+      "prob": 0.7202656333718487,
+      "media": 23.345247788055005
+     },
+     "tarjetas": {
+      "min": 2,
+      "max": 6,
+      "prob": 0.7817427515346992,
+      "media": 4.14322991894071
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.946
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.789
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.56
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.336
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.172
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.694
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.331
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.117
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.825
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.52
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.254
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.565
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.438
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.322
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.225
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.15
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.533
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.347
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.203
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.623
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.439
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.28
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.768
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.656
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.534
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.415
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.308
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.822
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.66
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.481
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.318
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.803
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.632
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.45
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.289
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.97
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.937
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.883
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.807
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.71
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.6
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.663
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.532
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.402
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.287
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.193
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.775
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.589
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.398
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.241
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.131
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.872
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.612
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.345
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.869
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.607
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.34
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "Zian Flemming",
+       "partidos": 14,
+       "min": 37,
+       "tiro": 0.643,
+       "arco": 0.422,
+       "arco2": 0.105,
+       "gol": 0.169
+      },
+      {
+       "nombre": "Julio Enciso",
+       "partidos": 16,
+       "min": 68,
+       "tiro": 0.849,
+       "arco": 0.407,
+       "arco2": 0.097,
+       "gol": 0.103
+      },
+      {
+       "nombre": "Jaden Philogene",
+       "partidos": 8,
+       "min": 51,
+       "tiro": 0.424,
+       "arco": 0.308,
+       "arco2": 0.053,
+       "gol": 0
+      },
+      {
+       "nombre": "Florentino",
+       "partidos": 13,
+       "min": 75,
+       "tiro": 0.218,
+       "arco": 0.218,
+       "arco2": 0.026,
+       "gol": 0.199
+      },
+      {
+       "nombre": "Leif Davis",
+       "partidos": 16,
+       "min": 83,
+       "tiro": 0.432,
+       "arco": 0.16,
+       "arco2": 0.014,
+       "gol": 0.162
+      },
+      {
+       "nombre": "Emersonn",
+       "partidos": 15,
+       "min": 45,
+       "tiro": 0.529,
+       "arco": 0.157,
+       "arco2": 0.013,
+       "gol": 0.13
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Jaidon Anthony",
+       "partidos": 15,
+       "min": 83,
+       "tiro": 0.852,
+       "arco": 0.41,
+       "arco2": 0.099,
+       "gol": 0.176
+      },
+      {
+       "nombre": "Igor Thiago",
+       "partidos": 13,
+       "min": 83,
+       "tiro": 0.764,
+       "arco": 0.303,
+       "arco2": 0.051,
+       "gol": 0.203
+      },
+      {
+       "nombre": "Keane Lewis-Potter",
+       "partidos": 16,
+       "min": 68,
+       "tiro": 0.727,
+       "arco": 0.277,
+       "arco2": 0.043,
+       "gol": 0.258
+      },
+      {
+       "nombre": "Callum Wilson",
+       "partidos": 9,
+       "min": 35,
+       "tiro": 0.464,
+       "arco": 0.209,
+       "arco2": 0.023,
+       "gol": 0.205
+      },
+      {
+       "nombre": "Dango Ouattara",
+       "partidos": 16,
+       "min": 75,
+       "tiro": 0.653,
+       "arco": 0.2,
+       "arco2": 0.021,
+       "gol": 0.218
+      },
+      {
+       "nombre": "Mikkel Damsgaard",
+       "partidos": 14,
+       "min": 68,
+       "tiro": 0.464,
+       "arco": 0.17,
+       "arco2": 0.015,
+       "gol": 0
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "visita",
+      "p": 0.505
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.764
+     },
+     "marcador": {
+      "l": 1,
+      "v": 1,
+      "p": 0.111
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.789
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.23
+      }
+     },
+     "golesLocal": {
+      "seguro": null
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.825
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.572
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.775
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.19
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.804
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.127
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.768
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.121
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 24.5,
+       "p": 0.71
+      },
+      "exacto": {
+       "valor": 27,
+       "p": 0.057
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 19.5,
+       "p": 0.725
+      },
+      "exacto": {
+       "valor": 22,
+       "p": 0.066
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Doble oportunidad",
+      "lado": "visita",
+      "stat": "resultado",
+      "op": "gana_o_empata",
+      "linea": null,
+      "p": 0.741,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Más de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.56,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.789,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 4.5,
+      "p": 0.828,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "si",
+      "linea": null,
+      "p": 0.572,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.775,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 5.5,
+      "p": 0.804,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 6.5,
+      "p": 0.768,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 24.5,
+      "p": 0.71,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.729,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.822,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.872,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "visita",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.825,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.796,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.803,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.869,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Zian Flemming",
+      "linea": 0.5,
+      "p": 0.422,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Jaidon Anthony",
+      "linea": 0.5,
+      "p": 0.41,
+      "nivel": "baja"
+     }
+    ]
+   }
+  },
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401878731",
+   "fecha": "2026-12-26T15:00Z",
+   "estadio": "Tottenham Hotspur Stadium",
+   "local": {
+    "nombre": "Tottenham Hotspur",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "De Zerbi: 'Nothing is decided' about Richarlison, January transfers",
+      "fecha": "2026-12-22T19:37:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50860279/roberto-de-zerbi-decided-richarlison-transfers",
+      "alerta": false
+     },
+     {
+      "titulo": "Richarlison verbally agrees Trabzonspor move from Tottenham - sources",
+      "fecha": "2026-12-22T19:05:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+      "fecha": "2026-12-21T15:28:20Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+      "alerta": false
+     },
+     {
+      "titulo": "Tottenham will be successful under Roberto De Zerbi - Andy Robertson",
+      "fecha": "2026-12-20T12:59:26Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50836908/andy-robertson-tottenham-hotspur-successful",
+      "alerta": false
+     },
+     {
+      "titulo": "Cody Gakpo's silky double lifts Liverpool over Spurs",
+      "fecha": "2026-12-19T22:10:22Z",
+      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
+      "alerta": false
+     }
+    ],
+    "tabla": null
+   },
+   "visita": {
+    "nombre": "AFC Bournemouth",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Alex Scott head injury not a 'big concern' - Bournemouth boss",
+      "fecha": "2026-12-19T19:03:15Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50828972/alex-scott-injury-bournemouth-marco-rose",
+      "alerta": true
+     },
+     {
+      "titulo": "Late Sakamoto equaliser sees Bournemouth's winless run go on",
+      "fecha": "2026-12-19T17:10:45Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878740",
+      "alerta": false
+     },
+     {
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-17T13:19:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "alerta": false
+     },
+     {
+      "titulo": "Iraola: Victor Munoz made the difference in EFL Cup quarterfinal",
+      "fecha": "2026-12-16T23:42:55Z",
+      "url": "https://www.espn.com/video/clip/_/id/50803550/victor-munoz-made-difference-efl-cup-quarterfinal",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 11,
+     "pts": 23,
+     "forma": null
+    }
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      1.739,
+      1.127
+     ],
+     "tiros": [
+      13.963,
+      11.698
+     ],
+     "corners": [
+      5.667,
+      4.057
+     ],
+     "arco": [
+      4.776,
+      3.791
+     ],
+     "faltas": [
+      13.093,
+      13.399
+     ],
+     "tarjetas": [
+      1.864,
+      2.315
+     ]
+    },
+    "resultado": {
+     "local": 0.517,
+     "empate": 0.237,
+     "visita": 0.246
+    },
+    "marcadores": [
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.112
+     },
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.099
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.097
+     },
+     {
+      "l": 2,
+      "v": 0,
+      "p": 0.086
+     },
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.064
+     },
+     {
+      "l": 1,
+      "v": 2,
+      "p": 0.063
+     },
+     {
+      "l": 0,
+      "v": 0,
+      "p": 0.057
+     },
+     {
+      "l": 3,
+      "v": 1,
+      "p": 0.056
+     }
+    ],
+    "ambos": 0.557,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.780358741149104,
+      "media": 2.8656996824700323
+     },
+     "corners": {
+      "min": 6,
+      "max": 13,
+      "prob": 0.7580713465917394,
+      "media": 9.723588848103605
+     },
+     "arco": {
+      "min": 5,
+      "max": 11,
+      "prob": 0.73128846554804,
+      "media": 8.566102179869986
+     },
+     "tiros": {
+      "min": 18,
+      "max": 31,
+      "prob": 0.7237273241461422,
+      "media": 25.660261130482677
+     },
+     "faltas": {
+      "min": 19,
+      "max": 32,
+      "prob": 0.71389520011398,
+      "media": 26.49081471012066
+     },
+     "tarjetas": {
+      "min": 2,
+      "max": 6,
+      "prob": 0.7800856131079997,
+      "media": 4.178428436342193
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.943
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.78
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.546
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.323
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.163
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.824
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.519
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.253
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.676
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.311
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.105
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.725
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.613
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.497
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.385
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.286
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.798
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.652
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.492
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.568
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.382
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.231
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.725
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.604
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.478
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.36
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.258
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.84
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.687
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.511
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.347
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.716
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.517
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.332
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.191
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.932
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.87
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.781
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.671
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.548
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.426
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.815
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.714
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.597
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.476
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.361
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.779
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.595
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.405
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.247
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.135
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.842
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.553
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.287
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.898
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.668
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.407
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "James Maddison",
+       "partidos": 11,
+       "min": 75,
+       "tiro": 0.773,
+       "arco": 0.482,
+       "arco2": 0.141,
+       "gol": 0.452
+      },
+      {
+       "nombre": "Dominic Solanke",
+       "partidos": 15,
+       "min": 83,
+       "tiro": 0.807,
+       "arco": 0.476,
+       "arco2": 0.138,
+       "gol": 0.194
+      },
+      {
+       "nombre": "Luca Williams-Barnett",
+       "partidos": 7,
+       "min": 45,
+       "tiro": 0.516,
+       "arco": 0.332,
+       "arco2": 0.062,
+       "gol": 0.137
+      },
+      {
+       "nombre": "Sávio",
+       "partidos": 5,
+       "min": 72,
+       "tiro": 0.684,
+       "arco": 0.319,
+       "arco2": 0.057,
+       "gol": 0
+      },
+      {
+       "nombre": "Mohammed Kudus",
+       "partidos": 15,
+       "min": 83,
+       "tiro": 0.765,
+       "arco": 0.26,
+       "arco2": 0.037,
+       "gol": 0.104
+      },
+      {
+       "nombre": "Conor Gallagher",
+       "partidos": 11,
+       "min": 45,
+       "tiro": 0.441,
+       "arco": 0.208,
+       "arco2": 0.023,
+       "gol": 0.101
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Marcus Tavernier",
+       "partidos": 16,
+       "min": 68,
+       "tiro": 0.672,
+       "arco": 0.491,
+       "arco2": 0.147,
+       "gol": 0.254
+      },
+      {
+       "nombre": "Justin Kluivert",
+       "partidos": 13,
+       "min": 83,
+       "tiro": 0.777,
+       "arco": 0.47,
+       "arco2": 0.133,
+       "gol": 0.221
+      },
+      {
+       "nombre": "Evanilson",
+       "partidos": 16,
+       "min": 75,
+       "tiro": 0.743,
+       "arco": 0.332,
+       "arco2": 0.062,
+       "gol": 0.272
+      },
+      {
+       "nombre": "Rayan",
+       "partidos": 16,
+       "min": 53,
+       "tiro": 0.705,
+       "arco": 0.322,
+       "arco2": 0.058,
+       "gol": 0.039
+      },
+      {
+       "nombre": "Amine Adli",
+       "partidos": 8,
+       "min": 37,
+       "tiro": 0.519,
+       "arco": 0.216,
+       "arco2": 0.025,
+       "gol": 0.111
+      },
+      {
+       "nombre": "Junior Kroupi",
+       "partidos": 9,
+       "min": 22,
+       "tiro": 0.437,
+       "arco": 0.199,
+       "arco2": 0.021,
+       "gol": 0
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.517
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.763
+     },
+     "marcador": {
+      "l": 1,
+      "v": 1,
+      "p": 0.112
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.78
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.234
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.824
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.557
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.779
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.19
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.725
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.116
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 6.5,
+       "p": 0.725
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.125
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 21.5,
+       "p": 0.728
+      },
+      "exacto": {
+       "valor": 25,
+       "p": 0.062
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 22.5,
+       "p": 0.714
+      },
+      "exacto": {
+       "valor": 25,
+       "p": 0.061
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Doble oportunidad",
+      "lado": "local",
+      "stat": "resultado",
+      "op": "gana_o_empata",
+      "linea": null,
+      "p": 0.754,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Más de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.546,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.78,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 4.5,
+      "p": 0.837,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "si",
+      "linea": null,
+      "p": 0.557,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.779,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 7.5,
+      "p": 0.725,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 6.5,
+      "p": 0.725,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 21.5,
+      "p": 0.728,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "local",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.824,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.798,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.84,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.842,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.756,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.716,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.898,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Marcus Tavernier",
+      "linea": 0.5,
+      "p": 0.491,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "James Maddison",
+      "linea": 0.5,
+      "p": 0.482,
+      "nivel": "baja"
+     }
+    ]
+   }
+  },
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401878733",
+   "fecha": "2026-12-26T17:30Z",
+   "estadio": "The MKM Stadium",
+   "local": {
+    "nombre": "Hull City",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Leboeuf: Maresca is to blame for Donnarumma's mistakes",
+      "fecha": "2026-12-19T23:01:55Z",
+      "url": "https://www.espn.com/video/clip/_/id/50831421/maresca-blame-donnarumma-mistakes",
+      "alerta": false
+     },
+     {
+      "titulo": "Haaland strikes twice, Man City edge past Hull",
+      "fecha": "2026-12-19T17:14:57Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879199",
+      "alerta": false
+     },
+     {
+      "titulo": "Erling Haaland scores twice to beat Hull, Man City put pressure on leaders Arsenal",
+      "fecha": "2026-12-19T18:54:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50827833/erling-haaland-man-city-hull-arsenal",
+      "alerta": false
+     },
+     {
+      "titulo": "Hull in the Champions League? No possession, no problem -- how they're defying odds",
+      "fecha": "2026-12-15T11:57:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 9,
+     "pts": 24,
+     "forma": null
+    }
+   },
+   "visita": {
+    "nombre": "Liverpool",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+      "fecha": "2026-12-21T15:28:20Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+      "alerta": false
+     },
+     {
+      "titulo": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
+      "fecha": "2026-12-21T12:00:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+      "fecha": "2026-12-20T14:28:20Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+      "alerta": false
+     },
+     {
+      "titulo": "Cody Gakpo's silky double lifts Liverpool over Spurs",
+      "fecha": "2026-12-19T22:10:22Z",
+      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 4,
+     "pts": 29,
+     "forma": null
+    }
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      1.448,
+      1.018
+     ],
+     "tiros": [
+      12.351,
+      17.635
+     ],
+     "corners": [
+      4.399,
+      6.49
+     ],
+     "arco": [
+      4.478,
+      5.405
+     ],
+     "faltas": [
+      11.41,
+      12.776
+     ],
+     "tarjetas": [
+      2.46,
+      2.527
+     ]
+    },
+    "resultado": {
+     "local": 0.47,
+     "empate": 0.264,
+     "visita": 0.265
+    },
+    "marcadores": [
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.125
+     },
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.123
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.091
+     },
+     {
+      "l": 2,
+      "v": 0,
+      "p": 0.089
+     },
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.086
+     },
+     {
+      "l": 0,
+      "v": 0,
+      "p": 0.085
+     },
+     {
+      "l": 1,
+      "v": 2,
+      "p": 0.064
+     },
+     {
+      "l": 2,
+      "v": 2,
+      "p": 0.046
+     }
+    ],
+    "ambos": 0.489,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.8107314122559083,
+      "media": 2.4664082992042338
+     },
+     "corners": {
+      "min": 7,
+      "max": 14,
+      "prob": 0.7256729086999534,
+      "media": 10.888178864892566
+     },
+     "arco": {
+      "min": 6,
+      "max": 13,
+      "prob": 0.7540980830448204,
+      "media": 9.88311456371955
+     },
+     "tiros": {
+      "min": 22,
+      "max": 36,
+      "prob": 0.7050084916454974,
+      "media": 29.968677259076554
+     },
+     "faltas": {
+      "min": 17,
+      "max": 29,
+      "prob": 0.7076398384269769,
+      "media": 24.186249060047377
+     },
+     "tarjetas": {
+      "min": 3,
+      "max": 7,
+      "prob": 0.7281889718234154,
+      "media": 4.98728823178024
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.915
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.706
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.448
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.235
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.104
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.765
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.425
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.178
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.639
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.271
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.084
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.817
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.726
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.623
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.514
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.408
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.628
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.444
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.285
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.869
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.754
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.613
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.833
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.739
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.63
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.515
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.403
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.809
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.641
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.459
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.298
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.891
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.769
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.613
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.45
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.98
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.956
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.914
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.852
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.769
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.669
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.71
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.585
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.456
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.336
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.234
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.866
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.725
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.552
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.382
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.24
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.911
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.7
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.444
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.917
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.713
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.461
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "Mohamed Belloumi",
+       "partidos": 15,
+       "min": 45,
+       "tiro": 0.683,
+       "arco": 0.345,
+       "arco2": 0.068,
+       "gol": 0.164
+      },
+      {
+       "nombre": "Sorba Thomas",
+       "partidos": 11,
+       "min": 68,
+       "tiro": 0.548,
+       "arco": 0.303,
+       "arco2": 0.051,
+       "gol": 0.101
+      },
+      {
+       "nombre": "Nobel Mendy",
+       "partidos": 13,
+       "min": 90,
+       "tiro": 0.395,
+       "arco": 0.2,
+       "arco2": 0.021,
+       "gol": 0.079
+      },
+      {
+       "nombre": "Mohamed-Ali Cho",
+       "partidos": 12,
+       "min": 30,
+       "tiro": 0.363,
+       "arco": 0.181,
+       "arco2": 0.018,
+       "gol": 0.071
+      },
+      {
+       "nombre": "Regan Slater",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.446,
+       "arco": 0.166,
+       "arco2": 0.015,
+       "gol": 0.065
+      },
+      {
+       "nombre": "Semi Ajayi",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.322,
+       "arco": 0.122,
+       "arco2": 0.008,
+       "gol": 0.062
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Alexander Isak",
+       "partidos": 15,
+       "min": 68,
+       "tiro": 0.825,
+       "arco": 0.527,
+       "arco2": 0.173,
+       "gol": 0.288
+      },
+      {
+       "nombre": "Florian Wirtz",
+       "partidos": 16,
+       "min": 75,
+       "tiro": 0.811,
+       "arco": 0.45,
+       "arco2": 0.121,
+       "gol": 0.139
+      },
+      {
+       "nombre": "Dominik Szoboszlai",
+       "partidos": 14,
+       "min": 75,
+       "tiro": 0.82,
+       "arco": 0.445,
+       "arco2": 0.118,
+       "gol": 0.158
+      },
+      {
+       "nombre": "Víctor Muñoz",
+       "partidos": 15,
+       "min": 60,
+       "tiro": 0.65,
+       "arco": 0.321,
+       "arco2": 0.058,
+       "gol": 0.176
+      },
+      {
+       "nombre": "Cody Gakpo",
+       "partidos": 10,
+       "min": 53,
+       "tiro": 0.726,
+       "arco": 0.221,
+       "arco2": 0.026,
+       "gol": 0.16
+      },
+      {
+       "nombre": "Alexis Mac Allister",
+       "partidos": 15,
+       "min": 53,
+       "tiro": 0.625,
+       "arco": 0.218,
+       "arco2": 0.026,
+       "gol": 0.04
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.47
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.736
+     },
+     "marcador": {
+      "l": 1,
+      "v": 1,
+      "p": 0.125
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.706
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.258
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.765
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.511
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 3.5,
+       "p": 0.725
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.173
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 8.5,
+       "p": 0.726
+      },
+      "exacto": {
+       "valor": 10,
+       "p": 0.109
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.739
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.115
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 25.5,
+       "p": 0.721
+      },
+      "exacto": {
+       "valor": 29,
+       "p": 0.056
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.71
+      },
+      "exacto": {
+       "valor": 23,
+       "p": 0.065
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Doble oportunidad",
+      "lado": "local",
+      "stat": "resultado",
+      "op": "gana_o_empata",
+      "linea": null,
+      "p": 0.735,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Menos de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 2.5,
+      "p": 0.552,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.706,
+      "nivel": "media"
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 3.5,
+      "p": 0.765,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "no",
+      "linea": null,
+      "p": 0.511,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.725,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 8.5,
+      "p": 0.726,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 7.5,
+      "p": 0.739,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 25.5,
+      "p": 0.721,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "local",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.765,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.8,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.809,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.911,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 4.5,
+      "p": 0.754,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.769,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.713,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Alexander Isak",
+      "linea": 0.5,
+      "p": 0.527,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Florian Wirtz",
+      "linea": 0.5,
+      "p": 0.45,
+      "nivel": "baja"
+     }
+    ]
+   }
+  },
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401878732",
+   "fecha": "2026-12-26T20:00Z",
+   "estadio": "St. James' Park",
+   "local": {
+    "nombre": "Newcastle United",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Yoane Wissa's attempt to prod Brentford fans backfires spectacularly",
+      "fecha": "2026-12-19T15:32:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50827240/yoane-wissa-brentford-newcastle",
+      "alerta": true
+     },
+     {
+      "titulo": "Ten-man Brentford thumped at home by Newcastle",
+      "fecha": "2026-12-19T14:37:40Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879203",
+      "alerta": false
+     },
+     {
+      "titulo": "Newcastle plan to build new stadium and knock down St James' Park",
+      "fecha": "2026-12-16T13:09:53Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
+      "alerta": false
+     },
+     {
+      "titulo": "Newcastle should have been awarded penalty vs. Sunderland - panel",
+      "fecha": "2026-12-16T12:02:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797836/newcastle-penalty-sunderland-tyne-wear-derby-review-panel",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 8,
+     "pts": 25,
+     "forma": null
+    }
+   },
+   "visita": {
+    "nombre": "Manchester City",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "Report: Nico O'Reilly set to sign new Manchester City deal",
+      "fecha": "2026-12-22T19:16:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50860513/nico-oreilly-sign-new-manchester-city-deal-report",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2026-12-22T09:57:57Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City charges: Appeal hearing ends, club awaits verdict",
+      "fecha": "2026-12-22T12:22:53Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Are Premier League referees biased against certain teams? Data explains",
+      "fecha": "2026-12-22T08:07:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-22T07:26:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 2,
+     "pts": 31,
+     "forma": null
+    }
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      1.478,
+      1.392
+     ],
+     "tiros": [
+      12.135,
+      15.101
+     ],
+     "corners": [
+      5.418,
+      4.603
+     ],
+     "arco": [
+      3.501,
+      4.811
+     ],
+     "faltas": [
+      12.989,
+      12.058
+     ],
+     "tarjetas": [
+      2.719,
+      2.037
+     ]
+    },
+    "resultado": {
+     "local": 0.395,
+     "empate": 0.249,
+     "visita": 0.356
+    },
+    "marcadores": [
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.117
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.086
+     },
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.084
+     },
+     {
+      "l": 1,
+      "v": 2,
+      "p": 0.081
+     },
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.079
+     },
+     {
+      "l": 2,
+      "v": 0,
+      "p": 0.062
+     },
+     {
+      "l": 2,
+      "v": 2,
+      "p": 0.06
+     },
+     {
+      "l": 0,
+      "v": 0,
+      "p": 0.057
+     }
+    ],
+    "ambos": 0.58,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.7799090863113656,
+      "media": 2.870053936636584
+     },
+     "corners": {
+      "min": 6,
+      "max": 13,
+      "prob": 0.7499496158829235,
+      "media": 10.02098010800156
+     },
+     "arco": {
+      "min": 5,
+      "max": 11,
+      "prob": 0.7400799610332703,
+      "media": 8.311841140051511
+     },
+     "tiros": {
+      "min": 20,
+      "max": 33,
+      "prob": 0.704920601959738,
+      "media": 27.232564057700756
+     },
+     "faltas": {
+      "min": 18,
+      "max": 31,
+      "prob": 0.7330351198046711,
+      "media": 25.04724655531486
+     },
+     "tarjetas": {
+      "min": 2,
+      "max": 6,
+      "prob": 0.7379707936441025,
+      "media": 4.756049562219204
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.943
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.781
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.547
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.324
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.163
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.772
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.435
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.186
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.751
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.405
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.165
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.751
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.645
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.531
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.419
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.317
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.771
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.615
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.452
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.661
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.481
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.318
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.699
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.573
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.447
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.33
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.232
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.668
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.459
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.278
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.151
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.843
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.692
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.517
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.353
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.956
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.911
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.841
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.749
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.639
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.52
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.753
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.637
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.511
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.388
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.28
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.845
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.691
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.512
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.342
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.208
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.931
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.75
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.508
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.866
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.601
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.333
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "Harvey Barnes",
+       "partidos": 16,
+       "min": 83,
+       "tiro": 0.782,
+       "arco": 0.468,
+       "arco2": 0.132,
+       "gol": 0.399
+      },
+      {
+       "nombre": "Matias Fernandez-Pardo",
+       "partidos": 9,
+       "min": 53,
+       "tiro": 0.446,
+       "arco": 0.231,
+       "arco2": 0.029,
+       "gol": 0.286
+      },
+      {
+       "nombre": "Lewis Hall",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.359,
+       "arco": 0.183,
+       "arco2": 0.018,
+       "gol": 0.067
+      },
+      {
+       "nombre": "Jacob Ramsey",
+       "partidos": 11,
+       "min": 75,
+       "tiro": 0.529,
+       "arco": 0.172,
+       "arco2": 0.016,
+       "gol": 0.149
+      },
+      {
+       "nombre": "Anthony Elanga",
+       "partidos": 11,
+       "min": 30,
+       "tiro": 0.294,
+       "arco": 0.146,
+       "arco2": 0.011,
+       "gol": 0.103
+      },
+      {
+       "nombre": "Jacob Murphy",
+       "partidos": 15,
+       "min": 60,
+       "tiro": 0.458,
+       "arco": 0.132,
+       "arco2": 0.009,
+       "gol": 0.078
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Erling Haaland",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.908,
+       "arco": 0.677,
+       "arco2": 0.312,
+       "gol": 0.576
+      },
+      {
+       "nombre": "Iliman Ndiaye",
+       "partidos": 14,
+       "min": 53,
+       "tiro": 0.632,
+       "arco": 0.284,
+       "arco2": 0.045,
+       "gol": 0.051
+      },
+      {
+       "nombre": "Antoine Semenyo",
+       "partidos": 11,
+       "min": 53,
+       "tiro": 0.556,
+       "arco": 0.271,
+       "arco2": 0.041,
+       "gol": 0.12
+      },
+      {
+       "nombre": "Enzo Fernández",
+       "partidos": 14,
+       "min": 75,
+       "tiro": 0.696,
+       "arco": 0.267,
+       "arco2": 0.039,
+       "gol": 0.198
+      },
+      {
+       "nombre": "Rayan Cherki",
+       "partidos": 13,
+       "min": 37,
+       "tiro": 0.527,
+       "arco": 0.238,
+       "arco2": 0.031,
+       "gol": 0.214
+      },
+      {
+       "nombre": "Jérémy Doku",
+       "partidos": 12,
+       "min": 67,
+       "tiro": 0.571,
+       "arco": 0.232,
+       "arco2": 0.029,
+       "gol": 0.072
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.395
+     },
+     "doble": {
+      "texto": "local o visita (no hay empate)",
+      "p": 0.751
+     },
+     "marcador": {
+      "l": 1,
+      "v": 1,
+      "p": 0.117
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.781
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.234
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.772
+      }
+     },
+     "golesVisita": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.751
+      }
+     },
+     "ambos": {
+      "texto": "sí",
+      "p": 0.58
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.845
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.18
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.751
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.114
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.81
+      },
+      "exacto": {
+       "valor": 8,
+       "p": 0.127
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 22.5,
+       "p": 0.749
+      },
+      "exacto": {
+       "valor": 26,
+       "p": 0.06
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 20.5,
+       "p": 0.753
+      },
+      "exacto": {
+       "valor": 24,
+       "p": 0.063
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Doble oportunidad",
+      "lado": "local",
+      "stat": "resultado",
+      "op": "gana_o_empata",
+      "linea": null,
+      "p": 0.644,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Más de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.547,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.781,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 4.5,
+      "p": 0.837,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "si",
+      "linea": null,
+      "p": 0.58,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.845,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 7.5,
+      "p": 0.751,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 5.5,
+      "p": 0.81,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 22.5,
+      "p": 0.749,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "local",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.772,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.771,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.853,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.75,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "visita",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.751,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.822,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.843,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.866,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Erling Haaland",
+      "linea": 0.5,
+      "p": 0.677,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Harvey Barnes",
+      "linea": 0.5,
+      "p": 0.468,
+      "nivel": "baja"
+     }
+    ]
+   }
+  }
+ ]
 }
