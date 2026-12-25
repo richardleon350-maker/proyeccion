@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:59:45.286Z",
+ "actualizado": "2026-12-25T17:27:45.227Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -20,6 +20,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "fecha": "2026-12-24T18:06:09Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
@@ -29,12 +35,6 @@
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-24T08:57:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
@@ -70,7 +70,7 @@
     "noticias": [
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
+      "fecha": "2026-12-25T07:51:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
@@ -869,7 +869,7 @@
     "noticias": [
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
+      "fecha": "2026-12-25T07:51:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
@@ -918,13 +918,13 @@
     "noticias": [
      {
       "titulo": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
-      "fecha": "2026-12-24T07:34:00Z",
+      "fecha": "2026-12-25T07:51:48Z",
       "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
       "alerta": false
      },
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
+      "fecha": "2026-12-25T07:51:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
@@ -1717,7 +1717,7 @@
     "noticias": [
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
+      "fecha": "2026-12-25T07:51:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
@@ -1765,6 +1765,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "fecha": "2026-12-24T18:06:09Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
@@ -1774,12 +1780,6 @@
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-24T08:57:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
@@ -2560,15 +2560,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "England assistant coach Anthony Barry out of running for Ipswich job - reports",
-      "fecha": "2026-12-24T12:51:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50872612/england-anthony-barry-ipswich",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "England assistant coach Anthony Barry out of running for Ipswich job - reports",
+      "fecha": "2026-12-24T12:51:54Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50872612/england-anthony-barry-ipswich",
       "alerta": false
      },
      {
@@ -2609,15 +2609,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
-      "fecha": "2026-12-24T21:25:47Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
+      "fecha": "2026-12-24T21:25:47Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
       "alerta": false
      },
      {
@@ -3453,15 +3453,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-24T08:57:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-24T08:57:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "alerta": false
      },
      {
@@ -4253,7 +4253,7 @@
     "noticias": [
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
+      "fecha": "2026-12-25T07:51:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
@@ -4301,15 +4301,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-24T08:57:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-24T08:57:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "alerta": false
      },
      {
@@ -5101,7 +5101,7 @@
     "noticias": [
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
+      "fecha": "2026-12-25T07:51:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
@@ -5149,6 +5149,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2026-12-25T07:49:25Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+      "alerta": false
+     },
+     {
       "titulo": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
       "fecha": "2026-12-24T21:30:26Z",
       "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
@@ -5170,18 +5182,6 @@
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-24T08:57:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-      "fecha": "2026-12-24T07:32:05Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
       "alerta": false
      }
     ],
@@ -5961,7 +5961,7 @@
     "noticias": [
      {
       "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
+      "fecha": "2026-12-25T07:51:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
@@ -6009,6 +6009,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Chelsea goalkeeper Mike Penders re-signs until 2033",
       "fecha": "2026-12-24T12:05:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
@@ -6024,12 +6030,6 @@
       "titulo": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
       "fecha": "2026-12-24T07:56:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
@@ -6802,6 +6802,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
+      "fecha": "2026-12-25T07:51:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
       "fecha": "2026-12-24T19:59:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
@@ -6824,18 +6836,6 @@
       "fecha": "2026-12-24T07:36:16Z",
       "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
       "alerta": false
-     },
-     {
-      "titulo": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
-      "fecha": "2026-12-24T07:34:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -6847,15 +6847,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-24T08:57:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "fecha": "2026-12-24T08:57:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "alerta": false
      },
      {
@@ -7654,6 +7654,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-24T08:57:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
@@ -7664,12 +7670,6 @@
       "fecha": "2026-12-24T08:47:01Z",
       "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
       "alerta": true
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "alerta": false
      },
      {
       "titulo": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
@@ -7703,6 +7703,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
+      "fecha": "2026-12-25T11:27:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-25T07:51:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
       "fecha": "2026-12-24T21:25:47Z",
       "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
@@ -7721,21 +7733,9 @@
       "alerta": false
      },
      {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-24T07:33:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "alerta": false
-     },
-     {
       "titulo": "Arteta won't rush Bukayo Saka back into Arsenal action",
       "fecha": "2026-12-23T16:36:54Z",
       "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
-      "alerta": true
-     },
-     {
-      "titulo": "Arteta: Bukayo Saka recovery ahead of schedule but Arteta cautious",
-      "fecha": "2026-12-23T16:37:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50866988/mikel-arteta-bukayo-saka-injury",
       "alerta": true
      }
     ],
