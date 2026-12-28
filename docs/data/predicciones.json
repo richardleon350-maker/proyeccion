@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:50:49.983Z",
+ "actualizado": "2026-12-28T21:16:40.735Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -868,6 +868,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "De Zerbi: Omar Marmoush back in Tottenham squad against Brighton",
+      "fecha": "2026-12-28T15:41:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50901115/omar-marmoush-tottenham-squad-brighton-de-zerbi",
+      "alerta": false
+     },
+     {
       "titulo": "Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough'",
       "fecha": "2026-12-26T19:07:23Z",
       "url": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
@@ -895,12 +901,6 @@
       "titulo": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
       "fecha": "2026-12-24T16:24:06Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "alerta": false
-     },
-     {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-24T08:57:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "alerta": false
      }
     ],
@@ -1745,6 +1745,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+      "fecha": "2026-12-28T09:43:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "alerta": false
+     },
+     {
+      "titulo": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
+      "fecha": "2026-12-28T09:20:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
+      "alerta": false
+     },
+     {
       "titulo": "Maresca: Donnarumma may need resting after his mistakes",
       "fecha": "2026-12-27T15:56:24Z",
       "url": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
@@ -1766,18 +1778,6 @@
       "titulo": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
       "fecha": "2026-12-26T23:40:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "alerta": false
-     },
-     {
-      "titulo": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
-      "fecha": "2026-12-26T22:40:40Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City overcome Newcastle United despite latest Gianluigi Donnarumma error",
-      "fecha": "2026-12-26T22:18:56Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878732",
       "alerta": false
      }
     ],
@@ -3416,8 +3416,20 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
+      "fecha": "2026-12-28T12:56:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "alerta": false
+     },
+     {
+      "titulo": "Arteta left 'frustrated' after Arsenal's draw with Crystal Palace",
+      "fecha": "2026-12-28T11:59:13Z",
+      "url": "https://www.espn.com/video/clip/_/id/50899647/arteta-left-frustrated-arsenal-draw-crystal-palace",
+      "alerta": false
+     },
+     {
       "titulo": "Arsenal's draw with Palace another sign that their defense is starting to falter",
-      "fecha": "2026-12-27T23:21:05Z",
+      "fecha": "2026-12-28T00:19:32Z",
       "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
       "alerta": false
      },
@@ -3437,18 +3449,6 @@
       "titulo": "Crystal Palace 1-1 Arsenal: Gunners drop points at Selhurst Park - as it happened",
       "fecha": "2026-12-27T21:34:02Z",
       "url": "https://www.espn.com/soccer/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
-      "alerta": false
-     },
-     {
-      "titulo": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
-      "fecha": "2026-12-27T21:12:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "alerta": false
-     },
-     {
-      "titulo": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
-      "fecha": "2026-12-27T21:22:33Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878735",
       "alerta": false
      }
     ],
@@ -4325,39 +4325,39 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
+      "fecha": "2026-12-28T12:56:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "alerta": false
+     },
+     {
+      "titulo": "Arsenal's boring attack making for forgettable Premier League title bid",
+      "fecha": "2026-12-28T13:35:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
+      "alerta": false
+     },
+     {
+      "titulo": "Arteta left 'frustrated' after Arsenal's draw with Crystal Palace",
+      "fecha": "2026-12-28T11:59:13Z",
+      "url": "https://www.espn.com/video/clip/_/id/50899647/arteta-left-frustrated-arsenal-draw-crystal-palace",
+      "alerta": false
+     },
+     {
+      "titulo": "Mikel Merino: Arsenal need to move on from Crystal Palace disappointment quickly",
+      "fecha": "2026-12-28T11:25:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899599/mikel-merino-arsenal-crystal-palace",
+      "alerta": false
+     },
+     {
+      "titulo": "Arsenal need January attacking signings - Ian Wright",
+      "fecha": "2026-12-28T10:31:33Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899291/arsenal-january-transfers-ian-wright",
+      "alerta": false
+     },
+     {
       "titulo": "Arsenal's draw with Palace another sign that their defense is starting to falter",
       "fecha": "2026-12-28T00:19:32Z",
       "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
-      "alerta": false
-     },
-     {
-      "titulo": "Hislop: Arsenal are currently playing predictable football",
-      "fecha": "2026-12-27T23:36:13Z",
-      "url": "https://www.espn.com/video/clip/_/id/50895361/arsenal-currently-playing-predictable-football",
-      "alerta": false
-     },
-     {
-      "titulo": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-      "fecha": "2026-12-27T23:02:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
-      "alerta": true
-     },
-     {
-      "titulo": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
-      "fecha": "2026-12-28T00:17:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
-      "alerta": false
-     },
-     {
-      "titulo": "Crystal Palace 1-1 Arsenal: Gunners drop points at Selhurst Park - as it happened",
-      "fecha": "2026-12-27T21:34:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
-      "alerta": false
-     },
-     {
-      "titulo": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
-      "fecha": "2026-12-27T21:12:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
       "alerta": false
      }
     ],
@@ -5124,6 +5124,24 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
+      "fecha": "2026-12-28T14:18:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
+      "alerta": false
+     },
+     {
+      "titulo": "Pochettino wants Rashford to stay at Man United",
+      "fecha": "2026-12-28T12:04:20Z",
+      "url": "https://www.espn.com/video/clip/_/id/50899698/pochettino-wants-rashford-stay-man-united",
+      "alerta": false
+     },
+     {
+      "titulo": "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest",
+      "fecha": "2026-12-28T09:56:11Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino",
+      "alerta": false
+     },
+     {
       "titulo": "Man United move out of relegation zone with win over Forest",
       "fecha": "2026-12-27T23:27:09Z",
       "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
@@ -5140,24 +5158,6 @@
       "fecha": "2026-12-27T21:34:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
       "alerta": false
-     },
-     {
-      "titulo": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "fecha": "2026-12-27T21:30:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "alerta": false
-     },
-     {
-      "titulo": "Pochettino: I want Rashford to stay at Manchester United",
-      "fecha": "2026-12-27T20:51:44Z",
-      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-      "alerta": false
-     },
-     {
-      "titulo": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
-      "fecha": "2026-12-27T20:44:48Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -5168,6 +5168,12 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
+      "fecha": "2026-12-28T16:23:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50901393/bobby-kerr-sunderland-1973-fa-cup-win-dies-79",
+      "alerta": false
+     },
      {
       "titulo": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
       "fecha": "2026-12-27T09:35:09Z",
@@ -5196,12 +5202,6 @@
       "titulo": "Kevin Danso snatches a late point for Sunderland against Crystal Palace",
       "fecha": "2026-12-20T16:15:05Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878738",
-      "alerta": false
-     },
-     {
-      "titulo": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "fecha": "2026-12-17T07:51:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
       "alerta": false
      }
     ],
@@ -6029,6 +6029,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Pochettino wants Rashford to stay at Man United",
+      "fecha": "2026-12-28T12:04:20Z",
+      "url": "https://www.espn.com/video/clip/_/id/50899698/pochettino-wants-rashford-stay-man-united",
+      "alerta": false
+     },
+     {
       "titulo": "Man United move out of relegation zone with win over Forest",
       "fecha": "2026-12-27T23:27:09Z",
       "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
@@ -6056,12 +6062,6 @@
       "titulo": "Man United 2-0 Nottingham Forest: Marcus Rashford lifts hosts out of drop zone - as it happened",
       "fecha": "2026-12-27T19:19:24Z",
       "url": "https://www.espn.com/soccer/story/_/id/50891415/man-united-nottingham-forest-live-premier-league-updates",
-      "alerta": false
-     },
-     {
-      "titulo": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-      "fecha": "2026-12-27T19:35:37Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
       "alerta": false
      }
     ],
@@ -7672,6 +7672,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
+      "fecha": "2026-12-28T08:04:17Z",
+      "url": "https://www.espn.com/espn/story/_/id/50898740/nigeria-sone-aluko-taken-surprise-ipswich-top-job",
+      "alerta": false
+     },
+     {
       "titulo": "Ipswich secure first clean sheet in goalless draw with Brentford\n\n\n",
       "fecha": "2026-12-26T17:27:09Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879196",
@@ -7700,12 +7706,6 @@
       "fecha": "2026-12-22T08:04:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
-     },
-     {
-      "titulo": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
-      "fecha": "2026-12-20T20:16:51Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-      "alerta": true
      }
     ],
     "tabla": {
@@ -7720,6 +7720,12 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Xabi Alonso: João Pedro is one of the best strikers in the world",
+      "fecha": "2026-12-28T10:58:20Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899426/chelsea-joao-pedro-xabi-alonso-premier-league",
+      "alerta": true
+     },
      {
       "titulo": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
       "fecha": "2026-12-27T23:36:19Z",
@@ -7748,12 +7754,6 @@
       "titulo": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
       "fecha": "2026-12-27T16:10:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
-      "alerta": false
-     },
-     {
-      "titulo": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "fecha": "2026-12-26T22:58:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
       "alerta": false
      }
     ],
