@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T04:04:36.371Z",
+ "actualizado": "2026-12-29T18:25:59.728Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -1745,6 +1745,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2026-12-29T07:22:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+      "alerta": false
+     },
+     {
       "titulo": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
       "fecha": "2026-12-28T09:20:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
@@ -1754,12 +1760,6 @@
       "titulo": "Maresca: Donnarumma may need resting after his mistakes",
       "fecha": "2026-12-27T15:56:24Z",
       "url": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-      "fecha": "2026-12-27T09:33:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
       "alerta": false
      },
      {
@@ -3416,6 +3416,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+      "fecha": "2026-12-29T14:57:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "alerta": false
+     },
+     {
       "titulo": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
       "fecha": "2026-12-28T12:56:58Z",
       "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
@@ -3444,12 +3450,6 @@
       "fecha": "2026-12-27T23:02:18Z",
       "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
       "alerta": true
-     },
-     {
-      "titulo": "Crystal Palace 1-1 Arsenal: Gunners drop points at Selhurst Park - as it happened",
-      "fecha": "2026-12-27T21:34:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -4325,6 +4325,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Declan Rice must join Real Madrid - Marko Arnautovic",
+      "fecha": "2026-12-29T11:09:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
+      "alerta": false
+     },
+     {
+      "titulo": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
+      "fecha": "2026-12-29T07:00:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
+      "alerta": false
+     },
+     {
       "titulo": "Could Arsenal return to sign Vinícius Júnior in January?",
       "fecha": "2026-12-28T22:50:40Z",
       "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
@@ -4346,18 +4358,6 @@
       "titulo": "Arteta left 'frustrated' after Arsenal's draw with Crystal Palace",
       "fecha": "2026-12-28T11:59:13Z",
       "url": "https://www.espn.com/video/clip/_/id/50899647/arteta-left-frustrated-arsenal-draw-crystal-palace",
-      "alerta": false
-     },
-     {
-      "titulo": "Mikel Merino: Arsenal need to move on from Crystal Palace disappointment quickly",
-      "fecha": "2026-12-28T11:25:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50899599/mikel-merino-arsenal-crystal-palace",
-      "alerta": false
-     },
-     {
-      "titulo": "Arsenal need January attacking signings - Ian Wright",
-      "fecha": "2026-12-28T10:31:33Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50899291/arsenal-january-transfers-ian-wright",
       "alerta": false
      }
     ],
@@ -5124,6 +5124,30 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+      "fecha": "2026-12-29T14:57:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "alerta": false
+     },
+     {
+      "titulo": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
+      "fecha": "2026-12-29T14:01:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
+      "alerta": false
+     },
+     {
+      "titulo": "Paul Pogba asks Man United legends to stop criticising players",
+      "fecha": "2026-12-29T11:53:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
+      "alerta": false
+     },
+     {
+      "titulo": "Man United's January transfer window: Budget, needs and potential exits",
+      "fecha": "2026-12-29T14:28:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+      "alerta": false
+     },
+     {
       "titulo": "Olley: Don't rule out Rashford leaving Man United in January",
       "fecha": "2026-12-28T23:08:12Z",
       "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
@@ -5133,30 +5157,6 @@
       "titulo": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
       "fecha": "2026-12-28T14:18:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
-      "alerta": false
-     },
-     {
-      "titulo": "Pochettino wants Rashford to stay at Man United",
-      "fecha": "2026-12-28T12:04:20Z",
-      "url": "https://www.espn.com/video/clip/_/id/50899698/pochettino-wants-rashford-stay-man-united",
-      "alerta": false
-     },
-     {
-      "titulo": "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest",
-      "fecha": "2026-12-28T09:56:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino",
-      "alerta": false
-     },
-     {
-      "titulo": "Man United move out of relegation zone with win over Forest",
-      "fecha": "2026-12-27T23:27:09Z",
-      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
-      "alerta": false
-     },
-     {
-      "titulo": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
-      "fecha": "2026-12-27T23:36:23Z",
-      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
       "alerta": false
      }
     ],
@@ -6873,6 +6873,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+      "fecha": "2026-12-29T17:34:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
       "fecha": "2026-12-28T20:53:57Z",
       "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
@@ -6900,12 +6906,6 @@
       "titulo": "Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
       "fecha": "2026-12-26T22:10:36Z",
       "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
-      "alerta": false
-     },
-     {
-      "titulo": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
-      "fecha": "2026-12-26T21:38:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
       "alerta": false
      }
     ],
@@ -7721,6 +7721,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+      "fecha": "2026-12-29T13:53:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
+      "alerta": false
+     },
+     {
       "titulo": "Xabi Alonso: João Pedro is one of the best strikers in the world",
       "fecha": "2026-12-28T10:58:20Z",
       "url": "https://www.espn.com/soccer/story/_/id/50899426/chelsea-joao-pedro-xabi-alonso-premier-league",
@@ -7748,12 +7754,6 @@
       "titulo": "Chelsea's João Pedro nets sublime hat trick on return to sink Coventry",
       "fecha": "2026-12-27T23:04:54Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878736",
-      "alerta": false
-     },
-     {
-      "titulo": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
-      "fecha": "2026-12-27T16:10:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
       "alerta": false
      }
     ],
