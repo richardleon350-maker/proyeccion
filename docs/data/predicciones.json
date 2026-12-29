@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:16:40.735Z",
+ "actualizado": "2026-12-29T04:04:36.371Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -868,6 +868,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
+      "fecha": "2026-12-28T23:10:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+      "fecha": "2026-12-28T20:53:57Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "alerta": false
+     },
+     {
       "titulo": "De Zerbi: Omar Marmoush back in Tottenham squad against Brighton",
       "fecha": "2026-12-28T15:41:06Z",
       "url": "https://www.espn.com/soccer/story/_/id/50901115/omar-marmoush-tottenham-squad-brighton-de-zerbi",
@@ -890,18 +902,6 @@
       "fecha": "2026-12-26T17:08:41Z",
       "url": "https://www.espn.com/soccer/story/_/id/50883617/tottenham-hotspur-bournemouth-live-premier-league-updates",
       "alerta": false
-     },
-     {
-      "titulo": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "fecha": "2026-12-25T22:44:37Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
-      "alerta": false
-     },
-     {
-      "titulo": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
-      "fecha": "2026-12-24T16:24:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -912,6 +912,12 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
+      "fecha": "2026-12-28T23:10:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
+      "alerta": false
+     },
      {
       "titulo": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
       "fecha": "2026-12-27T12:09:58Z",
@@ -940,12 +946,6 @@
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-24T08:57:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "alerta": false
-     },
-     {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      }
     ],
@@ -1745,12 +1745,6 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
-      "fecha": "2026-12-28T09:43:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-      "alerta": false
-     },
-     {
       "titulo": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
       "fecha": "2026-12-28T09:20:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
@@ -1778,6 +1772,12 @@
       "titulo": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
       "fecha": "2026-12-26T23:40:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
+      "fecha": "2026-12-26T22:40:40Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
       "alerta": false
      }
     ],
@@ -4325,6 +4325,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Could Arsenal return to sign Vinícius Júnior in January?",
+      "fecha": "2026-12-28T22:50:40Z",
+      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
+      "alerta": false
+     },
+     {
       "titulo": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
       "fecha": "2026-12-28T12:56:58Z",
       "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
@@ -4352,12 +4358,6 @@
       "titulo": "Arsenal need January attacking signings - Ian Wright",
       "fecha": "2026-12-28T10:31:33Z",
       "url": "https://www.espn.com/soccer/story/_/id/50899291/arsenal-january-transfers-ian-wright",
-      "alerta": false
-     },
-     {
-      "titulo": "Arsenal's draw with Palace another sign that their defense is starting to falter",
-      "fecha": "2026-12-28T00:19:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
       "alerta": false
      }
     ],
@@ -5124,6 +5124,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Olley: Don't rule out Rashford leaving Man United in January",
+      "fecha": "2026-12-28T23:08:12Z",
+      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+      "alerta": false
+     },
+     {
       "titulo": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
       "fecha": "2026-12-28T14:18:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
@@ -5151,12 +5157,6 @@
       "titulo": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
       "fecha": "2026-12-27T23:36:23Z",
       "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
-      "alerta": false
-     },
-     {
-      "titulo": "Roy Keane backs Marcus Rashford to be a hero for Man United",
-      "fecha": "2026-12-27T21:34:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
       "alerta": false
      }
     ],
@@ -6873,6 +6873,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+      "fecha": "2026-12-28T20:53:57Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "alerta": false
+     },
+     {
       "titulo": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
       "fecha": "2026-12-28T00:05:26Z",
       "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
@@ -6900,12 +6906,6 @@
       "titulo": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
       "fecha": "2026-12-26T21:38:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
-      "alerta": false
-     },
-     {
-      "titulo": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
-      "fecha": "2026-12-26T21:47:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
       "alerta": false
      }
     ],
@@ -7672,6 +7672,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Ipswich in advance talks with Carlos Corberan over head coach role - reports",
+      "fecha": "2026-12-28T20:48:15Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town",
+      "alerta": false
+     },
+     {
       "titulo": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
       "fecha": "2026-12-28T08:04:17Z",
       "url": "https://www.espn.com/espn/story/_/id/50898740/nigeria-sone-aluko-taken-surprise-ipswich-top-job",
@@ -7699,12 +7705,6 @@
       "titulo": "England assistant coach Anthony Barry in talks over Ipswich vacancy",
       "fecha": "2026-12-22T19:38:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50860700/england-assistant-coach-anthony-barry-talks-ipswich",
-      "alerta": false
-     },
-     {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      }
     ],
@@ -8514,6 +8514,854 @@
       "jugador": "Pedro Neto",
       "linea": 0.5,
       "p": 0.492,
+      "nivel": "baja"
+     }
+    ]
+   }
+  },
+  {
+   "liga": "Premier League",
+   "lg": "eng.1",
+   "id": "401879182",
+   "fecha": "2027-01-01T20:00Z",
+   "estadio": "Elland Road",
+   "local": {
+    "nombre": "Leeds United",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
+      "fecha": "2026-12-26T14:41:03Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878737",
+      "alerta": false
+     },
+     {
+      "titulo": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
+      "fecha": "2026-12-26T13:22:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-26T12:12:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     },
+     {
+      "titulo": "Calvert-Lewin leads Leeds past 10-man Fulham",
+      "fecha": "2026-12-19T17:20:21Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879201",
+      "alerta": false
+     },
+     {
+      "titulo": "USMNT's Antonee Robinson sent off in Fulham defeat to Leeds",
+      "fecha": "2026-12-19T17:35:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 6,
+     "pts": 27,
+     "forma": null
+    }
+   },
+   "visita": {
+    "nombre": "Everton",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "partidos": 16,
+    "bajas": [],
+    "noticias": [
+     {
+      "titulo": "Everton captain James Tarkowski: Fans have 'every right' to boo us",
+      "fecha": "2026-12-27T20:00:23Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
+      "alerta": false
+     },
+     {
+      "titulo": "David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
+      "fecha": "2026-12-26T18:45:23Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack",
+      "alerta": true
+     },
+     {
+      "titulo": "Everton's woes continue after 2-0 home defeat to Sunderland",
+      "fecha": "2026-12-26T17:24:31Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879197",
+      "alerta": false
+     },
+     {
+      "titulo": "Premier League to end sponsorship deals with unlicensed betting firms",
+      "fecha": "2026-12-26T12:54:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
+      "alerta": false
+     },
+     {
+      "titulo": "Which Premier League players are banned for Boxing Day?",
+      "fecha": "2026-12-26T12:12:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "alerta": false
+     },
+     {
+      "titulo": "January transfer needs for all 20 Premier League teams",
+      "fecha": "2026-12-22T08:04:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "alerta": false
+     }
+    ],
+    "tabla": {
+     "pos": 14,
+     "pts": 18,
+     "forma": null
+    }
+   },
+   "prediccion": {
+    "esperado": {
+     "goles": [
+      1.978,
+      0.668
+     ],
+     "tiros": [
+      15.839,
+      10.276
+     ],
+     "corners": [
+      5.524,
+      3.998
+     ],
+     "arco": [
+      4.495,
+      3.416
+     ],
+     "faltas": [
+      11.449,
+      10.176
+     ],
+     "tarjetas": [
+      1.911,
+      2.245
+     ]
+    },
+    "resultado": {
+     "local": 0.683,
+     "empate": 0.201,
+     "visita": 0.116
+    },
+    "marcadores": [
+     {
+      "l": 1,
+      "v": 0,
+      "p": 0.14
+     },
+     {
+      "l": 2,
+      "v": 0,
+      "p": 0.139
+     },
+     {
+      "l": 1,
+      "v": 1,
+      "p": 0.094
+     },
+     {
+      "l": 2,
+      "v": 1,
+      "p": 0.093
+     },
+     {
+      "l": 3,
+      "v": 0,
+      "p": 0.092
+     },
+     {
+      "l": 0,
+      "v": 0,
+      "p": 0.071
+     },
+     {
+      "l": 3,
+      "v": 1,
+      "p": 0.061
+     },
+     {
+      "l": 0,
+      "v": 1,
+      "p": 0.047
+     }
+    ],
+    "ambos": 0.42,
+    "rangos": {
+     "goles": {
+      "min": 1,
+      "max": 4,
+      "prob": 0.7999791688828536,
+      "media": 2.644992360258067
+     },
+     "corners": {
+      "min": 6,
+      "max": 12,
+      "prob": 0.7008966485001169,
+      "media": 9.522125581316963
+     },
+     "arco": {
+      "min": 5,
+      "max": 11,
+      "prob": 0.7481611086535045,
+      "media": 7.911573966685832
+     },
+     "tiros": {
+      "min": 19,
+      "max": 32,
+      "prob": 0.7191072523290041,
+      "media": 26.113170630010956
+     },
+     "faltas": {
+      "min": 15,
+      "max": 26,
+      "prob": 0.7059648844316495,
+      "media": 21.625649745163294
+     },
+     "tarjetas": {
+      "min": 2,
+      "max": 6,
+      "prob": 0.7811436905614261,
+      "media": 4.156244317937843
+     }
+    },
+    "mercados": {
+     "goles": [
+      {
+       "linea": 0.5,
+       "mas": 0.929
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.741
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.493
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.274
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.129
+      }
+     ],
+     "golesLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.862
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.588
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.317
+      }
+     ],
+     "golesVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.487
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.145
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.03
+      }
+     ],
+     "corners": [
+      {
+       "linea": 7.5,
+       "mas": 0.706
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.591
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.474
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.363
+      },
+      {
+       "linea": 11.5,
+       "mas": 0.266
+      }
+     ],
+     "cornersLocal": [
+      {
+       "linea": 3.5,
+       "mas": 0.782
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.631
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.469
+      }
+     ],
+     "cornersVisita": [
+      {
+       "linea": 3.5,
+       "mas": 0.557
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.371
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.222
+      }
+     ],
+     "arco": [
+      {
+       "linea": 6.5,
+       "mas": 0.654
+      },
+      {
+       "linea": 7.5,
+       "mas": 0.523
+      },
+      {
+       "linea": 8.5,
+       "mas": 0.396
+      },
+      {
+       "linea": 9.5,
+       "mas": 0.284
+      },
+      {
+       "linea": 10.5,
+       "mas": 0.193
+      }
+     ],
+     "arcoLocal": [
+      {
+       "linea": 2.5,
+       "mas": 0.811
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.643
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.462
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.301
+      }
+     ],
+     "arcoVisita": [
+      {
+       "linea": 2.5,
+       "mas": 0.652
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.441
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.263
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.14
+      }
+     ],
+     "tiros": [
+      {
+       "linea": 16.5,
+       "mas": 0.94
+      },
+      {
+       "linea": 18.5,
+       "mas": 0.883
+      },
+      {
+       "linea": 20.5,
+       "mas": 0.8
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.695
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.575
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.453
+      }
+     ],
+     "faltas": [
+      {
+       "linea": 20.5,
+       "mas": 0.554
+      },
+      {
+       "linea": 22.5,
+       "mas": 0.417
+      },
+      {
+       "linea": 24.5,
+       "mas": 0.293
+      },
+      {
+       "linea": 26.5,
+       "mas": 0.194
+      },
+      {
+       "linea": 28.5,
+       "mas": 0.12
+      }
+     ],
+     "tarjetas": [
+      {
+       "linea": 2.5,
+       "mas": 0.776
+      },
+      {
+       "linea": 3.5,
+       "mas": 0.591
+      },
+      {
+       "linea": 4.5,
+       "mas": 0.401
+      },
+      {
+       "linea": 5.5,
+       "mas": 0.243
+      },
+      {
+       "linea": 6.5,
+       "mas": 0.133
+      }
+     ],
+     "tarjetasLocal": [
+      {
+       "linea": 0.5,
+       "mas": 0.849
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.566
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.3
+      }
+     ],
+     "tarjetasVisita": [
+      {
+       "linea": 0.5,
+       "mas": 0.891
+      },
+      {
+       "linea": 1.5,
+       "mas": 0.652
+      },
+      {
+       "linea": 2.5,
+       "mas": 0.388
+      }
+     ]
+    },
+    "jugadores": {
+     "local": [
+      {
+       "nombre": "Dominic Calvert-Lewin",
+       "partidos": 16,
+       "min": 83,
+       "tiro": 0.77,
+       "arco": 0.558,
+       "arco2": 0.197,
+       "gol": 0.468
+      },
+      {
+       "nombre": "Jayden Bogle",
+       "partidos": 15,
+       "min": 90,
+       "tiro": 0.71,
+       "arco": 0.42,
+       "arco2": 0.104,
+       "gol": 0.156
+      },
+      {
+       "nombre": "Sean Longstaff",
+       "partidos": 12,
+       "min": 90,
+       "tiro": 0.493,
+       "arco": 0.399,
+       "arco2": 0.093,
+       "gol": 0.252
+      },
+      {
+       "nombre": "Ao Tanaka",
+       "partidos": 16,
+       "min": 75,
+       "tiro": 0.567,
+       "arco": 0.17,
+       "arco2": 0.015,
+       "gol": 0
+      },
+      {
+       "nombre": "Joe Rodon",
+       "partidos": 4,
+       "min": 51,
+       "tiro": 0.152,
+       "arco": 0.152,
+       "arco2": 0.012,
+       "gol": 0
+      },
+      {
+       "nombre": "James Justin",
+       "partidos": 16,
+       "min": 83,
+       "tiro": 0.436,
+       "arco": 0.115,
+       "arco2": 0.007,
+       "gol": 0.068
+      }
+     ],
+     "visita": [
+      {
+       "nombre": "Thierno Barry",
+       "partidos": 16,
+       "min": 83,
+       "tiro": 0.838,
+       "arco": 0.455,
+       "arco2": 0.124,
+       "gol": 0.264
+      },
+      {
+       "nombre": "Kiernan Dewsbury-Hall",
+       "partidos": 16,
+       "min": 90,
+       "tiro": 0.775,
+       "arco": 0.4,
+       "arco2": 0.093,
+       "gol": 0.147
+      },
+      {
+       "nombre": "Tyler Dibling",
+       "partidos": 9,
+       "min": 75,
+       "tiro": 0.659,
+       "arco": 0.236,
+       "arco2": 0.03,
+       "gol": 0.114
+      },
+      {
+       "nombre": "Tyrique George",
+       "partidos": 16,
+       "min": 45,
+       "tiro": 0.415,
+       "arco": 0.154,
+       "arco2": 0.013,
+       "gol": 0.044
+      },
+      {
+       "nombre": "Jarrad Branthwaite",
+       "partidos": 15,
+       "min": 90,
+       "tiro": 0.36,
+       "arco": 0.15,
+       "arco2": 0.012,
+       "gol": 0
+      },
+      {
+       "nombre": "Harrison Armstrong",
+       "partidos": 16,
+       "min": 45,
+       "tiro": 0.323,
+       "arco": 0.145,
+       "arco2": 0.011,
+       "gol": 0.034
+      }
+     ]
+    },
+    "resumen": {
+     "ganador": {
+      "texto": "local",
+      "p": 0.683
+     },
+     "doble": {
+      "texto": "local o empate",
+      "p": 0.884
+     },
+     "marcador": {
+      "l": 1,
+      "v": 0,
+      "p": 0.14
+     },
+     "goles": {
+      "seguro": {
+       "linea": 1.5,
+       "p": 0.741
+      },
+      "exacto": {
+       "valor": 2,
+       "p": 0.248
+      }
+     },
+     "golesLocal": {
+      "seguro": {
+       "linea": 0.5,
+       "p": 0.862
+      }
+     },
+     "golesVisita": {
+      "seguro": null
+     },
+     "ambos": {
+      "texto": "no",
+      "p": 0.58
+     },
+     "tarjetas": {
+      "seguro": {
+       "linea": 2.5,
+       "p": 0.776
+      },
+      "exacto": {
+       "valor": 4,
+       "p": 0.19
+      }
+     },
+     "corners": {
+      "seguro": {
+       "linea": 7.5,
+       "p": 0.706
+      },
+      "exacto": {
+       "valor": 9,
+       "p": 0.118
+      }
+     },
+     "arco": {
+      "seguro": {
+       "linea": 5.5,
+       "p": 0.775
+      },
+      "exacto": {
+       "valor": 7,
+       "p": 0.131
+      }
+     },
+     "tiros": {
+      "seguro": {
+       "linea": 21.5,
+       "p": 0.75
+      },
+      "exacto": {
+       "valor": 25,
+       "p": 0.061
+      }
+     },
+     "faltas": {
+      "seguro": {
+       "linea": 17.5,
+       "p": 0.754
+      },
+      "exacto": {
+       "valor": 21,
+       "p": 0.07
+      }
+     }
+    },
+    "picks": [
+     {
+      "tipo": "Ganador",
+      "lado": "local",
+      "stat": "resultado",
+      "op": "gana",
+      "linea": null,
+      "p": 0.683,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Menos de 2.5 goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 2.5,
+      "p": 0.507,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.741,
+      "nivel": "media"
+     },
+     {
+      "tipo": "-Goles",
+      "lado": "partido",
+      "stat": "goles",
+      "op": "under",
+      "linea": 3.5,
+      "p": 0.726,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Ambos marcan",
+      "lado": "partido",
+      "stat": "btts",
+      "op": "no",
+      "linea": null,
+      "p": 0.58,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "+Tarjetas",
+      "lado": "partido",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.776,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Córners",
+      "lado": "partido",
+      "stat": "corners",
+      "op": "over",
+      "linea": 7.5,
+      "p": 0.706,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros al arco",
+      "lado": "partido",
+      "stat": "arco",
+      "op": "over",
+      "linea": 5.5,
+      "p": 0.775,
+      "nivel": "media"
+     },
+     {
+      "tipo": "+Tiros totales",
+      "lado": "partido",
+      "stat": "tiros",
+      "op": "over",
+      "linea": 21.5,
+      "p": 0.75,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +goles",
+      "lado": "local",
+      "stat": "goles",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.862,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "local",
+      "stat": "corners",
+      "op": "over",
+      "linea": 3.5,
+      "p": 0.782,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "local",
+      "stat": "arco",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.811,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "local",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.849,
+      "nivel": "alta"
+     },
+     {
+      "tipo": "Equipo +córners",
+      "lado": "visita",
+      "stat": "corners",
+      "op": "over",
+      "linea": 2.5,
+      "p": 0.748,
+      "nivel": "media"
+     },
+     {
+      "tipo": "Equipo +tiros al arco",
+      "lado": "visita",
+      "stat": "arco",
+      "op": "over",
+      "linea": 1.5,
+      "p": 0.844,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Equipo +tarjetas",
+      "lado": "visita",
+      "stat": "tarjetas",
+      "op": "over",
+      "linea": 0.5,
+      "p": 0.891,
+      "nivel": "alta",
+      "destacado": true
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "local",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Dominic Calvert-Lewin",
+      "linea": 0.5,
+      "p": 0.558,
+      "nivel": "baja"
+     },
+     {
+      "tipo": "Jugador tira al arco",
+      "lado": "visita",
+      "stat": "jugador",
+      "op": "arco",
+      "jugador": "Thierno Barry",
+      "linea": 0.5,
+      "p": 0.455,
       "nivel": "baja"
      }
     ]
