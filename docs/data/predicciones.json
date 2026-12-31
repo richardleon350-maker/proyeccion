@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T02:03:27.972Z",
+ "actualizado": "2026-12-31T18:20:08.692Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -19,6 +19,18 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Daniel Farke signs new contract at high-flying Leeds United",
+      "fecha": "2026-12-31T14:11:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
+      "alerta": false
+     },
+     {
+      "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "fecha": "2026-12-31T16:34:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "alerta": false
+     },
      {
       "titulo": "Anton Stach nets excellent brace against Hull",
       "fecha": "2026-12-29T22:57:09Z",
@@ -41,18 +53,6 @@
       "titulo": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
       "fecha": "2026-12-26T13:22:39Z",
       "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-26T12:12:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "alerta": false
-     },
-     {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      }
     ],
@@ -1682,39 +1682,39 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
-      "fecha": "2026-12-30T23:33:01Z",
-      "url": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
+      "titulo": "JJ Gabriel deal agreed by Real Madrid and Man United - sources",
+      "fecha": "2026-12-31T15:31:56Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
       "alerta": false
      },
      {
-      "titulo": "Man United's resurgence continues with 2-0 win over Sunderland",
-      "fecha": "2026-12-30T23:30:50Z",
-      "url": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
+      "titulo": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "fecha": "2026-12-31T14:06:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
       "alerta": false
      },
      {
-      "titulo": "After a frustrating year, Man United finally have reason for hope in 2027",
-      "fecha": "2026-12-31T00:16:41Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
+      "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "fecha": "2026-12-31T16:34:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
       "alerta": false
      },
      {
-      "titulo": "Pochettino: Man United still need signings despite easing relegation fears",
-      "fecha": "2026-12-31T01:30:16Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+      "titulo": "Manchester United's January transfer window: Budget, needs and potential exits",
+      "fecha": "2026-12-31T12:11:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
       "alerta": false
      },
      {
-      "titulo": "Premier League recap: Liverpool rally at Villa, Man United win two straight",
-      "fecha": "2026-12-30T22:28:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+      "titulo": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+      "fecha": "2026-12-31T12:10:05Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
       "alerta": false
      },
      {
-      "titulo": "Man United 2-0 Sunderland: Rashford and Fernandes secure comfortable win - as it happened",
-      "fecha": "2026-12-30T21:59:37Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50920637/man-united-sunderland-live-premier-league-updates",
+      "titulo": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+      "fecha": "2026-12-31T11:15:46Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
       "alerta": false
      }
     ],
@@ -2526,6 +2526,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
+      "fecha": "2026-12-31T13:49:37Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
+      "alerta": false
+     },
+     {
       "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "fecha": "2026-12-24T08:57:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
@@ -2553,12 +2559,6 @@
       "titulo": "Atlético Madrid return to winning ways with 2-0 win over Celta Vigo",
       "fecha": "2026-12-20T18:35:53Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401882764",
-      "alerta": false
-     },
-     {
-      "titulo": "Arosa vs. Atlético Madrid - Game Highlights",
-      "fecha": "2026-12-16T21:57:20Z",
-      "url": "https://www.espn.com/video/clip/_/id/50802466/arosa-vs-atletico-madrid-game-highlights",
       "alerta": false
      }
     ],
@@ -4926,6 +4926,30 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "fecha": "2026-12-31T16:34:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "alerta": false
+     },
+     {
+      "titulo": "Arsenal wonderkid Max Dowman celebrates 17th birthday with first pro deal",
+      "fecha": "2026-12-31T12:02:59Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
+      "alerta": false
+     },
+     {
+      "titulo": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+      "fecha": "2026-12-31T11:15:46Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
+      "alerta": false
+     },
+     {
+      "titulo": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+      "fecha": "2026-12-31T07:17:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
       "fecha": "2026-12-30T23:03:23Z",
       "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
@@ -4935,30 +4959,6 @@
       "titulo": "Walcott explains how Arteta is correcting an Arsenal mistake from the Wenger era",
       "fecha": "2026-12-30T23:03:26Z",
       "url": "https://www.espn.com/video/clip/_/id/50923819/walcott-explains-how-arteta-correcting-arsenal-mistake-wenger-era",
-      "alerta": false
-     },
-     {
-      "titulo": "David Raya explains sensational throw for Christos Tzolis goal in Arsenal win",
-      "fecha": "2026-12-30T22:17:16Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50923437/arsenal-fulham-david-raya-tzolis-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Raya's throw allows Arsenal to beat Fulham, extend lead",
-      "fecha": "2026-12-30T21:31:42Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879191",
-      "alerta": false
-     },
-     {
-      "titulo": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
-      "fecha": "2026-12-30T22:50:43Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "January transfer window preview: What do Europe's big clubs need?",
-      "fecha": "2026-12-30T10:57:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
       "alerta": false
      }
     ],
@@ -4974,6 +4974,12 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
+      "fecha": "2026-12-30T22:25:22Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879189",
+      "alerta": false
+     },
      {
       "titulo": "Ipswich in advance talks with Carlos Corberan over head coach role - reports",
       "fecha": "2026-12-28T20:48:15Z",
@@ -5002,12 +5008,6 @@
       "titulo": "England assistant coach Anthony Barry out of running for Ipswich job - reports",
       "fecha": "2026-12-24T12:51:54Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872612/england-anthony-barry-ipswich",
-      "alerta": false
-     },
-     {
-      "titulo": "England assistant coach Anthony Barry in talks over Ipswich vacancy",
-      "fecha": "2026-12-22T19:38:42Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50860700/england-assistant-coach-anthony-barry-talks-ipswich",
       "alerta": false
      }
     ],
@@ -5774,6 +5774,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
+      "fecha": "2026-12-31T08:24:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
+      "alerta": false
+     },
+     {
       "titulo": "Brentford ease to victory against 10-man Coventry",
       "fecha": "2026-12-30T21:48:16Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878730",
@@ -5802,12 +5808,6 @@
       "fecha": "2026-12-24T21:25:47Z",
       "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
       "alerta": false
-     },
-     {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -5822,12 +5822,6 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
-     {
-      "titulo": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
-      "fecha": "2026-12-28T12:56:58Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "alerta": false
-     },
      {
       "titulo": "Arteta left 'frustrated' after Arsenal's draw with Crystal Palace",
       "fecha": "2026-12-28T11:59:13Z",
@@ -5856,6 +5850,12 @@
       "titulo": "Crystal Palace 1-1 Arsenal: Gunners drop points at Selhurst Park - as it happened",
       "fecha": "2026-12-27T21:34:02Z",
       "url": "https://www.espn.com/soccer/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
+      "alerta": false
+     },
+     {
+      "titulo": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+      "fecha": "2026-12-27T21:12:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
       "alerta": false
      }
     ],
@@ -6622,6 +6622,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Federico Chiesa: 'Professionalism' key to instant Liverpool goalscoring touch",
+      "fecha": "2026-12-31T13:48:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928925/federico-chiesa-liverpool-aston-villa",
+      "alerta": false
+     },
+     {
       "titulo": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
       "fecha": "2026-12-31T00:31:36Z",
       "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
@@ -6650,12 +6656,6 @@
       "fecha": "2026-12-30T22:28:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
       "alerta": false
-     },
-     {
-      "titulo": "Liverpool score 5 in historic comeback win at 10-man Aston Villa",
-      "fecha": "2026-12-30T22:50:45Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879194",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -6670,6 +6670,18 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
+      "fecha": "2026-12-31T08:24:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
+      "alerta": false
+     },
+     {
+      "titulo": "Brentford ease to victory against 10-man Coventry",
+      "fecha": "2026-12-30T21:48:16Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878730",
+      "alerta": false
+     },
      {
       "titulo": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
       "fecha": "2026-12-27T23:36:19Z",
@@ -6692,18 +6704,6 @@
       "titulo": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
       "fecha": "2026-12-27T16:10:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
-      "alerta": false
-     },
-     {
-      "titulo": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "fecha": "2026-12-26T22:58:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
-      "alerta": false
-     },
-     {
-      "titulo": "Which Premier League players are banned for Boxing Day?",
-      "fecha": "2026-12-26T12:12:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
       "alerta": false
      }
     ],
@@ -7470,8 +7470,20 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Newcastle reduced to 10-men, give up 2-0 lead in draw with Nottingham Forest",
-      "fecha": "2026-12-30T22:26:19Z",
+      "titulo": "Nottingham Forest in talks to sign Sporting's Maxi Araújo - sources",
+      "fecha": "2026-12-31T11:05:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928259/nottingham-forest-transfer-maxi-araujo",
+      "alerta": false
+     },
+     {
+      "titulo": "VAR review: Why was Newcastle's Dan Burn sent off with two balls on the pitch?",
+      "fecha": "2026-12-31T09:33:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
+      "alerta": false
+     },
+     {
+      "titulo": "Newcastle give up 2-0 lead in draw with Nottingham Forest",
+      "fecha": "2026-12-31T05:02:01Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879187",
       "alerta": false
      },
@@ -7492,18 +7504,6 @@
       "fecha": "2026-12-27T23:36:23Z",
       "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
       "alerta": false
-     },
-     {
-      "titulo": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "fecha": "2026-12-27T21:30:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "alerta": false
-     },
-     {
-      "titulo": "Pochettino: I want Rashford to stay at Manchester United",
-      "fecha": "2026-12-27T20:51:44Z",
-      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-      "alerta": false
      }
     ],
     "tabla": null
@@ -7514,6 +7514,12 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+      "fecha": "2026-12-31T07:17:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
+      "alerta": false
+     },
      {
       "titulo": "David Raya explains sensational throw for Christos Tzolis goal in Arsenal win",
       "fecha": "2026-12-30T22:17:16Z",
@@ -7542,12 +7548,6 @@
       "titulo": "Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
       "fecha": "2026-12-26T19:01:57Z",
       "url": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
-      "alerta": false
-     },
-     {
-      "titulo": "Fulham's worries deepen after home thrashing to Brighton",
-      "fecha": "2026-12-26T16:59:20Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878734",
       "alerta": false
      }
     ],
@@ -8314,9 +8314,15 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Man United vs. Sunderland LIVE: Premier League score, updates and commentary",
-      "fecha": "2026-12-30T21:05:54Z",
+      "titulo": "Man United 2-0 Sunderland: Rashford and Fernandes secure comfortable win - as it happened",
+      "fecha": "2026-12-30T21:59:37Z",
       "url": "https://www.espn.com/soccer/story/_/id/50920637/man-united-sunderland-live-premier-league-updates",
+      "alerta": false
+     },
+     {
+      "titulo": "Rashford inspires Man United win to move clear of relegation places",
+      "fecha": "2026-12-30T21:44:46Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879188",
       "alerta": false
      },
      {
@@ -8341,12 +8347,6 @@
       "titulo": "Which Premier League players are banned for Boxing Day?",
       "fecha": "2026-12-26T12:12:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "alerta": false
-     },
-     {
-      "titulo": "January transfer needs for all 20 Premier League teams",
-      "fecha": "2026-12-22T08:04:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "alerta": false
      }
     ],
@@ -13438,6 +13438,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
+      "fecha": "2026-12-31T13:49:37Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
+      "alerta": false
+     },
+     {
       "titulo": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
       "fecha": "2026-12-29T11:32:28Z",
       "url": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes",
@@ -13465,12 +13471,6 @@
       "titulo": "Has Hansi Flick created the perfect winning culture at Barcelona?",
       "fecha": "2026-12-24T10:45:08Z",
       "url": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
-      "alerta": false
-     },
-     {
-      "titulo": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "fecha": "2026-12-24T08:57:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "alerta": false
      }
     ],
@@ -15071,6 +15071,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
+      "fecha": "2026-12-31T13:49:37Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
+      "alerta": false
+     },
+     {
       "titulo": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "fecha": "2026-12-24T18:06:09Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
@@ -15098,12 +15104,6 @@
       "titulo": "Sevilla vs. Málaga - Game Highlights",
       "fecha": "2026-12-07T22:01:55Z",
       "url": "https://www.espn.com/video/clip/_/id/50716860/sevilla-vs-malaga-game-highlights",
-      "alerta": false
-     },
-     {
-      "titulo": "Atlético Paso vs. Sevilla - Game Highlights",
-      "fecha": "2026-12-03T20:07:28Z",
-      "url": "https://www.espn.com/video/clip/_/id/50677714/atletico-paso-vs-sevilla-game-highlights",
       "alerta": false
      }
     ],
@@ -15870,6 +15870,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
+      "fecha": "2026-12-31T11:38:30Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
+      "alerta": false
+     },
+     {
       "titulo": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
       "fecha": "2026-12-31T00:27:20Z",
       "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
@@ -15898,12 +15904,6 @@
       "fecha": "2026-12-30T17:32:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
       "alerta": false
-     },
-     {
-      "titulo": "January transfer window preview: What do Europe's big clubs need?",
-      "fecha": "2026-12-30T10:57:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-      "alerta": false
      }
     ],
     "tabla": {
@@ -15919,8 +15919,14 @@
     "bajas": [],
     "noticias": [
      {
-      "titulo": "Newcastle reduced to 10-men, give up 2-0 lead in draw with Nottingham Forest",
-      "fecha": "2026-12-30T22:26:19Z",
+      "titulo": "VAR review: Why was Newcastle's Dan Burn sent off with two balls on the pitch?",
+      "fecha": "2026-12-31T09:33:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
+      "alerta": false
+     },
+     {
+      "titulo": "Newcastle give up 2-0 lead in draw with Nottingham Forest",
+      "fecha": "2026-12-31T05:02:01Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879187",
       "alerta": false
      },
@@ -15946,12 +15952,6 @@
       "titulo": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
       "fecha": "2026-12-26T22:40:40Z",
       "url": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City overcome Newcastle United despite latest Gianluigi Donnarumma error",
-      "fecha": "2026-12-26T22:18:56Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878732",
       "alerta": false
      }
     ],
@@ -18343,6 +18343,30 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Madrid say Endrick set for surgery after breaking foot in training",
+      "fecha": "2026-12-31T18:05:02Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "alerta": true
+     },
+     {
+      "titulo": "JJ Gabriel deal agreed by Real Madrid and Man United",
+      "fecha": "2026-12-31T18:01:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+      "alerta": false
+     },
+     {
+      "titulo": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
+      "fecha": "2026-12-31T13:49:37Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
+      "alerta": false
+     },
+     {
+      "titulo": "Sources: Real Madrid's Courtois out 3 weeks with ankle injury",
+      "fecha": "2026-12-31T14:04:20Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928365/thibaut-courtois-leaves-real-madrid-training-ankle",
+      "alerta": true
+     },
+     {
       "titulo": "Ibrahima Konaté: Circumstances around Liverpool exit 'not what fans think'",
       "fecha": "2026-12-29T19:41:59Z",
       "url": "https://www.espn.com/soccer/story/_/id/50911559/ibrahima-konate-liverpool-exit-real-madrid",
@@ -18352,30 +18376,6 @@
       "titulo": "Declan Rice must join Real Madrid - Marko Arnautovic",
       "fecha": "2026-12-29T20:08:06Z",
       "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
-      "alerta": false
-     },
-     {
-      "titulo": "Kylian Mbappé: Cristiano Ronaldo 'explained to me what Real Madrid means'",
-      "fecha": "2026-12-29T20:07:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50907808/kylian-mbappe-cristiano-ronaldo-advice",
-      "alerta": false
-     },
-     {
-      "titulo": "Could Arsenal return to sign Vinícius Júnior in January?",
-      "fecha": "2026-12-28T22:50:40Z",
-      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
-      "alerta": false
-     },
-     {
-      "titulo": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
-      "fecha": "2026-12-28T16:16:50Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
-      "alerta": false
-     },
-     {
-      "titulo": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
-      "fecha": "2026-12-26T23:59:37Z",
-      "url": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
       "alerta": false
      }
     ],
@@ -19191,6 +19191,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "fecha": "2026-12-31T14:59:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "alerta": false
+     },
+     {
       "titulo": "January transfer window preview: What do Europe's big clubs need?",
       "fecha": "2026-12-30T10:57:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
@@ -19218,12 +19224,6 @@
       "titulo": "Haaland's scoring streak ends as Man City held to draw by Everton",
       "fecha": "2026-12-29T22:23:03Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879192",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
-      "fecha": "2026-12-29T22:06:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
       "alerta": false
      }
     ],
