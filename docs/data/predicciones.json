@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:20:16.724Z",
+ "actualizado": "2027-01-01T18:39:27.187Z",
  "fuentes": {
   "espn": true,
   "apifootball": true,
@@ -27,7 +27,7 @@
      },
      {
       "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
-      "fecha": "2026-12-31T16:34:03Z",
+      "fecha": "2027-01-01T08:01:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
       "alerta": false
      },
@@ -1682,39 +1682,39 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Man United must accept criticism from club's former stars - Pochettino",
+      "fecha": "2027-01-01T14:00:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "fecha": "2027-01-01T08:40:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+      "fecha": "2027-01-01T10:26:11Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+      "fecha": "2027-01-01T08:38:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "alerta": false
+     },
+     {
+      "titulo": "Man United 'don't deserve' lowly league position - Brighton boss",
+      "fecha": "2027-01-01T11:24:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929132/hurzeler-man-united-brighton",
+      "alerta": false
+     },
+     {
       "titulo": "Why Ogden can't rule out Rashford leaving Man Utd in January",
       "fecha": "2026-12-31T17:32:44Z",
       "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
-      "alerta": false
-     },
-     {
-      "titulo": "JJ Gabriel deal agreed by Real Madrid and Man United",
-      "fecha": "2026-12-31T18:01:41Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
-      "fecha": "2026-12-31T14:06:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
-      "alerta": false
-     },
-     {
-      "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
-      "fecha": "2026-12-31T16:34:03Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
-      "alerta": false
-     },
-     {
-      "titulo": "Manchester United's January transfer window: Budget, needs and potential exits",
-      "fecha": "2026-12-31T12:11:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-      "alerta": false
-     },
-     {
-      "titulo": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
-      "fecha": "2026-12-31T11:15:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
       "alerta": false
      }
     ],
@@ -4926,14 +4926,26 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "fecha": "2027-01-01T08:40:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
+      "fecha": "2027-01-01T09:23:37Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
+      "alerta": false
+     },
+     {
       "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
-      "fecha": "2026-12-31T16:34:03Z",
+      "fecha": "2027-01-01T08:01:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
       "alerta": false
      },
      {
       "titulo": "Arsenal wonderkid Max Dowman celebrates 17th birthday with first pro deal",
-      "fecha": "2026-12-31T12:02:59Z",
+      "fecha": "2027-01-01T10:29:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
       "alerta": false
      },
@@ -4947,18 +4959,6 @@
       "titulo": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
       "fecha": "2026-12-31T07:17:52Z",
       "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
-      "fecha": "2026-12-30T23:03:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "alerta": false
-     },
-     {
-      "titulo": "Walcott explains how Arteta is correcting an Arsenal mistake from the Wenger era",
-      "fecha": "2026-12-30T23:03:26Z",
-      "url": "https://www.espn.com/video/clip/_/id/50923819/walcott-explains-how-arteta-correcting-arsenal-mistake-wenger-era",
       "alerta": false
      }
     ],
@@ -6622,6 +6622,30 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+      "fecha": "2027-01-01T15:32:05Z",
+      "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
+      "alerta": false
+     },
+     {
+      "titulo": "Federico Chiesa could leave Liverpool despite goal - Andoni Iraola",
+      "fecha": "2027-01-01T13:31:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "fecha": "2027-01-01T08:40:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
+      "fecha": "2027-01-01T08:39:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
+      "alerta": false
+     },
+     {
       "titulo": "Federico Chiesa: 'Professionalism' key to instant Liverpool goalscoring touch",
       "fecha": "2026-12-31T13:48:18Z",
       "url": "https://www.espn.com/soccer/story/_/id/50928925/federico-chiesa-liverpool-aston-villa",
@@ -6631,30 +6655,6 @@
       "titulo": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
       "fecha": "2026-12-31T00:31:36Z",
       "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-      "fecha": "2026-12-31T00:40:26Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
-      "fecha": "2026-12-30T23:03:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "alerta": false
-     },
-     {
-      "titulo": "Nicol: Liverpool's young stars bailed out Isak & Barcola",
-      "fecha": "2026-12-30T22:43:09Z",
-      "url": "https://www.espn.com/video/clip/_/id/50923644/liverpool-young-stars-bailed-isak-barcola",
-      "alerta": false
-     },
-     {
-      "titulo": "Premier League recap: Liverpool rally at Villa, Man United win two straight",
-      "fecha": "2026-12-30T22:28:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
       "alerta": false
      }
     ],
@@ -6670,6 +6670,12 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+      "fecha": "2027-01-01T15:32:05Z",
+      "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
+      "alerta": false
+     },
      {
       "titulo": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
       "fecha": "2026-12-31T08:24:42Z",
@@ -6698,12 +6704,6 @@
       "titulo": "Chelsea's João Pedro nets sublime hat trick on return to sink Coventry",
       "fecha": "2026-12-27T23:04:54Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878736",
-      "alerta": false
-     },
-     {
-      "titulo": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
-      "fecha": "2026-12-27T16:10:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
       "alerta": false
      }
     ],
@@ -8363,6 +8363,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+      "fecha": "2027-01-01T17:30:14Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+      "alerta": false
+     },
+     {
       "titulo": "Anton Stach nets excellent brace against Hull",
       "fecha": "2026-12-29T22:57:09Z",
       "url": "https://www.espn.com/video/clip/_/id/50913919/anton-stach-nets-excellent-brace-hull",
@@ -8390,12 +8396,6 @@
       "titulo": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
       "fecha": "2026-12-26T21:38:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
-      "alerta": false
-     },
-     {
-      "titulo": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
-      "fecha": "2026-12-26T21:47:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
       "alerta": false
      }
     ],
@@ -12578,6 +12578,12 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+      "fecha": "2027-01-01T16:19:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought",
+      "alerta": false
+     },
+     {
       "titulo": "January transfer window preview: What do Europe's big clubs need?",
       "fecha": "2026-12-30T10:57:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
@@ -12605,12 +12611,6 @@
       "titulo": "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
       "fecha": "2026-12-18T18:01:06Z",
       "url": "https://www.espn.com/soccer/story/_/id/50819562/ruben-amorim-ac-milan-man-united",
-      "alerta": false
-     },
-     {
-      "titulo": "Massimiliano Allegri fumes after waiting for Ruben Amorim interview to finish",
-      "fecha": "2026-12-14T10:30:14Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50778538/massimiliano-allegri-napoli-ruben-amorim-interview-finish",
       "alerta": false
      }
     ],
@@ -13438,6 +13438,18 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Flick confirms Lamine Yamal fit for Barcelona vs. Espanyol",
+      "fecha": "2027-01-01T16:19:40Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+      "fecha": "2027-01-01T08:38:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "alerta": false
+     },
+     {
       "titulo": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
       "fecha": "2026-12-31T13:49:37Z",
       "url": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
@@ -13459,18 +13471,6 @@
       "titulo": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
       "fecha": "2026-12-26T20:28:52Z",
       "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "alerta": false
-     },
-     {
-      "titulo": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "fecha": "2026-12-24T18:06:09Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-      "alerta": false
-     },
-     {
-      "titulo": "Has Hansi Flick created the perfect winning culture at Barcelona?",
-      "fecha": "2026-12-24T10:45:08Z",
-      "url": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
       "alerta": false
      }
     ],
@@ -15870,6 +15870,24 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+      "fecha": "2027-01-01T13:00:57Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
+      "alerta": false
+     },
+     {
+      "titulo": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
+      "fecha": "2027-01-01T10:24:28Z",
+      "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "fecha": "2027-01-01T08:40:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "alerta": false
+     },
+     {
       "titulo": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
       "fecha": "2026-12-31T23:32:17Z",
       "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
@@ -15885,24 +15903,6 @@
       "titulo": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
       "fecha": "2026-12-31T00:27:20Z",
       "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
-      "fecha": "2026-12-30T23:03:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "alerta": false
-     },
-     {
-      "titulo": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
-      "fecha": "2026-12-30T22:25:22Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879189",
-      "alerta": false
-     },
-     {
-      "titulo": "Chelsea ban players and staff from Fantasy Premier League - sources",
-      "fecha": "2026-12-30T17:25:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
       "alerta": false
      }
     ],
@@ -18343,14 +18343,32 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
+      "fecha": "2027-01-01T08:47:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50569291/jj-gabriel-real-madrid-transfers",
+      "alerta": false
+     },
+     {
+      "titulo": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
+      "fecha": "2027-01-01T08:39:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
+      "alerta": false
+     },
+     {
+      "titulo": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+      "fecha": "2027-01-01T10:26:11Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
+      "alerta": false
+     },
+     {
       "titulo": "Madrid say Endrick set for surgery after breaking foot in training",
-      "fecha": "2027-01-01T00:31:37Z",
+      "fecha": "2027-01-01T12:09:49Z",
       "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
       "alerta": true
      },
      {
       "titulo": "JJ Gabriel deal agreed by Real Madrid and Man United",
-      "fecha": "2026-12-31T18:01:41Z",
+      "fecha": "2027-01-01T10:21:15Z",
       "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
       "alerta": false
      },
@@ -18358,24 +18376,6 @@
       "titulo": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
       "fecha": "2026-12-31T13:49:37Z",
       "url": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
-      "alerta": false
-     },
-     {
-      "titulo": "Sources: Real Madrid's Courtois out 3 weeks with ankle injury",
-      "fecha": "2026-12-31T14:04:20Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50928365/thibaut-courtois-leaves-real-madrid-training-ankle",
-      "alerta": true
-     },
-     {
-      "titulo": "Ibrahima Konaté: Circumstances around Liverpool exit 'not what fans think'",
-      "fecha": "2026-12-29T19:41:59Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50911559/ibrahima-konate-liverpool-exit-real-madrid",
-      "alerta": false
-     },
-     {
-      "titulo": "Declan Rice must join Real Madrid - Marko Arnautovic",
-      "fecha": "2026-12-29T20:08:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
       "alerta": false
      }
     ],
@@ -19191,6 +19191,24 @@
     "bajas": [],
     "noticias": [
      {
+      "titulo": "Maresca on Foden's lack of minutes at Man City: 'It's a matter of time'",
+      "fecha": "2027-01-01T12:43:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50937519/enzo-maresca-phil-foden-minutes-manchester-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "fecha": "2027-01-01T08:40:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+      "fecha": "2027-01-01T07:03:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+      "alerta": false
+     },
+     {
       "titulo": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
       "fecha": "2026-12-31T16:22:17Z",
       "url": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
@@ -19198,7 +19216,7 @@
      },
      {
       "titulo": "ESPN's Premier League midseason awards: Best players, worst signings, more",
-      "fecha": "2026-12-31T16:34:03Z",
+      "fecha": "2027-01-01T08:01:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
       "alerta": false
      },
@@ -19206,24 +19224,6 @@
       "titulo": "January transfer window preview: What do Europe's big clubs need?",
       "fecha": "2026-12-30T10:57:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-      "alerta": false
-     },
-     {
-      "titulo": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
-      "fecha": "2026-12-30T01:12:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
-      "alerta": false
-     },
-     {
-      "titulo": "Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
-      "fecha": "2026-12-29T23:17:40Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "alerta": false
-     },
-     {
-      "titulo": "Onuoha: Man City 'missed an opportunity' against Everton",
-      "fecha": "2026-12-29T23:12:39Z",
-      "url": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
       "alerta": false
      }
     ],
@@ -19239,6 +19239,18 @@
     "partidos": 16,
     "bajas": [],
     "noticias": [
+     {
+      "titulo": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "fecha": "2027-01-01T08:40:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "alerta": false
+     },
+     {
+      "titulo": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+      "fecha": "2027-01-01T08:38:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "alerta": false
+     },
      {
       "titulo": "January transfer window preview: What do Europe's big clubs need?",
       "fecha": "2026-12-30T10:57:55Z",
@@ -19261,18 +19273,6 @@
       "titulo": "Marmoush responds to De Zerbi criticism with goal as Spurs draw with Brighton",
       "fecha": "2026-12-29T21:49:50Z",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879186",
-      "alerta": false
-     },
-     {
-      "titulo": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
-      "fecha": "2026-12-28T23:10:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
-      "alerta": false
-     },
-     {
-      "titulo": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
-      "fecha": "2026-12-28T20:53:57Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
       "alerta": false
      }
     ],
